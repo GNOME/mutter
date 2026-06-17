@@ -430,7 +430,7 @@ ensure_framebuffer (MetaScreenCastStreamSrc *src,
 
   if (!priv->framebuffer)
     {
-      CoglTexture *texture;
+      g_autoptr (CoglTexture) texture = NULL;
       CoglOffscreen *offscreen;
 
       texture = cogl_texture_2d_new_with_size (cogl_context,
