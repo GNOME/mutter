@@ -1389,7 +1389,6 @@ copy_shared_framebuffer_primary_gpu (CoglOnscreen                        *onscre
   uint32_t offset;
   uint32_t drm_format;
   uint64_t modifier;
-  int n_rectangles;
 
   COGL_TRACE_BEGIN_SCOPED (CopySharedFramebufferPrimaryGpu,
                            "copy_shared_framebuffer_primary_gpu()");
@@ -1447,20 +1446,44 @@ copy_shared_framebuffer_primary_gpu (CoglOnscreen                        *onscre
       return NULL;
     }
 
-  n_rectangles = mtk_region_num_rectangles (region);
-  if (((n_rectangles == 0 || n_rectangles > MAX_DAMAGE_RECTANGLES) &&
-       !cogl_framebuffer_blit (framebuffer,
-                               COGL_FRAMEBUFFER (dmabuf_fb),
-                               0, 0, 0, 0,
-                               width, height,
-                               &error)) ||
-      !cogl_framebuffer_blit_region (framebuffer, COGL_FRAMEBUFFER (dmabuf_fb),
-                                     region,
-                                     0, 0,
-                                     &error))
+  if (mtk_region_num_rectangles (region) == 0)
     {
-      g_object_unref (dmabuf_fb);
-      return NULL;
+      if (!cogl_framebuffer_blit (framebuffer,
+                                  COGL_FRAMEBUFFER (dmabuf_fb),
+                                  0, 0, 0, 0,
+                                  width, height,
+                                  &error))
+        {
+          g_object_unref (dmabuf_fb);
+          return NULL;
+        }
+    }
+  else if (mtk_region_num_rectangles (region) > MAX_DAMAGE_RECTANGLES)
+    {
+      MtkRectangle extents = mtk_region_get_extents (region);
+
+      if (!cogl_framebuffer_blit (framebuffer,
+                                  COGL_FRAMEBUFFER (dmabuf_fb),
+                                  extents.x, extents.y,
+                                  extents.x, extents.y,
+                                  extents.width, extents.height,
+                                  &error))
+        {
+          g_object_unref (dmabuf_fb);
+          return NULL;
+        }
+    }
+  else
+    {
+      if (!cogl_framebuffer_blit_region (framebuffer,
+                                         COGL_FRAMEBUFFER (dmabuf_fb),
+                                         region,
+                                         0, 0,
+                                         &error))
+        {
+          g_object_unref (dmabuf_fb);
+          return NULL;
+        }
     }
 
   secondary_gpu_state->cpu.current_dumb_fb = buffer_dumb;
