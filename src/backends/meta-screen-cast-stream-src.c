@@ -1076,7 +1076,7 @@ do_record_frame (MetaScreenCastStreamSrc   *src,
 
       damage = mtk_region_copy (original_damage);
 
-      for (age = 1; age <= buffer_age; age++)
+      for (age = 1; age < buffer_age; age++)
         {
           const MtkRegion *old_damage;
 
