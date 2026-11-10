@@ -194,6 +194,62 @@ change_viewport_test (void)
 }
 
 static void
+fail_selection_transfer_cb (MetaDBusRemoteDesktopSession *proxy,
+                            const char                   *mime_type,
+                            unsigned int                  serial,
+                            gpointer                      user_data)
+{
+  gboolean *transfer_failed = user_data;
+  g_autoptr (GError) error = NULL;
+
+  g_debug ("Failing selection transfer %u (%s)", serial, mime_type);
+  if (!meta_dbus_remote_desktop_session_call_selection_write_done_sync (proxy,
+                                                                        serial,
+                                                                        FALSE,
+                                                                        NULL,
+                                                                        &error))
+    g_error ("Failed to call SelectionWriteDone: %s", error->message);
+
+  *transfer_failed = TRUE;
+}
+
+static void
+selection_write_done_failure_test (void)
+{
+  MetaDBusRemoteDesktopSession *proxy = session->remote_desktop_session_proxy;
+  /* Not a type the clipboard manager reads, so the only transfer is ours */
+  const char *mime_types[] = { "text/html", NULL };
+  GVariantBuilder options_builder;
+  gboolean transfer_failed = FALSE;
+  g_autoptr (GError) error = NULL;
+  gulong handler_id;
+
+  handler_id = g_signal_connect (proxy, "selection-transfer",
+                                 G_CALLBACK (fail_selection_transfer_cb),
+                                 &transfer_failed);
+
+  g_debug ("Enabling clipboard");
+  g_variant_builder_init (&options_builder, G_VARIANT_TYPE_VARDICT);
+  g_variant_builder_add (&options_builder, "{sv}",
+                         "mime-types", g_variant_new_strv (mime_types, -1));
+  if (!meta_dbus_remote_desktop_session_call_enable_clipboard_sync (
+        proxy,
+        g_variant_builder_end (&options_builder),
+        NULL,
+        &error))
+    g_error ("Failed to enable clipboard: %s", error->message);
+
+  send_command ("start_clipboard_read", mime_types[0], NULL);
+
+  while (!transfer_failed)
+    g_main_context_iteration (NULL, TRUE);
+
+  send_command ("wait_clipboard_read_failed", NULL);
+
+  g_signal_handler_disconnect (proxy, handler_id);
+}
+
+static void
 run_test (int    argc,
           char **argv)
 {
@@ -205,6 +261,8 @@ run_test (int    argc,
     keyboard_layout_test ();
   else if (strcmp (argv[1], "change-viewport") == 0)
     change_viewport_test ();
+  else if (strcmp (argv[1], "selection-write-done-failure") == 0)
+    selection_write_done_failure_test ();
   else
     g_error ("Unknown test '%s'", argv[1]);
 }
