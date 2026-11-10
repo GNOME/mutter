@@ -46,6 +46,10 @@ gboolean meta_clipboard_session_selection_write (MetaClipboardSession  *session,
                                                  GVariant             **out_fd_variant,
                                                  GError               **error);
 
+void meta_clipboard_session_selection_write_done (MetaClipboardSession *session,
+                                                  unsigned int          serial,
+                                                  gboolean              success);
+
 gboolean meta_clipboard_session_selection_read (MetaClipboardSession  *session,
                                                 const char            *mime_type,
                                                 GUnixFDList          **out_fd_list,

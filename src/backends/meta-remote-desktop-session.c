@@ -1211,6 +1211,10 @@ handle_selection_write_done (MetaDBusRemoteDesktopSession *skeleton,
       return G_DBUS_METHOD_INVOCATION_HANDLED;
     }
 
+  meta_clipboard_session_selection_write_done (session->clipboard,
+                                               arg_serial,
+                                               arg_success);
+
   meta_dbus_remote_desktop_session_complete_selection_write_done (skeleton,
                                                                   invocation);
 

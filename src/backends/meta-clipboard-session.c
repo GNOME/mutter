@@ -705,6 +705,35 @@ handle_selection_write (MetaDBusClipboard     *skeleton,
   return G_DBUS_METHOD_INVOCATION_HANDLED;
 }
 
+void
+meta_clipboard_session_selection_write_done (MetaClipboardSession *session,
+                                             unsigned int          serial,
+                                             gboolean              success)
+{
+  GTask *task;
+
+  if (success || !session->current_source)
+    return;
+
+  /*
+   * If the transfer failed before SelectionWrite() was called, the request is
+   * still pending. Cancel it right away, instead of letting the reader wait for
+   * the cleanup timeout.
+   */
+  if (!g_hash_table_steal_extended (session->transfer_requests,
+                                    GUINT_TO_POINTER (serial),
+                                    NULL,
+                                    (gpointer *) &task))
+    return;
+
+  meta_topic (META_DEBUG_BACKEND,
+              "Cancel failed SelectionTransfer request %u for %s",
+              serial,
+              session->peer_name);
+
+  meta_selection_source_remote_cancel_transfer (session->current_source, task);
+}
+
 static gboolean
 handle_selection_write_done (MetaDBusClipboard     *skeleton,
                              GDBusMethodInvocation *invocation,
@@ -731,6 +760,8 @@ handle_selection_write_done (MetaDBusClipboard     *skeleton,
                                              "Clipboard not enabled");
       return G_DBUS_METHOD_INVOCATION_HANDLED;
     }
+
+  meta_clipboard_session_selection_write_done (session, arg_serial, arg_success);
 
   meta_dbus_clipboard_complete_selection_write_done (skeleton, invocation);
 
