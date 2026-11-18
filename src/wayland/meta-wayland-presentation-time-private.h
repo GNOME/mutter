@@ -52,10 +52,6 @@ void meta_wayland_init_presentation_time (MetaWaylandCompositor *compositor);
 
 void meta_wayland_presentation_feedback_discard (MetaWaylandPresentationFeedback *feedback);
 
-void meta_wayland_presentation_feedback_present (MetaWaylandPresentationFeedback *feedback,
-                                                 ClutterFrameInfo                *frame_info,
-                                                 MetaWaylandOutput               *output);
-
 void meta_wayland_presentation_time_notify_frame_presented (MetaWaylandCompositor *compositor,
                                                             ClutterStageView      *stage_view,
                                                             ClutterFrameInfo      *frame_info);

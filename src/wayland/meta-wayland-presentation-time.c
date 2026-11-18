@@ -292,7 +292,7 @@ invalid_sequence:
   surface->presentation_time.is_last_output_sequence_valid = FALSE;
 }
 
-void
+static void
 meta_wayland_presentation_feedback_present (MetaWaylandPresentationFeedback *feedback,
                                             ClutterFrameInfo                *frame_info,
                                             MetaWaylandOutput               *output)
