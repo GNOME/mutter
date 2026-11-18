@@ -295,9 +295,14 @@ invalid_sequence:
 static void
 meta_wayland_presentation_feedback_present (MetaWaylandPresentationFeedback *feedback,
                                             ClutterFrameInfo                *frame_info,
+                                            ClutterStageView                *stage_view,
                                             MetaWaylandOutput               *output)
 {
   MetaWaylandSurface *surface = feedback->surface;
+  ClutterFrameClock *frame_clock =
+    clutter_stage_view_get_frame_clock (stage_view);
+  ClutterFrameClockMode frame_clock_mode =
+    clutter_frame_clock_get_mode (frame_clock);
   int64_t time_us = frame_info->presentation_time;
   uint64_t time_s;
   uint32_t tv_sec_hi, tv_sec_lo, tv_nsec;
@@ -305,8 +310,6 @@ meta_wayland_presentation_feedback_present (MetaWaylandPresentationFeedback *fee
   uint32_t seq_hi, seq_lo;
   uint32_t flags;
   const GList *l;
-  MetaMonitorMode *mode;
-  gboolean is_vrr;
 
   if (output == NULL)
     {
@@ -321,13 +324,9 @@ meta_wayland_presentation_feedback_present (MetaWaylandPresentationFeedback *fee
   tv_sec_lo = time_s;
   tv_nsec = (uint32_t) us2ns (time_us - s2us (time_s));
 
-  mode = meta_wayland_output_get_monitor_mode (output);
-
-  is_vrr = meta_monitor_mode_get_refresh_rate_mode (mode) ==
-           META_CRTC_REFRESH_RATE_MODE_VARIABLE;
-
   /* The refresh rate interval is required to be 0 for vrr in version 1.*/
-  if (is_vrr && wl_resource_get_version (feedback->resource) == 1)
+  if (frame_clock_mode == CLUTTER_FRAME_CLOCK_MODE_VARIABLE &&
+      wl_resource_get_version (feedback->resource) == 1)
     refresh_interval_ns = 0;
   else
     refresh_interval_ns = (uint32_t) (0.5 + s2ns (1) / frame_info->refresh_rate);
@@ -457,6 +456,7 @@ meta_wayland_presentation_time_notify_frame_presented (MetaWaylandCompositor *co
             {
               meta_wayland_presentation_feedback_present (feedback,
                                                           frame_info,
+                                                          stage_view,
                                                           output);
             }
         }
