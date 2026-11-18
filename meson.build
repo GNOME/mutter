@@ -47,7 +47,7 @@ umockdev_req = '>= 0.3.0'
 
 # wayland version requirements
 wayland_server_req = '>= 1.26'
-wayland_protocols_req = '>= 1.48'
+wayland_protocols_req = '>= 1.50'
 
 # native backend version requirements
 libinput_req = '>= 1.31.0'

@@ -347,6 +347,15 @@ meta_wayland_presentation_feedback_present (MetaWaylandPresentationFeedback *fee
   if (frame_info->flags & CLUTTER_FRAME_INFO_FLAG_VSYNC)
     flags |= WP_PRESENTATION_FEEDBACK_KIND_VSYNC;
 
+  if (wl_resource_get_version (feedback->resource) >=
+      WP_PRESENTATION_FEEDBACK_KIND_VARIABLE_RATE_SINCE_VERSION)
+    {
+      if (frame_clock_mode == CLUTTER_FRAME_CLOCK_MODE_VARIABLE)
+        flags |= WP_PRESENTATION_FEEDBACK_KIND_VARIABLE_RATE;
+      else if (frame_clock_mode == CLUTTER_FRAME_CLOCK_MODE_FIXED)
+        flags |= WP_PRESENTATION_FEEDBACK_KIND_FIXED_RATE;
+    }
+
   for (l = meta_wayland_output_get_resources (output); l; l = l->next)
     {
       struct wl_resource *output_resource = l->data;
