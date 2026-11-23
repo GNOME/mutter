@@ -384,34 +384,26 @@ add_view_watches (MetaStreamSourceMonitor *source_monitor,
   ClutterStage *stage;
   MetaStage *meta_stage;
   MetaMonitor *monitor;
-  MetaLogicalMonitor *logical_monitor;
-  MtkRectangle logical_monitor_layout;
   GList *l;
 
   stage = get_stage (source_monitor);
   meta_stage = META_STAGE (stage);
   monitor = get_monitor (source_monitor);
-  logical_monitor = meta_monitor_get_logical_monitor (monitor);
-  logical_monitor_layout = meta_logical_monitor_get_layout (logical_monitor);
 
-  for (l = meta_renderer_get_views (renderer); l; l = l->next)
+  for (l = meta_monitor_get_outputs (monitor); l; l = l->next)
     {
-      MetaRendererView *view = l->data;
-      MtkRectangle view_layout;
+      MetaOutput *output = l->data;
+      MetaCrtc *crtc = meta_output_get_assigned_crtc (output);
+      MetaRendererView *view = meta_renderer_get_view_for_crtc (renderer, crtc);
+      MetaStageWatch *watch;
 
-      clutter_stage_view_get_layout (CLUTTER_STAGE_VIEW (view), &view_layout);
-      if (mtk_rectangle_overlap (&logical_monitor_layout, &view_layout))
-        {
-          MetaStageWatch *watch;
+      watch = meta_stage_watch_view (meta_stage,
+                                     CLUTTER_STAGE_VIEW (view),
+                                     watch_phase,
+                                     callback,
+                                     source_monitor);
 
-          watch = meta_stage_watch_view (meta_stage,
-                                         CLUTTER_STAGE_VIEW (view),
-                                         watch_phase,
-                                         callback,
-                                         source_monitor);
-
-          source_monitor->watches = g_list_prepend (source_monitor->watches, watch);
-        }
+      source_monitor->watches = g_list_prepend (source_monitor->watches, watch);
     }
 }
 
