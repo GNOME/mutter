@@ -1,3 +1,36 @@
+51.2
+====
+* Improve screen capture frame rate in some cases [Michel; !5358]
+* Track damage for secondary GPU copy buffers [Ray; !5300]
+* Preserve RGB range and color mode when copying monitor config
+  [themazecrawler; !5389]
+* Handle forward progress without painting when power saving [Jonas Å.; !5363]
+* Fall back to presentation times for timelines  [Michel; !5386]
+* Fix handling of commit target time when merging state [Michel; !5418]
+* Avoid reading mapped CPU copy destinations  [Ray; !5368]
+* Fix blending backgrounds with alpha channel [TadaLab; !5356]
+* Fix rendering on DisplayLink monitors [Koundinya; !5372]
+* Fix drag icons being blurry with fractional scaling [Gregory; !5439]
+* Fix interlaced mode refresh rate [sinful_c; !5436]
+* Fix change suppression for async brightness updates [Sebastian; !5266]
+* Fix screencast artifacts with some clients on NVIDIA [Adam; !5443]
+* Show on-screen keyboard immediately when tapping input field [grorp; !5367]
+* Fixed crashes [Tobias, Alessandro, Vasiliy, Sebastian, Michel; !5378, !5375,
+  !5355, !5432, !5495]
+* Misc. bug fixes and cleanups [Alexei, Yijun, Jonas D. Michal, mohansur,
+  Leonhard, Misha, Michel, Sebastian, Ian, themazecrawler; !5380, !5341,
+  !5405, !5417, !5488, !5435, !5421, !5478, !5472, !5460, !5400]
+
+Contributors:
+  Adam Alves, Alessandro Astone, Jonas Dreßler, Michel Dänzer, Tobias Eggert,
+  Ian Forbes, Koundinya Goparaju, grorp, Leonhard Kargl, mohansur,
+  Misha Nasledov, Gregory Pappas, Yijun Shen, sinful_c, Vasiliy Stelmachenok,
+  Ray Strode, Michal Svoboda, TadaLab, themazecrawler, Aidan Tuhoro-Bell,
+  Alexei Ustyuzhaninov, Sebastian Wick, Jonas Ådahl
+
+Translators:
+  Aidan Tuhoro-Bell [mi], Herpiko Dwi Aguno [id]
+
 51.1
 ====
 * Fix drag&drop between Wayland and Xwayland clients [Alessandro; !5362]
