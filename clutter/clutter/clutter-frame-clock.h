@@ -86,6 +86,9 @@ CLUTTER_EXPORT
 void clutter_frame_clock_destroy (ClutterFrameClock *frame_clock);
 
 CLUTTER_EXPORT
+ClutterFrameClockMode clutter_frame_clock_get_mode (ClutterFrameClock *frame_clock);
+
+CLUTTER_EXPORT
 void clutter_frame_clock_set_mode (ClutterFrameClock     *frame_clock,
                                    ClutterFrameClockMode  mode);
 

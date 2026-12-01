@@ -1818,6 +1818,12 @@ clutter_frame_clock_add_future_time (ClutterFrameClock *frame_clock,
   maybe_reschedule_update (frame_clock);
 }
 
+ClutterFrameClockMode
+clutter_frame_clock_get_mode (ClutterFrameClock *frame_clock)
+{
+  return frame_clock->mode;
+}
+
 void
 clutter_frame_clock_set_mode (ClutterFrameClock     *frame_clock,
                               ClutterFrameClockMode  mode)
