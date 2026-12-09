@@ -309,7 +309,7 @@ meta_workspace_remove (MetaWorkspace *workspace)
 
   meta_workspace_clear_logical_monitor_data (workspace);
 
-  g_list_free (workspace->mru_list);
+  g_clear_pointer (&workspace->mru_list, g_list_free);
   g_list_free (workspace->list_containing_self);
 
   workspace_free_builtin_struts (workspace);
