@@ -31,6 +31,7 @@
 typedef struct _MetaEdidInfo
 {
   char *manufacturer_code;
+  char *vendor_name;
   int product_code;
   unsigned int serial_number;
 

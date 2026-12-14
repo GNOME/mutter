@@ -269,9 +269,8 @@ diagonal_to_str (double d)
 static char *
 meta_monitor_make_display_name (MetaMonitor *monitor)
 {
-  MetaBackend *backend = meta_monitor_get_backend (monitor);
   g_autofree char *inches = NULL;
-  g_autofree char *vendor_name = NULL;
+  const char *vendor_name = NULL;
   const char *vendor = NULL;
   const char *product_name = NULL;
   int width_mm;
@@ -299,17 +298,16 @@ meta_monitor_make_display_name (MetaMonitor *monitor)
   vendor = meta_monitor_get_vendor (monitor);
   if (vendor)
     {
-      vendor_name = meta_backend_get_vendor_name (backend, vendor);
-
+      vendor_name = meta_monitor_get_vendor_name (monitor);
       if (!vendor_name)
-        vendor_name = g_strdup (vendor);
+        vendor_name = vendor;
     }
   else
     {
       if (inches != NULL)
-        vendor_name = g_strdup (_("Unknown"));
+        vendor_name = _("Unknown");
       else
-        vendor_name = g_strdup (_("Unknown Display"));
+        vendor_name = _("Unknown Display");
     }
 
   if (inches != NULL)
@@ -601,6 +599,29 @@ meta_monitor_get_vendor (MetaMonitor *monitor)
   output_info = meta_monitor_get_main_output_info (monitor);
 
   return output_info->vendor;
+}
+
+/**
+ * meta_monitor_get_vendor_name:
+ * @monitor: A #MetaMonitor object
+ *
+ * Get the human-readable vendor name of the monitor, resolved from the PNP ID.
+ *
+ * Returns: (nullable): The human-readable vendor name, or %NULL if unavailable.
+ */
+const char *
+meta_monitor_get_vendor_name (MetaMonitor *monitor)
+{
+  const MetaOutputInfo *output_info;
+
+  g_return_val_if_fail (META_IS_MONITOR (monitor), NULL);
+
+  output_info = meta_monitor_get_main_output_info (monitor);
+
+  if (output_info->edid_info)
+    return output_info->edid_info->vendor_name;
+
+  return NULL;
 }
 
 /**

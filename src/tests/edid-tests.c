@@ -70,6 +70,7 @@ main (int    argc,
 
   g_assert_nonnull (edid_info);
   g_assert_cmpstr (edid_info->manufacturer_code, ==, "GSM");
+  g_assert_cmpstr (edid_info->vendor_name, ==, "LG Electronics");
   g_assert_cmpint (edid_info->product_code, ==, 23507);
   g_assert_cmpfloat_with_epsilon (
     edid_info->hdr_static_metadata.desired_content_max_luminance,

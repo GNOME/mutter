@@ -145,6 +145,8 @@ void meta_monitor_get_physical_dimensions (MetaMonitor *monitor,
 
 MetaSubpixelOrder meta_monitor_get_subpixel_order (MetaMonitor *monitor);
 
+const char * meta_monitor_get_vendor_name (MetaMonitor *monitor);
+
 META_EXPORT_TEST
 const MetaEdidInfo * meta_monitor_get_edid_info (MetaMonitor *monitor);
 

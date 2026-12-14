@@ -131,10 +131,8 @@ generate_cd_device_id (MetaMonitor *monitor)
 
   if (vendor)
     {
-      MetaBackend *backend = meta_monitor_get_backend (monitor);
-      g_autofree char *vendor_name = NULL;
+      const char *vendor_name = meta_monitor_get_vendor_name (monitor);
 
-      vendor_name = meta_backend_get_vendor_name (backend, vendor);
       g_string_append_printf (device_id, "-%s",
                               vendor_name ? vendor_name : vendor);
     }
@@ -603,9 +601,7 @@ add_device_property (GHashTable *device_props,
 static GHashTable *
 generate_color_device_props (MetaMonitor *monitor)
 {
-  MetaBackend *backend = meta_monitor_get_backend (monitor);
   GHashTable *device_props;
-  g_autofree char *vendor_name = NULL;
   const char *edid_checksum_md5;
 
   device_props = g_hash_table_new_full (g_str_hash, g_str_equal, NULL, g_free);
@@ -622,11 +618,9 @@ generate_color_device_props (MetaMonitor *monitor)
                        CD_DEVICE_PROPERTY_COLORSPACE,
                        cd_colorspace_to_string (CD_COLORSPACE_RGB));
 
-  vendor_name =
-    meta_backend_get_vendor_name (backend, meta_monitor_get_vendor (monitor));
   add_device_property (device_props,
                        CD_DEVICE_PROPERTY_VENDOR,
-                       vendor_name);
+                       meta_monitor_get_vendor_name (monitor));
   add_device_property (device_props,
                        CD_DEVICE_PROPERTY_MODEL,
                        meta_monitor_get_product (monitor));
@@ -1041,7 +1035,7 @@ create_icc_profile_from_edid (MetaColorDevice     *color_device,
   const char *product;
   const char *vendor;
   const char *serial;
-  g_autofree char *vendor_name = NULL;
+  const char *vendor_name = NULL;
   cmsHPROFILE lcms_profile;
   const struct di_color_primaries *primaries =
     &edid_info->default_color_primaries;
@@ -1130,11 +1124,7 @@ create_icc_profile_from_edid (MetaColorDevice     *color_device,
   vendor = meta_monitor_get_vendor (monitor);
   serial = meta_monitor_get_serial (monitor);
   if (vendor)
-    {
-      MetaBackend *backend = meta_monitor_get_backend (monitor);
-
-      vendor_name = meta_backend_get_vendor_name (backend, vendor);
-    }
+    vendor_name = meta_monitor_get_vendor_name (monitor);
 
   /* set 'ICC meta Tag for Monitor Profiles' data */
   cd_icc_add_metadata (cd_icc, CD_PROFILE_METADATA_EDID_MD5,
@@ -1158,14 +1148,12 @@ create_icc_profile_from_edid (MetaColorDevice     *color_device,
   cd_icc_set_description (cd_icc, NULL,
                           meta_monitor_get_display_name (monitor));
 
-  if (!vendor_name)
-    {
-      if (vendor)
-        vendor_name = g_strdup (vendor);
-      else
-        vendor_name = g_strdup ("Unknown vendor");
-    }
-  cd_icc_set_manufacturer (cd_icc, NULL, vendor_name);
+  if (vendor_name)
+    cd_icc_set_manufacturer (cd_icc, NULL, vendor_name);
+  else if (vendor)
+    cd_icc_set_manufacturer (cd_icc, NULL, vendor);
+  else
+    cd_icc_set_manufacturer (cd_icc, NULL, "Unknown vendor");
 
   /* Set the framework creator metadata */
   cd_icc_add_metadata (cd_icc,

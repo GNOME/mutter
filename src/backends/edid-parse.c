@@ -61,6 +61,9 @@ meta_edid_info_new_parse (const uint8_t *edid,
   /* Manufacturer Code */
   info->manufacturer_code = g_strndup (vendor_product->manufacturer, 3);
 
+  /* Human-readable vendor name from PNP ID database */
+  info->vendor_name = di_info_get_make (di_info);
+
   /* Product Code */
   info->product_code = vendor_product->product;
 
@@ -124,6 +127,7 @@ void
 meta_edid_info_free (MetaEdidInfo *info)
 {
   g_clear_pointer (&info->manufacturer_code, g_free);
+  g_clear_pointer (&info->vendor_name, g_free);
   g_clear_pointer (&info->dsc_serial_number, g_free);
   g_clear_pointer (&info->dsc_product_name, g_free);
   g_free (info);
