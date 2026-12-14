@@ -585,6 +585,104 @@ meta_test_backlight_ref_white_monitor_removed (void)
     g_main_context_iteration (NULL, TRUE);
 }
 
+typedef struct _ReplacedBacklightData
+{
+  MetaBacklight *backlight;
+  gulong handler_id;
+  gboolean was_connected;
+  gboolean disconnected;
+} ReplacedBacklightData;
+
+static void
+on_backlight_brightness_notified (MetaBacklight *backlight,
+                                  GParamSpec    *pspec,
+                                  gpointer       user_data)
+{
+}
+
+static void
+on_monitors_changed_backlight_replaced (MetaMonitorManager    *monitor_manager,
+                                        ReplacedBacklightData *data)
+{
+  /* Listeners of "monitors-changed", like the shell's brightness manager
+   * disconnecting from the replaced backlight, must still be able to
+   * access it. */
+  data->was_connected =
+    g_signal_handler_is_connected (data->backlight, data->handler_id);
+  g_signal_handler_disconnect (data->backlight, data->handler_id);
+  data->handler_id = 0;
+  data->disconnected = TRUE;
+}
+
+static void
+meta_test_backlight_ref_white_replaced (void)
+{
+  MetaBackend *backend = meta_context_get_backend (test_context);
+  MetaMonitorManager *monitor_manager =
+    meta_backend_get_monitor_manager (backend);
+  MetaColorManager *color_manager = meta_backend_get_color_manager (backend);
+  g_autoptr (MetaBacklight) old_backlight = NULL;
+  ReplacedBacklightData data = { 0, };
+  gulong valid_handler_id;
+  gulong monitors_changed_handler_id;
+  MetaColorDevice *color_device;
+  MetaMonitor *monitor;
+  MetaBacklight *backlight;
+
+  emulate_hotplug (&ref_white_test_case_setup);
+
+  monitor = meta_monitor_manager_get_monitors (monitor_manager)->data;
+  old_backlight = g_object_ref (meta_monitor_get_backlight (monitor));
+  data.backlight = old_backlight;
+  data.handler_id =
+    g_signal_connect (old_backlight, "notify::brightness",
+                      G_CALLBACK (on_backlight_brightness_notified), NULL);
+  valid_handler_id =
+    g_signal_connect (old_backlight, "notify::brightness",
+                      G_CALLBACK (on_backlight_brightness_notified), NULL);
+
+  monitors_changed_handler_id =
+    g_signal_connect (monitor_manager, "monitors-changed",
+                      G_CALLBACK (on_monitors_changed_backlight_replaced),
+                      &data);
+
+  meta_backlight_set_brightness (old_backlight, 140);
+  g_assert_true (meta_backlight_has_pending (old_backlight));
+
+  /* Re-applying the monitor configuration replaces the backlight of the
+   * still existing monitor. */
+  emulate_hotplug (&ref_white_test_case_setup);
+
+  g_clear_signal_handler (&monitors_changed_handler_id, monitor_manager);
+
+  /* The monitor was kept, but its backlight was replaced. */
+  g_assert_cmpuint (g_list_length (
+                      meta_monitor_manager_get_monitors (monitor_manager)),
+                    ==, 2);
+  g_assert_true (meta_monitor_manager_get_monitors (monitor_manager)->data ==
+                 monitor);
+  backlight = meta_monitor_get_backlight (monitor);
+  g_assert_true (backlight != old_backlight);
+
+  /* The replaced backlight was still valid while the "monitors-changed"
+   * listeners ran ... */
+  g_assert_true (data.was_connected);
+  g_assert_true (data.disconnected);
+  /* ... it was unassigned from the monitor, but stays valid for its
+   * reference holders ... */
+  g_assert_null (meta_backlight_get_monitor (old_backlight));
+  g_assert_true (g_signal_handler_is_connected (old_backlight,
+                                                valid_handler_id));
+  /* ... and its pending brightness change was cancelled. */
+  while (meta_backlight_has_pending (old_backlight))
+    g_main_context_iteration (NULL, TRUE);
+
+  color_device = meta_color_manager_get_color_device (color_manager, monitor);
+  g_assert_cmpfloat_with_epsilon (
+    meta_color_device_get_reference_luminance_factor (color_device),
+    1.0f, FLT_EPSILON);
+}
+
 int
 main (int   argc,
       char *argv[])
@@ -610,6 +708,8 @@ main (int   argc,
                    meta_test_backlight_ref_white_set);
   g_test_add_func ("/backends/backlight/ref-white/monitor-removed",
                    meta_test_backlight_ref_white_monitor_removed);
+  g_test_add_func ("/backends/backlight/ref-white/replaced",
+                   meta_test_backlight_ref_white_replaced);
   g_test_add_func ("/backends/backlight/sysfs/sanity",
                    meta_test_backlight_sysfs_sanity);
   g_test_add_func ("/backends/backlight/sysfs/set",
