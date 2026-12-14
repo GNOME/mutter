@@ -1559,6 +1559,7 @@ meta_screen_cast_stream_src_record_frame_with_timestamp (MetaScreenCastStreamSrc
             }
 
           record_result |= META_SCREEN_CAST_RECORD_RESULT_RECORDED_FRAME;
+          g_clear_pointer (&priv->damage, mtk_region_unref);
         }
       else
         {
