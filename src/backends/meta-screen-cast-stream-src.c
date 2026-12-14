@@ -429,6 +429,7 @@ meta_screen_cast_stream_src_paint_to_buffer (MetaScreenCastStreamSrc   *src,
                                              int                        stride,
                                              uint8_t                   *data,
                                              CoglPixelFormat            format,
+                                             MtkRegion                 *damage,
                                              GError                   **error)
 {
   MetaScreenCastStream *stream = meta_screen_cast_stream_src_get_stream (src);
@@ -462,12 +463,13 @@ meta_screen_cast_stream_src_paint_to_buffer (MetaScreenCastStreamSrc   *src,
   if (!framebuffer)
     return FALSE;
 
-  clutter_stage_paint_to_framebuffer (stage,
-                                      framebuffer,
-                                      area,
-                                      scale,
-                                      color_state,
-                                      paint_flags);
+  clutter_stage_paint_to_framebuffer_clipped (stage,
+                                              framebuffer,
+                                              area,
+                                              scale,
+                                              color_state,
+                                              damage,
+                                              paint_flags);
 
   bitmap = cogl_bitmap_new_for_data (cogl_context,
                                      width, height,

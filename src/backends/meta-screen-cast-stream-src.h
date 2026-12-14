@@ -163,6 +163,7 @@ gboolean meta_screen_cast_stream_src_paint_to_buffer (MetaScreenCastStreamSrc   
                                                       int                        stride,
                                                       uint8_t                   *data,
                                                       CoglPixelFormat            format,
+                                                      MtkRegion                 *damage,
                                                       GError                   **error);
 
 gboolean meta_screen_cast_stream_src_draw_cursor_into (MetaScreenCastStreamSrc  *src,
