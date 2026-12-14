@@ -230,7 +230,11 @@ on_skipped_paint (MetaStage        *stage,
   MetaScreenCastRecordFlag flags;
   MetaScreenCastPaintPhase paint_phase;
 
-  flags = META_SCREEN_CAST_RECORD_FLAG_CURSOR_ONLY;
+  if (meta_screen_cast_stream_src_has_damage (src))
+    flags = META_SCREEN_CAST_RECORD_FLAG_NONE;
+  else
+    flags = META_SCREEN_CAST_RECORD_FLAG_CURSOR_ONLY;
+
   paint_phase = META_SCREEN_CAST_PAINT_PHASE_DETACHED;
 
   meta_screen_cast_stream_src_accumulate_damage (src, flags, redraw_clip);

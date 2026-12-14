@@ -175,7 +175,11 @@ sync_cursor_state (MetaScreenCastAreaStreamSrc *area_src)
   if (is_redraw_queued (area_src))
     return;
 
-  flags = META_SCREEN_CAST_RECORD_FLAG_CURSOR_ONLY;
+  if (meta_screen_cast_stream_src_has_damage (src))
+    flags = META_SCREEN_CAST_RECORD_FLAG_NONE;
+  else
+    flags = META_SCREEN_CAST_RECORD_FLAG_CURSOR_ONLY;
+
   paint_phase = META_SCREEN_CAST_PAINT_PHASE_DETACHED;
   meta_screen_cast_stream_src_maybe_record_frame (src, flags,
                                                   paint_phase,

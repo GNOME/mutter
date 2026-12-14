@@ -1452,6 +1452,15 @@ meta_screen_cast_stream_src_accumulate_damage (MetaScreenCastStreamSrc  *src,
     priv->damage = g_steal_pointer (&damage);
 }
 
+gboolean
+meta_screen_cast_stream_src_has_damage (MetaScreenCastStreamSrc *src)
+{
+  MetaScreenCastStreamSrcPrivate *priv =
+    meta_screen_cast_stream_src_get_instance_private (src);
+
+  return priv->damage && !mtk_region_is_empty (priv->damage);
+}
+
 MetaScreenCastRecordResult
 meta_screen_cast_stream_src_record_frame_with_timestamp (MetaScreenCastStreamSrc  *src,
                                                          MetaScreenCastRecordFlag  flags,

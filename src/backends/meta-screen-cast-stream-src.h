@@ -127,6 +127,7 @@ gboolean meta_screen_cast_stream_src_is_enabled (MetaScreenCastStreamSrc *src);
 void meta_screen_cast_stream_src_accumulate_damage (MetaScreenCastStreamSrc  *src,
                                                     MetaScreenCastRecordFlag  flags,
                                                     const MtkRegion          *redraw_clip);
+gboolean meta_screen_cast_stream_src_has_damage (MetaScreenCastStreamSrc *src);
 
 MetaScreenCastRecordResult meta_screen_cast_stream_src_maybe_record_frame (MetaScreenCastStreamSrc  *src,
                                                                            MetaScreenCastRecordFlag  flags,
