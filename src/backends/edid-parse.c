@@ -94,7 +94,7 @@ meta_edid_info_new_parse (const uint8_t *edid,
           info->min_vert_rate_hz = range_limits->min_vert_rate_hz;
           break;
         default:
-            break;
+          break;
         }
     }
 

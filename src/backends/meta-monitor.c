@@ -279,7 +279,7 @@ meta_monitor_make_display_name (MetaMonitor *monitor)
   meta_monitor_get_physical_dimensions (monitor, &width_mm, &height_mm);
 
   if (meta_monitor_is_builtin (monitor))
-      return g_strdup (_("Built-in display"));
+    return g_strdup (_("Built-in display"));
 
   if (width_mm > 0 && height_mm > 0)
     {
@@ -312,7 +312,6 @@ meta_monitor_make_display_name (MetaMonitor *monitor)
 
   if (inches != NULL)
     {
-       /**/
       return g_strdup_printf (C_("This is a monitor vendor name, followed by a "
                                  "size in inches, like 'Dell 15\"'",
                                  "%s %s"),

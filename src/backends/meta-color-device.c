@@ -612,8 +612,8 @@ generate_color_device_props (MetaMonitor *monitor)
   add_device_property (device_props,
                        CD_DEVICE_PROPERTY_MODE,
                        meta_monitor_is_virtual (monitor) ?
-                         cd_device_mode_to_string (CD_DEVICE_MODE_VIRTUAL) :
-                         cd_device_mode_to_string (CD_DEVICE_MODE_PHYSICAL));
+                       cd_device_mode_to_string (CD_DEVICE_MODE_VIRTUAL) :
+                       cd_device_mode_to_string (CD_DEVICE_MODE_PHYSICAL));
   add_device_property (device_props,
                        CD_DEVICE_PROPERTY_COLORSPACE,
                        cd_colorspace_to_string (CD_COLORSPACE_RGB));
@@ -633,8 +633,8 @@ generate_color_device_props (MetaMonitor *monitor)
   add_device_property (device_props,
                        CD_DEVICE_METADATA_OUTPUT_PRIORITY,
                        meta_monitor_is_primary (monitor) ?
-                         CD_DEVICE_METADATA_OUTPUT_PRIORITY_PRIMARY :
-                         CD_DEVICE_METADATA_OUTPUT_PRIORITY_SECONDARY);
+                       CD_DEVICE_METADATA_OUTPUT_PRIORITY_PRIMARY :
+                       CD_DEVICE_METADATA_OUTPUT_PRIORITY_SECONDARY);
 
   edid_checksum_md5 = meta_monitor_get_edid_checksum_md5 (monitor);
   if (edid_checksum_md5)
