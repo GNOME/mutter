@@ -1372,14 +1372,17 @@ dequeue_pw_buffer (MetaScreenCastStreamSrc  *src,
 
 static void
 queue_pw_buffer (MetaScreenCastStreamSrc *src,
-                 struct pw_buffer        *buffer)
+                 struct pw_buffer        *buffer,
+                 gboolean                 bump_buffer_age)
 {
   MetaScreenCastStreamSrcPrivate *priv =
     meta_screen_cast_stream_src_get_instance_private (src);
   MetaScreenCastStreamBuffer *stream_buffer;
 
   stream_buffer = ensure_stream_buffer (buffer);
-  stream_buffer->age_sequence = priv->buffer_age_counter++;
+
+  if (bump_buffer_age)
+    stream_buffer->age_sequence = priv->buffer_age_counter++;
 
   pw_stream_queue_buffer (priv->pipewire_stream, buffer);
 }
@@ -1514,7 +1517,7 @@ meta_screen_cast_stream_src_record_frame_with_timestamp (MetaScreenCastStreamSrc
       if (header)
         header->flags = SPA_META_HEADER_FLAG_CORRUPTED;
 
-      queue_pw_buffer (src, buffer);
+      queue_pw_buffer (src, buffer, FALSE);
       return record_result;
     }
 
@@ -1578,14 +1581,6 @@ meta_screen_cast_stream_src_record_frame_with_timestamp (MetaScreenCastStreamSrc
       spa_data->chunk->flags = SPA_CHUNK_FLAG_CORRUPTED;
     }
 
-  if (spa_data->chunk->flags == SPA_CHUNK_FLAG_CORRUPTED)
-    {
-      g_clear_pointer (&damage, mtk_region_unref);
-      damage = mtk_region_create ();
-      do_record_frame (src, flags, paint_phase, buffer, damage, &error);
-      maybe_add_damaged_regions_metadata (src, spa_buffer, damage);
-    }
-
   record_result |= maybe_record_cursor (src, spa_buffer);
 
   priv->last_frame_timestamp_us = frame_timestamp_us;
@@ -1605,7 +1600,9 @@ meta_screen_cast_stream_src_record_frame_with_timestamp (MetaScreenCastStreamSrc
       meta_topic (META_DEBUG_SCREEN_CAST, "Queuing unsequenced PipeWire buffer");
     }
 
-  queue_pw_buffer (src, buffer);
+  queue_pw_buffer (src,
+                   buffer,
+                   !(spa_data->chunk->flags & SPA_CHUNK_FLAG_CORRUPTED));
 
   return record_result;
 }
@@ -3231,7 +3228,7 @@ meta_screen_cast_stream_src_queue_empty_buffer (MetaScreenCastStreamSrc *src)
                   buffer->buffer);
     }
 
-  queue_pw_buffer (src, buffer);
+  queue_pw_buffer (src, buffer, FALSE);
 }
 
 ClutterColorState *
