@@ -840,7 +840,7 @@ stage_paint:
     {
       MetaContext *context = meta_backend_get_context (backend);
       MetaDebugControl *debug_control = meta_context_get_debug_control (context);
-      ClutterPaintFlag paint_flags = CLUTTER_PAINT_FLAG_CLEAR;
+      ClutterPaintFlag paint_flags = CLUTTER_PAINT_FLAG_NONE;
       g_autoptr (ClutterColorState) blending_color_state = NULL;
       gboolean force_linear;
 
