@@ -26,10 +26,6 @@
 #include "cogl/cogl.h"
 #include <graphene.h>
 
-#ifdef HAVE_GNOME_DESKTOP
-#include <libgnome-desktop/gnome-pnp-ids.h>
-#endif
-
 #include "backends/meta-backend-private.h"
 #include "backends/meta-crtc.h"
 #include "backends/meta-display-config-shared.h"

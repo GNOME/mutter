@@ -170,11 +170,6 @@ if have_xwayland
   xau_dep = dependency('xau')
 endif
 
-have_gnome_desktop = get_option('libgnome_desktop')
-if have_gnome_desktop
-  gnome_desktop_dep = dependency('gnome-desktop-4')
-endif
-
 have_sound_player = get_option('sound_player')
 if have_sound_player
   libcanberra_dep = dependency('libcanberra', version: libcanberra_req)
@@ -547,7 +542,6 @@ cdata.set('HAVE_GLES2', have_gles2)
 cdata.set('HAVE_XWAYLAND', have_xwayland)
 cdata.set('HAVE_REMOTE_DESKTOP', have_remote_desktop)
 cdata.set('HAVE_DEVKIT', have_devkit)
-cdata.set('HAVE_GNOME_DESKTOP', have_gnome_desktop)
 cdata.set('HAVE_SOUND_PLAYER', have_sound_player)
 cdata.set('HAVE_LIBWACOM', have_libwacom)
 cdata.set('HAVE_LIBWACOM_GET_NUM_RINGS', have_libwacom_get_num_rings)
@@ -735,7 +729,6 @@ summary('EGL', have_egl, section: 'Rendering APIs')
 summary('XWayland', have_xwayland, section: 'Options')
 summary('Remote desktop', have_remote_desktop, section: 'Options')
 summary('Development Kit', have_devkit, section: 'Options')
-summary('libgnome-desktop', have_gnome_desktop, section: 'Options')
 summary('Sound player', have_sound_player, section: 'Options')
 summary('Wacom', have_libwacom, section: 'Options')
 summary('Fonts', have_fonts, section: 'Options')

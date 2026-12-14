@@ -18,9 +18,9 @@ $ toolbox enter mutter
 
 Most dependencies from the `main` branch will be satisfied like this but sometimes the `main` branch requires new or more up-to-date dependencies which must be installed manually. Those dependencies are usually also `meson` projects and can be installed into the `/usr` prefix of the `mutter` Toolbx container:
 ```sh
-⬢ # for example, if we the need the latest gnome-desktop:
-⬢ git clone https://gitlab.gnome.org/GNOME/gnome-desktop.git
-⬢ cd gnome-desktop
+⬢ # for example, if we the need the latest gsettings-desktop-schemas:
+⬢ git clone https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas.git
+⬢ cd gsettings-desktop-schemas
 ⬢ meson setup builddir --prefix=/usr
 ⬢ meson compile -C builddir
 ⬢ sudo meson install -C builddir

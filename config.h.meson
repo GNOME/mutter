@@ -46,9 +46,6 @@
 /* Defined if the devkit is enabled */
 #mesondefine HAVE_DEVKIT
 
-/* Defined if gnome-desktop is enabled */
-#mesondefine HAVE_GNOME_DESKTOP
-
 /* Defined if sound player is enabled */
 #mesondefine HAVE_SOUND_PLAYER
 
