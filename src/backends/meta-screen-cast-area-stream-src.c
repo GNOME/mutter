@@ -267,6 +267,10 @@ before_stage_painted (MetaStage        *stage,
     META_SCREEN_CAST_AREA_STREAM_SRC (user_data);
   MetaScreenCastStreamSrc *src = META_SCREEN_CAST_STREAM_SRC (area_src);
 
+  meta_screen_cast_stream_src_accumulate_damage (src,
+                                                 META_SCREEN_CAST_RECORD_FLAG_NONE,
+                                                 redraw_clip);
+
   if (area_src->maybe_record_idle_id)
     return;
 

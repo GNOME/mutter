@@ -203,9 +203,6 @@ stage_painted (MetaStage        *stage,
 
   if (!(record_result & META_SCREEN_CAST_RECORD_RESULT_RECORDED_FRAME))
     {
-      meta_screen_cast_stream_src_accumulate_damage (src,
-                                                     flags,
-                                                     redraw_clip);
       monitor_src->maybe_record_idle_id = g_idle_add_once (maybe_record_frame_on_idle,
                                                            src);
       g_source_set_name_by_id (monitor_src->maybe_record_idle_id,
@@ -223,10 +220,12 @@ before_stage_painted (MetaStage        *stage,
   MetaScreenCastMonitorStreamSrc *monitor_src =
     META_SCREEN_CAST_MONITOR_STREAM_SRC (user_data);
   MetaScreenCastStreamSrc *src = META_SCREEN_CAST_STREAM_SRC (monitor_src);
-  MetaScreenCastRecordFlag flags;
+  MetaScreenCastRecordFlag flags = META_SCREEN_CAST_RECORD_FLAG_NONE;
   MetaScreenCastRecordResult record_result =
     META_SCREEN_CAST_RECORD_RESULT_RECORDED_NOTHING;
   int64_t presentation_time_us;
+
+  meta_screen_cast_stream_src_accumulate_damage (src, flags, redraw_clip);
 
   if (monitor_src->maybe_record_idle_id)
     return;
@@ -237,8 +236,6 @@ before_stage_painted (MetaStage        *stage,
   if (!clutter_frame_get_expected_presentation_time (frame,
                                                      &presentation_time_us))
     presentation_time_us = g_get_monotonic_time ();
-
-  flags = META_SCREEN_CAST_RECORD_FLAG_NONE;
 
   if (meta_screen_cast_stream_src_uses_dma_bufs (src))
     {

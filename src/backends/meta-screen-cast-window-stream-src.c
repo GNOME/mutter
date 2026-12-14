@@ -434,6 +434,7 @@ record_frame (MetaScreenCastWindowStreamSrc *window_src,
   MetaScreenCastStreamSrc *src = META_SCREEN_CAST_STREAM_SRC (window_src);
   MetaScreenCastPaintPhase paint_phase;
 
+  meta_screen_cast_stream_src_accumulate_damage (src, flags, NULL);
   paint_phase = META_SCREEN_CAST_PAINT_PHASE_DETACHED;
   meta_screen_cast_stream_src_maybe_record_frame (src, flags,
                                                   paint_phase,

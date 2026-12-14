@@ -1477,8 +1477,6 @@ meta_screen_cast_stream_src_record_frame_with_timestamp (MetaScreenCastStreamSrc
                         PW_STREAM_STATE_STREAMING,
                         META_SCREEN_CAST_RECORD_RESULT_RECORDED_NOTHING);
 
-  meta_screen_cast_stream_src_accumulate_damage (src, flags, redraw_clip);
-
   meta_topic (META_DEBUG_SCREEN_CAST, "Recording %s frame on stream %u",
               flags & META_SCREEN_CAST_RECORD_FLAG_CURSOR_ONLY ?
               "cursor" : "full",
@@ -1653,7 +1651,6 @@ meta_screen_cast_stream_src_maybe_record_frame_with_timestamp (MetaScreenCastStr
                       "Skipped recording frame on stream %u, too early",
                       priv->node_id);
           meta_screen_cast_stream_src_queue_follow_up (src, flags);
-          meta_screen_cast_stream_src_accumulate_damage (src, flags, redraw_clip);
           return record_result;
         }
     }
