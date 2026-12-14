@@ -156,6 +156,14 @@ void meta_screen_cast_stream_src_request_process (MetaScreenCastStreamSrc *src);
 
 MetaScreenCastStream * meta_screen_cast_stream_src_get_stream (MetaScreenCastStreamSrc *src);
 
+void meta_screen_cast_stream_src_paint_to_framebuffer_clipped (MetaScreenCastStreamSrc *src,
+                                                               CoglFramebuffer   *framebuffer,
+                                                               MtkRectangle      *area,
+                                                               float              scale,
+                                                               ClutterColorState *color_state,
+                                                               MtkRegion         *damage,
+                                                               ClutterPaintFlag   paint_flags);
+
 gboolean meta_screen_cast_stream_src_paint_to_buffer (MetaScreenCastStreamSrc   *src,
                                                       ClutterColorState         *color_state,
                                                       CoglFramebuffer           *framebuffer,

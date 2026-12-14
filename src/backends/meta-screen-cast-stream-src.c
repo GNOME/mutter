@@ -484,6 +484,33 @@ damage_to_redraw_clip (MetaScreenCastStreamSrc *src,
   return redraw_clip;
 }
 
+void
+meta_screen_cast_stream_src_paint_to_framebuffer_clipped (MetaScreenCastStreamSrc *src,
+                                                          CoglFramebuffer   *framebuffer,
+                                                          MtkRectangle      *area,
+                                                          float              scale,
+                                                          ClutterColorState *color_state,
+                                                          MtkRegion         *damage,
+                                                          ClutterPaintFlag   paint_flags)
+{
+  MetaScreenCastStream *stream = meta_screen_cast_stream_src_get_stream (src);
+  MetaScreenCastSession *session = meta_screen_cast_stream_get_session (stream);
+  MetaScreenCast *screen_cast =
+    meta_screen_cast_session_get_screen_cast (session);
+  MetaBackend *backend = meta_screen_cast_get_backend (screen_cast);
+  ClutterStage *stage = CLUTTER_STAGE (meta_backend_get_stage (backend));
+  g_autoptr (MtkRegion) redraw_clip = NULL;
+
+  redraw_clip = damage_to_redraw_clip (src, damage);
+  clutter_stage_paint_to_framebuffer_clipped (stage,
+                                              framebuffer,
+                                              area,
+                                              scale,
+                                              color_state,
+                                              redraw_clip,
+                                              paint_flags);
+}
+
 gboolean
 meta_screen_cast_stream_src_paint_to_buffer (MetaScreenCastStreamSrc   *src,
                                              ClutterColorState         *color_state,
@@ -528,20 +555,17 @@ meta_screen_cast_stream_src_paint_to_buffer (MetaScreenCastStreamSrc   *src,
 
   if (!framebuffer)
     {
-      g_autoptr (MtkRegion) redraw_clip = NULL;
-
       framebuffer = ensure_framebuffer (src, cogl_context, width, height, error);
       if (!framebuffer)
         return FALSE;
 
-      redraw_clip = damage_to_redraw_clip (src, damage);
-      clutter_stage_paint_to_framebuffer_clipped (stage,
-                                                  framebuffer,
-                                                  area,
-                                                  scale,
-                                                  color_state,
-                                                  redraw_clip,
-                                                  paint_flags);
+      meta_screen_cast_stream_src_paint_to_framebuffer_clipped (src,
+                                                                framebuffer,
+                                                                area,
+                                                                scale,
+                                                                color_state,
+                                                                damage,
+                                                                paint_flags);
     }
 
   if (damage)

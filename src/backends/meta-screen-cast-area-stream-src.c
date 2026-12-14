@@ -496,17 +496,12 @@ meta_screen_cast_area_stream_src_record_to_framebuffer (MetaScreenCastStreamSrc 
                                                         MtkRegion                 *damage,
                                                         GError                   **error)
 {
-  MetaScreenCastAreaStreamSrc *area_src =
-    META_SCREEN_CAST_AREA_STREAM_SRC (src);
   MetaScreenCastStream *stream = meta_screen_cast_stream_src_get_stream (src);
   MetaScreenCastAreaStream *area_stream = META_SCREEN_CAST_AREA_STREAM (stream);
-  MetaBackend *backend = get_backend (area_src);
-  ClutterStage *stage;
   MtkRectangle *area;
   float scale;
   ClutterPaintFlag paint_flags = CLUTTER_PAINT_FLAG_CLEAR;
 
-  stage = CLUTTER_STAGE (meta_backend_get_stage (backend));
   area = meta_screen_cast_area_stream_get_area (area_stream);
   scale = meta_screen_cast_area_stream_get_scale (area_stream);
 
@@ -520,11 +515,13 @@ meta_screen_cast_area_stream_src_record_to_framebuffer (MetaScreenCastStreamSrc 
       paint_flags |= CLUTTER_PAINT_FLAG_FORCE_CURSORS;
       break;
     }
-  clutter_stage_paint_to_framebuffer_clipped (stage, framebuffer,
-                                              area, scale,
-                                              NULL,
-                                              damage,
-                                              paint_flags);
+  meta_screen_cast_stream_src_paint_to_framebuffer_clipped (src,
+                                                            framebuffer,
+                                                            area,
+                                                            scale,
+                                                            NULL,
+                                                            damage,
+                                                            paint_flags);
 
   return TRUE;
 }

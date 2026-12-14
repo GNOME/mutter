@@ -721,7 +721,6 @@ meta_screen_cast_monitor_stream_src_record_to_framebuffer (MetaScreenCastStreamS
   MetaScreenCastStream *stream = meta_screen_cast_stream_src_get_stream (src);
   MetaBackend *backend = get_backend (monitor_src);
   MetaRenderer *renderer = meta_backend_get_renderer (backend);
-  ClutterStage *stage = get_stage (monitor_src);
   MetaMonitor *monitor;
   MetaLogicalMonitor *logical_monitor;
   MetaRendererView *renderer_view;
@@ -876,13 +875,13 @@ stage_paint:
                                          error))
             return FALSE;
 
-          clutter_stage_paint_to_framebuffer_clipped (stage,
-                                                      blending_framebuffer,
-                                                      &logical_monitor_layout,
-                                                      view_scale,
-                                                      blending_color_state,
-                                                      damage,
-                                                      paint_flags);
+          meta_screen_cast_stream_src_paint_to_framebuffer_clipped (src,
+                                                                    blending_framebuffer,
+                                                                    &logical_monitor_layout,
+                                                                    view_scale,
+                                                                    blending_color_state,
+                                                                    damage,
+                                                                    paint_flags);
           cogl_framebuffer_draw_textured_rectangle (framebuffer,
                                                     blending_pipeline,
                                                     -1, 1, 1, -1,
@@ -891,13 +890,13 @@ stage_paint:
         }
       else
         {
-          clutter_stage_paint_to_framebuffer_clipped (stage,
-                                                      framebuffer,
-                                                      &logical_monitor_layout,
-                                                      view_scale,
-                                                      target_color_state,
-                                                      damage,
-                                                      paint_flags);
+          meta_screen_cast_stream_src_paint_to_framebuffer_clipped (src,
+                                                                    framebuffer,
+                                                                    &logical_monitor_layout,
+                                                                    view_scale,
+                                                                    target_color_state,
+                                                                    damage,
+                                                                    paint_flags);
         }
     }
 
