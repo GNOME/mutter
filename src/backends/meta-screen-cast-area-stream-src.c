@@ -181,9 +181,7 @@ sync_cursor_state (MetaScreenCastAreaStreamSrc *area_src)
     flags = META_SCREEN_CAST_RECORD_FLAG_CURSOR_ONLY;
 
   paint_phase = META_SCREEN_CAST_PAINT_PHASE_DETACHED;
-  meta_screen_cast_stream_src_maybe_record_frame (src, flags,
-                                                  paint_phase,
-                                                  NULL);
+  meta_screen_cast_stream_src_maybe_record_frame (src, flags, paint_phase);
 }
 
 static void
@@ -255,9 +253,7 @@ maybe_record_frame_on_idle (gpointer user_data)
 
   flags = META_SCREEN_CAST_RECORD_FLAG_NONE;
   paint_phase = META_SCREEN_CAST_PAINT_PHASE_DETACHED;
-  meta_screen_cast_stream_src_maybe_record_frame (src, flags,
-                                                  paint_phase,
-                                                  NULL);
+  meta_screen_cast_stream_src_maybe_record_frame (src, flags, paint_phase);
 }
 
 static void

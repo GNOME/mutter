@@ -213,10 +213,7 @@ on_after_paint (MetaStage        *stage,
 
   meta_screen_cast_stream_src_accumulate_damage (src, flags, redraw_clip);
 
-  meta_screen_cast_stream_src_record_frame (src,
-                                            flags,
-                                            paint_phase,
-                                            redraw_clip);
+  meta_screen_cast_stream_src_record_frame (src, flags, paint_phase);
 }
 
 static void
@@ -239,10 +236,7 @@ on_skipped_paint (MetaStage        *stage,
 
   meta_screen_cast_stream_src_accumulate_damage (src, flags, redraw_clip);
 
-  meta_screen_cast_stream_src_record_frame (src,
-                                            flags,
-                                            paint_phase,
-                                            redraw_clip);
+  meta_screen_cast_stream_src_record_frame (src, flags, paint_phase);
 }
 
 static void

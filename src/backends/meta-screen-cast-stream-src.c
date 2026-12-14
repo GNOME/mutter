@@ -1222,30 +1222,26 @@ maybe_add_damaged_regions_metadata (MetaScreenCastStreamSrc *src,
 MetaScreenCastRecordResult
 meta_screen_cast_stream_src_record_frame (MetaScreenCastStreamSrc  *src,
                                           MetaScreenCastRecordFlag  flags,
-                                          MetaScreenCastPaintPhase  paint_phase,
-                                          const MtkRegion          *redraw_clip)
+                                          MetaScreenCastPaintPhase  paint_phase)
 {
   int64_t now_us = g_get_monotonic_time ();
 
   return meta_screen_cast_stream_src_record_frame_with_timestamp (src,
                                                                   flags,
                                                                   paint_phase,
-                                                                  redraw_clip,
                                                                   now_us);
 }
 
 MetaScreenCastRecordResult
 meta_screen_cast_stream_src_maybe_record_frame (MetaScreenCastStreamSrc  *src,
                                                 MetaScreenCastRecordFlag  flags,
-                                                MetaScreenCastPaintPhase  paint_phase,
-                                                const MtkRegion          *redraw_clip)
+                                                MetaScreenCastPaintPhase  paint_phase)
 {
   int64_t now_us = g_get_monotonic_time ();
 
   return meta_screen_cast_stream_src_maybe_record_frame_with_timestamp (src,
                                                                         flags,
                                                                         paint_phase,
-                                                                        redraw_clip,
                                                                         now_us);
 }
 
@@ -1468,7 +1464,6 @@ MetaScreenCastRecordResult
 meta_screen_cast_stream_src_record_frame_with_timestamp (MetaScreenCastStreamSrc  *src,
                                                          MetaScreenCastRecordFlag  flags,
                                                          MetaScreenCastPaintPhase  paint_phase,
-                                                         const MtkRegion          *redraw_clip,
                                                          int64_t                   frame_timestamp_us)
 {
   MetaScreenCastStreamSrcPrivate *priv =
@@ -1611,7 +1606,6 @@ MetaScreenCastRecordResult
 meta_screen_cast_stream_src_maybe_record_frame_with_timestamp (MetaScreenCastStreamSrc  *src,
                                                                MetaScreenCastRecordFlag  flags,
                                                                MetaScreenCastPaintPhase  paint_phase,
-                                                               const MtkRegion          *redraw_clip,
                                                                int64_t                   frame_timestamp_us)
 {
   MetaScreenCastStreamSrcPrivate *priv =
@@ -1657,7 +1651,6 @@ meta_screen_cast_stream_src_maybe_record_frame_with_timestamp (MetaScreenCastStr
   return meta_screen_cast_stream_src_record_frame_with_timestamp (src,
                                                                   flags,
                                                                   paint_phase,
-                                                                  redraw_clip,
                                                                   frame_timestamp_us);
 }
 

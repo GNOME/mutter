@@ -131,24 +131,20 @@ gboolean meta_screen_cast_stream_src_has_damage (MetaScreenCastStreamSrc *src);
 
 MetaScreenCastRecordResult meta_screen_cast_stream_src_maybe_record_frame (MetaScreenCastStreamSrc  *src,
                                                                            MetaScreenCastRecordFlag  flags,
-                                                                           MetaScreenCastPaintPhase  paint_phase,
-                                                                           const MtkRegion          *redraw_clip);
+                                                                           MetaScreenCastPaintPhase  paint_phase);
 
 MetaScreenCastRecordResult meta_screen_cast_stream_src_maybe_record_frame_with_timestamp (MetaScreenCastStreamSrc  *src,
                                                                                           MetaScreenCastRecordFlag  flags,
                                                                                           MetaScreenCastPaintPhase  paint_phase,
-                                                                                          const MtkRegion          *redraw_clip,
                                                                                           int64_t                   frame_timestamp_us);
 
 MetaScreenCastRecordResult meta_screen_cast_stream_src_record_frame (MetaScreenCastStreamSrc  *src,
                                                                      MetaScreenCastRecordFlag  flags,
-                                                                     MetaScreenCastPaintPhase  paint_phase,
-                                                                     const MtkRegion          *redraw_clip);
+                                                                     MetaScreenCastPaintPhase  paint_phase);
 
 MetaScreenCastRecordResult meta_screen_cast_stream_src_record_frame_with_timestamp (MetaScreenCastStreamSrc  *src,
                                                                                     MetaScreenCastRecordFlag  flags,
                                                                                     MetaScreenCastPaintPhase  paint_phase,
-                                                                                    const MtkRegion          *redraw_clip,
                                                                                     int64_t                   frame_timestamp_us);
 
 gboolean meta_screen_cast_stream_src_is_driving (MetaScreenCastStreamSrc *src);

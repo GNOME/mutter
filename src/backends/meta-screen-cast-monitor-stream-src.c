@@ -152,18 +152,12 @@ maybe_record_frame_on_idle (gpointer user_data)
   MetaScreenCastStreamSrc *src = META_SCREEN_CAST_STREAM_SRC (monitor_src);
   MetaScreenCastPaintPhase paint_phase;
   MetaScreenCastRecordFlag flags;
-  MtkRectangle empty_rect;
-  g_autoptr (MtkRegion) empty_region = NULL;
 
   monitor_src->maybe_record_idle_id = 0;
 
   flags = META_SCREEN_CAST_RECORD_FLAG_NONE;
   paint_phase = META_SCREEN_CAST_PAINT_PHASE_DETACHED;
-  empty_rect.x = empty_rect.y = 0;
-  empty_rect.width = empty_rect.height = 0;
-  empty_region = mtk_region_create_rectangle (&empty_rect);
-  meta_screen_cast_stream_src_maybe_record_frame (src, flags, paint_phase,
-                                                  empty_region);
+  meta_screen_cast_stream_src_maybe_record_frame (src, flags, paint_phase);
 }
 
 static void
@@ -197,7 +191,6 @@ stage_painted (MetaStage        *stage,
         meta_screen_cast_stream_src_maybe_record_frame_with_timestamp (src,
                                                                        flags,
                                                                        paint_phase,
-                                                                       redraw_clip,
                                                                        presentation_time_us);
     }
 
@@ -246,7 +239,6 @@ before_stage_painted (MetaStage        *stage,
         meta_screen_cast_stream_src_maybe_record_frame_with_timestamp (src,
                                                                        flags,
                                                                        paint_phase,
-                                                                       redraw_clip,
                                                                        presentation_time_us);
     }
 
@@ -340,9 +332,7 @@ sync_cursor_state (MetaScreenCastMonitorStreamSrc *monitor_src)
     flags = META_SCREEN_CAST_RECORD_FLAG_CURSOR_ONLY;
 
   paint_phase = META_SCREEN_CAST_PAINT_PHASE_DETACHED;
-  meta_screen_cast_stream_src_maybe_record_frame (src, flags,
-                                                  paint_phase,
-                                                  NULL);
+  meta_screen_cast_stream_src_maybe_record_frame (src, flags, paint_phase);
 }
 
 static void

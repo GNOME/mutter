@@ -436,9 +436,7 @@ record_frame (MetaScreenCastWindowStreamSrc *window_src,
 
   meta_screen_cast_stream_src_accumulate_damage (src, flags, NULL);
   paint_phase = META_SCREEN_CAST_PAINT_PHASE_DETACHED;
-  meta_screen_cast_stream_src_maybe_record_frame (src, flags,
-                                                  paint_phase,
-                                                  NULL);
+  meta_screen_cast_stream_src_maybe_record_frame (src, flags, paint_phase);
 }
 
 static gboolean
