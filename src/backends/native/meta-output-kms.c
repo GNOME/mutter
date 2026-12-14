@@ -497,7 +497,8 @@ meta_output_kms_create_backlight (MetaOutput  *output,
        * based backlight to 100% because in case it actually does work, we could
        * never reach 100% with the ref-white alone.
        */
-      backlight_sysfs = meta_backlight_sysfs_new (backend, output_info,
+      backlight_sysfs = meta_backlight_sysfs_new (backend, monitor,
+                                                  output_info,
                                                   0, 0, NULL);
       if (backlight_sysfs)
         {
@@ -518,7 +519,7 @@ meta_output_kms_create_backlight (MetaOutput  *output,
     }
   else
     {
-      backlight_sysfs = meta_backlight_sysfs_new (backend,
+      backlight_sysfs = meta_backlight_sysfs_new (backend, monitor,
                                                   output_info,
                                                   0, content_adaptive_max,
                                                   &local_error);

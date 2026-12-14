@@ -39,6 +39,7 @@ meta_output_test_create_backlight (MetaOutput  *output,
 {
   MetaOutputTest *output_test = META_OUTPUT_TEST (output);
   MetaBackend *backend = meta_gpu_get_backend (meta_output_get_gpu (output));
+  MetaMonitor *monitor = meta_output_get_monitor (output);
 
   switch (output_test->backlight_type)
     {
@@ -46,12 +47,13 @@ meta_output_test_create_backlight (MetaOutput  *output,
       return META_BACKLIGHT (g_object_new (META_TYPE_BACKLIGHT_TEST,
                                            "backend", backend,
                                            "name", meta_output_get_name (output),
+                                           "monitor", monitor,
                                            "brightness-min", output_test->backlight_min,
                                            "brightness-max", output_test->backlight_max,
                                            "brightness", output_test->backlight_max,
                                            NULL));
     case META_OUTPUT_TEST_BACKLIGHT_SYSFS:
-      return META_BACKLIGHT (meta_backlight_sysfs_new (backend,
+      return META_BACKLIGHT (meta_backlight_sysfs_new (backend, monitor,
                                                        meta_output_get_info (output),
                                                        0, 0,
                                                        error));

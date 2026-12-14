@@ -19,6 +19,7 @@
 
 #include "core/util-private.h"
 #include "meta/meta-backlight.h"
+#include "meta/meta-monitor.h"
 
 #include <glib-object.h>
 
@@ -35,11 +36,20 @@ struct _MetaBacklightClass
   int (* set_brightness_finish) (MetaBacklight  *backlight,
                                  GAsyncResult   *result,
                                  GError        **error);
+
+  void (* assign) (MetaBacklight *backlight,
+                   MetaMonitor   *monitor);
 };
 
 MetaBackend * meta_backlight_get_backend (MetaBacklight *backlight);
 
 const char * meta_backlight_get_name (MetaBacklight *backlight);
+
+void meta_backlight_assign (MetaBacklight *backlight,
+                            MetaMonitor   *monitor);
+
+META_EXPORT_TEST
+MetaMonitor * meta_backlight_get_monitor (MetaBacklight *backlight);
 
 void meta_backlight_update_brightness_target (MetaBacklight *backlight,
                                               int            brightness);

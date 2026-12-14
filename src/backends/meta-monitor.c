@@ -723,6 +723,7 @@ meta_monitor_dispose (GObject *object)
 
   if (priv->backlight)
     {
+      meta_backlight_assign (priv->backlight, NULL);
       g_object_run_dispose (G_OBJECT (priv->backlight));
       g_clear_object (&priv->backlight);
     }
@@ -1034,6 +1035,7 @@ meta_monitor_create_backlight (MetaMonitor *monitor)
 
   if (priv->backlight)
     {
+      meta_backlight_assign (priv->backlight, NULL);
       g_object_run_dispose (G_OBJECT (priv->backlight));
       g_clear_object (&priv->backlight);
     }

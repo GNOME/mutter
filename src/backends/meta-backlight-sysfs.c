@@ -299,6 +299,7 @@ get_session_proxy (MetaBackend *backend)
 
 MetaBacklightSysfs *
 meta_backlight_sysfs_new (MetaBackend           *backend,
+                          MetaMonitor           *monitor,
                           const MetaOutputInfo  *output_info,
                           int                    content_adaptive_min,
                           int                    content_adaptive_max,
@@ -350,6 +351,7 @@ meta_backlight_sysfs_new (MetaBackend           *backend,
   backlight = g_object_new (META_TYPE_BACKLIGHT_SYSFS,
                             "backend", backend,
                             "name", output_info->name,
+                            "monitor", monitor,
                             "brightness-min", min,
                             "brightness-max", max,
                             "content-adaptive-min", content_adaptive_min,

@@ -29,6 +29,7 @@ enum
 
   PROP_BACKEND,
   PROP_NAME,
+  PROP_MONITOR,
 
   PROP_BRIGHTNESS_MIN,
   PROP_BRIGHTNESS_MAX,
@@ -46,6 +47,8 @@ typedef struct _MetaBacklightPrivate
 {
   MetaBackend *backend;
   char *name;
+
+  MetaMonitor *monitor; /* (unowned) */
 
   GCancellable *cancellable;
 
@@ -79,6 +82,32 @@ meta_backlight_get_name (MetaBacklight *backlight)
   MetaBacklightPrivate *priv = meta_backlight_get_instance_private (backlight);
 
   return priv->name;
+}
+
+static void
+meta_backlight_real_assign (MetaBacklight *backlight,
+                            MetaMonitor   *monitor)
+{
+  MetaBacklightPrivate *priv = meta_backlight_get_instance_private (backlight);
+
+  priv->monitor = monitor;
+}
+
+void
+meta_backlight_assign (MetaBacklight *backlight,
+                       MetaMonitor   *monitor)
+{
+  g_return_if_fail (META_IS_BACKLIGHT (backlight));
+
+  META_BACKLIGHT_GET_CLASS (backlight)->assign (backlight, monitor);
+}
+
+MetaMonitor *
+meta_backlight_get_monitor (MetaBacklight *backlight)
+{
+  MetaBacklightPrivate *priv = meta_backlight_get_instance_private (backlight);
+
+  return priv->monitor;
 }
 
 gboolean
@@ -369,6 +398,9 @@ meta_backlight_set_property (GObject      *object,
     case PROP_NAME:
       priv->name = g_strdup (g_value_get_string (value));
       break;
+    case PROP_MONITOR:
+      priv->monitor = g_value_get_object (value);
+      break;
     case PROP_BRIGHTNESS_MIN:
       priv->brightness_min = g_value_get_int (value);
       break;
@@ -408,6 +440,9 @@ meta_backlight_get_property (GObject    *object,
       break;
     case PROP_NAME:
       g_value_set_string (value, priv->name);
+      break;
+    case PROP_MONITOR:
+      g_value_set_object (value, priv->monitor);
       break;
     case PROP_BRIGHTNESS_MIN:
       g_value_set_int (value, priv->brightness_min);
@@ -458,6 +493,8 @@ meta_backlight_constructed (GObject *object)
                            backlight,
                            G_CONNECT_DEFAULT);
 
+  meta_backlight_assign (backlight, priv->monitor);
+
   G_OBJECT_CLASS (meta_backlight_parent_class)->constructed (object);
 }
 
@@ -486,6 +523,8 @@ meta_backlight_class_init (MetaBacklightClass *klass)
   object_class->get_property = meta_backlight_get_property;
   object_class->set_property = meta_backlight_set_property;
 
+  klass->assign = meta_backlight_real_assign;
+
   obj_props[PROP_BACKEND] =
     g_param_spec_object ("backend", NULL, NULL,
                          META_TYPE_BACKEND,
@@ -495,6 +534,12 @@ meta_backlight_class_init (MetaBacklightClass *klass)
   obj_props[PROP_NAME] =
     g_param_spec_string ("name", NULL, NULL,
                          "unknown",
+                         G_PARAM_READWRITE |
+                         G_PARAM_CONSTRUCT_ONLY |
+                         G_PARAM_STATIC_STRINGS);
+  obj_props[PROP_MONITOR] =
+    g_param_spec_object ("monitor", NULL, NULL,
+                         META_TYPE_MONITOR,
                          G_PARAM_READWRITE |
                          G_PARAM_CONSTRUCT_ONLY |
                          G_PARAM_STATIC_STRINGS);
