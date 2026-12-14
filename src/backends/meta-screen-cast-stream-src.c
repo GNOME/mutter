@@ -1063,6 +1063,7 @@ do_record_frame (MetaScreenCastStreamSrc   *src,
   struct spa_data *spa_data = &spa_buffer->datas[0];
   MetaScreenCastStreamBuffer *stream_buffer;
   g_autoptr (MtkRegion) damage = NULL;
+  gboolean result;
   int buffer_age;
 
   stream_buffer = ensure_stream_buffer (buffer);
@@ -1099,8 +1100,6 @@ do_record_frame (MetaScreenCastStreamSrc   *src,
       damage = mtk_region_create_rectangle (&full_rect);
     }
 
-  clutter_damage_history_step (priv->damage_history);
-
   if (spa_data->data || spa_data->type == SPA_DATA_MemFd)
     {
       int width = priv->video_format.size.width;
@@ -1110,15 +1109,15 @@ do_record_frame (MetaScreenCastStreamSrc   *src,
       COGL_TRACE_BEGIN_SCOPED (RecordToBuffer,
                                "Meta::ScreenCastStreamSrc::record_to_buffer()");
 
-      return meta_screen_cast_stream_src_record_to_buffer (src,
-                                                           flags,
-                                                           paint_phase,
-                                                           width,
-                                                           height,
-                                                           stride,
-                                                           spa_data->data,
-                                                           damage,
-                                                           error);
+      result = meta_screen_cast_stream_src_record_to_buffer (src,
+                                                             flags,
+                                                             paint_phase,
+                                                             width,
+                                                             height,
+                                                             stride,
+                                                             spa_data->data,
+                                                             damage,
+                                                             error);
     }
   else if (spa_data->type == SPA_DATA_DmaBuf)
     {
@@ -1127,7 +1126,6 @@ do_record_frame (MetaScreenCastStreamSrc   *src,
                              GINT_TO_POINTER (spa_data->fd));
       CoglFramebuffer *dmabuf_fbo =
         cogl_dma_buf_handle_get_framebuffer (dmabuf_handle);
-      gboolean result;
 
       COGL_TRACE_BEGIN_SCOPED (RecordToFramebuffer,
                                "Meta::ScreenCastStreamSrc::record_to_framebuffer()");
@@ -1140,13 +1138,18 @@ do_record_frame (MetaScreenCastStreamSrc   *src,
 
       if (result)
         maybe_set_sync_points (src, spa_buffer);
-
-      return result;
+    }
+  else
+    {
+      g_set_error (error, G_IO_ERROR, G_IO_ERROR_FAILED,
+                   "Unknown SPA buffer type %u", spa_data->type);
+      return FALSE;
     }
 
-  g_set_error (error, G_IO_ERROR, G_IO_ERROR_FAILED,
-               "Unknown SPA buffer type %u", spa_data->type);
-  return FALSE;
+  if (result)
+    clutter_damage_history_step (priv->damage_history);
+
+  return result;
 }
 
 gboolean
