@@ -135,3 +135,14 @@ OPTIONS+=( "${DESTDIRS[@]/#/--destdir=}" )
 SCRIPTS_DIR="$(dirname $0)"
 
 pip_install ruff==0.16.4
+
+if ! check_gsettings_key org.gnome.login-screen banner-message-mode ||
+   ! check_gsettings_key org.gnome.login-screen banner-message-title ||
+   ! check_gsettings_key org.gnome.login-screen banner-message-button
+then
+  ./$SCRIPTS_DIR/install-meson-project.sh \
+    "${OPTIONS[@]}" \
+    --commit=ff5d85bed9b162f959b9147611d835bc63b0c836 \
+    https://gitlab.gnome.org/GNOME/gdm.git \
+    main
+fi
