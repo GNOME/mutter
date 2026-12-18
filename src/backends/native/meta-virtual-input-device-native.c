@@ -74,7 +74,8 @@ typedef struct
 typedef struct
 {
   uint64_t time_us;
-  ClutterScrollDirection direction;
+  int32_t dx_value120;
+  int32_t dy_value120;
   ClutterScrollSource scroll_source;
 } MetaVirtualEventScrollDiscrete;
 
@@ -669,35 +670,6 @@ meta_virtual_input_device_native_notify_keyval (ClutterVirtualInputDevice *virtu
   g_object_unref (task);
 }
 
-static void
-direction_to_discrete (ClutterScrollDirection direction,
-                       double                *discrete_dx,
-                       double                *discrete_dy)
-{
-  switch (direction)
-    {
-    case CLUTTER_SCROLL_UP:
-      *discrete_dx = 0.0;
-      *discrete_dy = -1.0;
-      break;
-    case CLUTTER_SCROLL_DOWN:
-      *discrete_dx = 0.0;
-      *discrete_dy = 1.0;
-      break;
-    case CLUTTER_SCROLL_LEFT:
-      *discrete_dx = -1.0;
-      *discrete_dy = 0.0;
-      break;
-    case CLUTTER_SCROLL_RIGHT:
-      *discrete_dx = 1.0;
-      *discrete_dy = 0.0;
-      break;
-    case CLUTTER_SCROLL_SMOOTH:
-      g_assert_not_reached ();
-      break;
-    }
-}
-
 static gboolean
 notify_scroll_discrete_in_impl (GTask *task)
 {
@@ -707,18 +679,14 @@ notify_scroll_discrete_in_impl (GTask *task)
     meta_virtual_input_device_native_get_seat_native (virtual_native);
   MetaSeatImpl *seat = seat_native->impl;
   MetaVirtualEventScrollDiscrete *event = g_task_get_task_data (task);
-  double discrete_dx = 0.0, discrete_dy = 0.0;
 
   if (event->time_us == CLUTTER_CURRENT_TIME)
     event->time_us = g_get_monotonic_time ();
 
-  direction_to_discrete (event->direction, &discrete_dx, &discrete_dy);
-
   meta_seat_impl_notify_scroll_discrete_in_impl (seat,
                                                  virtual_native->impl_state->device,
                                                  event->time_us,
-                                                 discrete_dx * 120.0,
-                                                 discrete_dy * 120.0,
+                                                 event->dx_value120, event->dy_value120,
                                                  event->scroll_source);
 
   g_task_return_boolean (task, TRUE);
@@ -728,7 +696,8 @@ notify_scroll_discrete_in_impl (GTask *task)
 static void
 meta_virtual_input_device_native_notify_scroll_discrete (ClutterVirtualInputDevice *virtual_device,
                                                          uint64_t                   time_us,
-                                                         ClutterScrollDirection     direction,
+                                                         int32_t                    dx_value120,
+                                                         int32_t                    dy_value120,
                                                          ClutterScrollSource        scroll_source)
 {
   MetaVirtualEventScrollDiscrete *event;
@@ -742,7 +711,8 @@ meta_virtual_input_device_native_notify_scroll_discrete (ClutterVirtualInputDevi
 
   event = g_new0 (MetaVirtualEventScrollDiscrete, 1);
   event->time_us = time_us;
-  event->direction = direction;
+  event->dx_value120 = dx_value120;
+  event->dy_value120 = dy_value120;
   event->scroll_source = scroll_source;
 
   task = g_task_new (virtual_device, NULL, NULL, NULL);

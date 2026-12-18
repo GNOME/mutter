@@ -588,7 +588,7 @@ handle_scroll_discrete (MetaEisClient    *client,
         {
           clutter_virtual_input_device_notify_scroll_discrete (device->device,
                                                                g_get_monotonic_time (),
-                                                               CLUTTER_SCROLL_RIGHT,
+                                                               120, 0,
                                                                CLUTTER_SCROLL_SOURCE_WHEEL);
           dx--;
         }
@@ -596,7 +596,7 @@ handle_scroll_discrete (MetaEisClient    *client,
         {
           clutter_virtual_input_device_notify_scroll_discrete (device->device,
                                                                g_get_monotonic_time (),
-                                                               CLUTTER_SCROLL_LEFT,
+                                                               -120, 0,
                                                                CLUTTER_SCROLL_SOURCE_WHEEL);
           dx++;
         }
@@ -605,7 +605,7 @@ handle_scroll_discrete (MetaEisClient    *client,
         {
           clutter_virtual_input_device_notify_scroll_discrete (device->device,
                                                                g_get_monotonic_time (),
-                                                               CLUTTER_SCROLL_DOWN,
+                                                               0, 120,
                                                                CLUTTER_SCROLL_SOURCE_WHEEL);
           dy--;
         }
@@ -613,7 +613,7 @@ handle_scroll_discrete (MetaEisClient    *client,
         {
           clutter_virtual_input_device_notify_scroll_discrete (device->device,
                                                                g_get_monotonic_time (),
-                                                               CLUTTER_SCROLL_UP,
+                                                               0, -120,
                                                                CLUTTER_SCROLL_SOURCE_WHEEL);
           dy++;
         }

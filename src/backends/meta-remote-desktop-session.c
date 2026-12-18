@@ -700,23 +700,6 @@ handle_notify_pointer_axis (MetaDBusRemoteDesktopSession *skeleton,
   return G_DBUS_METHOD_INVOCATION_HANDLED;
 }
 
-static ClutterScrollDirection
-discrete_steps_to_scroll_direction (unsigned int axis,
-                                    int          steps)
-{
-  if (axis == 0 && steps < 0)
-    return CLUTTER_SCROLL_UP;
-  if (axis == 0 && steps > 0)
-    return CLUTTER_SCROLL_DOWN;
-  if (axis == 1 && steps < 0)
-    return CLUTTER_SCROLL_LEFT;
-  if (axis == 1 && steps > 0)
-    return CLUTTER_SCROLL_RIGHT;
-
-  g_assert_not_reached ();
-  return 0;
-}
-
 static gboolean
 handle_notify_pointer_axis_discrete (MetaDBusRemoteDesktopSession *skeleton,
                                      GDBusMethodInvocation        *invocation,
@@ -724,7 +707,7 @@ handle_notify_pointer_axis_discrete (MetaDBusRemoteDesktopSession *skeleton,
                                      int                           steps)
 {
   MetaRemoteDesktopSession *session = META_REMOTE_DESKTOP_SESSION (skeleton);
-  ClutterScrollDirection direction;
+  int value120;
   int step_count;
 
   if (!meta_remote_desktop_session_check_can_notify (session, invocation))
@@ -753,12 +736,13 @@ handle_notify_pointer_axis_discrete (MetaDBusRemoteDesktopSession *skeleton,
    * considered as discrete steps. The device that produces such scroll events
    * is the scroll wheel, so pretend that is the scroll source.
    */
-  direction = discrete_steps_to_scroll_direction (axis, steps);
+  value120 = steps > 0 ? 120 : -120;
 
   for (step_count = 0; step_count < abs (steps); step_count++)
     clutter_virtual_input_device_notify_scroll_discrete (session->virtual_pointer,
                                                          CLUTTER_CURRENT_TIME,
-                                                         direction,
+                                                         axis == 1 ? value120 : 0,
+                                                         axis == 0 ? value120 : 0,
                                                          CLUTTER_SCROLL_SOURCE_WHEEL);
 
   meta_dbus_remote_desktop_session_complete_notify_pointer_axis_discrete (skeleton,

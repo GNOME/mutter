@@ -80,7 +80,8 @@ struct _ClutterVirtualInputDeviceClass
 
   void (*notify_scroll_discrete) (ClutterVirtualInputDevice *virtual_device,
                                   uint64_t                   time_us,
-                                  ClutterScrollDirection     direction,
+                                  int32_t                    dx_value120,
+                                  int32_t                    dy_value120,
                                   ClutterScrollSource        scroll_source);
 
   void (*notify_scroll_continuous) (ClutterVirtualInputDevice *virtual_device,
@@ -140,7 +141,8 @@ void clutter_virtual_input_device_notify_keyval (ClutterVirtualInputDevice *virt
 CLUTTER_EXPORT
 void clutter_virtual_input_device_notify_scroll_discrete (ClutterVirtualInputDevice *virtual_device,
                                                           uint64_t                   time_us,
-                                                          ClutterScrollDirection     direction,
+                                                          int32_t                    dx_value120,
+                                                          int32_t                    dy_value120,
                                                           ClutterScrollSource        scroll_source);
 
 CLUTTER_EXPORT
