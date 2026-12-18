@@ -1340,6 +1340,7 @@ meta_seat_impl_notify_scroll_discrete_in_impl (MetaSeatImpl        *seat_impl,
   MetaInputDeviceNative *evdev_device;
   double dx = 0, dy = 0;
   int low_res_value = 0;
+  int i;
 
   /* Convert into DISCRETE_SCROLL_STEP range. 120/DISCRETE_SCROLL_STEP = 12.0 */
   dx = dx_value120 / 12.0;
@@ -1379,9 +1380,13 @@ meta_seat_impl_notify_scroll_discrete_in_impl (MetaSeatImpl        *seat_impl,
       if (low_res_value == 0)
         low_res_value = (dx_value120 > 0) ? 1 : -1;
 
-      notify_scroll_discrete (input_device, NULL, time_us,
-                              discrete_to_direction (low_res_value, 0),
-                              scroll_source, FALSE);
+      for (i = 0; i < abs (low_res_value); i++)
+        {
+          notify_scroll_discrete (input_device, NULL, time_us,
+                                  discrete_to_direction (low_res_value, 0),
+                                  scroll_source, FALSE);
+        }
+
       evdev_device->value120.acc_dx -= (low_res_value * 120);
     }
 
@@ -1391,9 +1396,13 @@ meta_seat_impl_notify_scroll_discrete_in_impl (MetaSeatImpl        *seat_impl,
       if (low_res_value == 0)
         low_res_value = (dy_value120 > 0) ? 1 : -1;
 
-      notify_scroll_discrete (input_device, NULL, time_us,
-                              discrete_to_direction (0, low_res_value),
-                              scroll_source, FALSE);
+      for (i = 0; i < abs (low_res_value); i++)
+        {
+          notify_scroll_discrete (input_device, NULL, time_us,
+                                  discrete_to_direction (0, low_res_value),
+                                  scroll_source, FALSE);
+        }
+
       evdev_device->value120.acc_dy -= (low_res_value * 120);
     }
 }
