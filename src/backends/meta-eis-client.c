@@ -586,7 +586,7 @@ handle_scroll_discrete (MetaEisClient    *client,
     {
       if (dx > 0)
         {
-          clutter_virtual_input_device_notify_discrete_scroll (device->device,
+          clutter_virtual_input_device_notify_scroll_discrete (device->device,
                                                                g_get_monotonic_time (),
                                                                CLUTTER_SCROLL_RIGHT,
                                                                CLUTTER_SCROLL_SOURCE_WHEEL);
@@ -594,7 +594,7 @@ handle_scroll_discrete (MetaEisClient    *client,
         }
       else if (dx < 0)
         {
-          clutter_virtual_input_device_notify_discrete_scroll (device->device,
+          clutter_virtual_input_device_notify_scroll_discrete (device->device,
                                                                g_get_monotonic_time (),
                                                                CLUTTER_SCROLL_LEFT,
                                                                CLUTTER_SCROLL_SOURCE_WHEEL);
@@ -603,7 +603,7 @@ handle_scroll_discrete (MetaEisClient    *client,
 
       if (dy > 0)
         {
-          clutter_virtual_input_device_notify_discrete_scroll (device->device,
+          clutter_virtual_input_device_notify_scroll_discrete (device->device,
                                                                g_get_monotonic_time (),
                                                                CLUTTER_SCROLL_DOWN,
                                                                CLUTTER_SCROLL_SOURCE_WHEEL);
@@ -611,7 +611,7 @@ handle_scroll_discrete (MetaEisClient    *client,
         }
       else if (dy < 0)
         {
-          clutter_virtual_input_device_notify_discrete_scroll (device->device,
+          clutter_virtual_input_device_notify_scroll_discrete (device->device,
                                                                g_get_monotonic_time (),
                                                                CLUTTER_SCROLL_UP,
                                                                CLUTTER_SCROLL_SOURCE_WHEEL);

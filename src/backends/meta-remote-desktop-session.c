@@ -756,7 +756,7 @@ handle_notify_pointer_axis_discrete (MetaDBusRemoteDesktopSession *skeleton,
   direction = discrete_steps_to_scroll_direction (axis, steps);
 
   for (step_count = 0; step_count < abs (steps); step_count++)
-    clutter_virtual_input_device_notify_discrete_scroll (session->virtual_pointer,
+    clutter_virtual_input_device_notify_scroll_discrete (session->virtual_pointer,
                                                          CLUTTER_CURRENT_TIME,
                                                          direction,
                                                          CLUTTER_SCROLL_SOURCE_WHEEL);

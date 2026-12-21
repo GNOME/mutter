@@ -1195,7 +1195,7 @@ notify_scroll (ClutterInputDevice       *input_device,
 }
 
 static void
-notify_discrete_scroll (ClutterInputDevice     *input_device,
+notify_scroll_discrete (ClutterInputDevice     *input_device,
                         ClutterInputDeviceTool *tool,
                         uint64_t                time_us,
                         ClutterScrollDirection  direction,
@@ -1243,7 +1243,7 @@ notify_discrete_scroll (ClutterInputDevice     *input_device,
 }
 
 static void
-check_notify_discrete_scroll (MetaSeatImpl       *seat_impl,
+check_notify_scroll_discrete (MetaSeatImpl       *seat_impl,
                               ClutterInputDevice *device,
                               uint64_t            time_us,
                               ClutterScrollSource scroll_source)
@@ -1257,7 +1257,7 @@ check_notify_discrete_scroll (MetaSeatImpl       *seat_impl,
 
   for (i = 0; i < n_xscrolls; i++)
     {
-      notify_discrete_scroll (device, NULL, time_us,
+      notify_scroll_discrete (device, NULL, time_us,
                               seat_impl->accum_scroll_dx > 0 ?
                               CLUTTER_SCROLL_RIGHT : CLUTTER_SCROLL_LEFT,
                               scroll_source, TRUE);
@@ -1265,7 +1265,7 @@ check_notify_discrete_scroll (MetaSeatImpl       *seat_impl,
 
   for (i = 0; i < n_yscrolls; i++)
     {
-      notify_discrete_scroll (device, NULL, time_us,
+      notify_scroll_discrete (device, NULL, time_us,
                               seat_impl->accum_scroll_dy > 0 ?
                               CLUTTER_SCROLL_DOWN : CLUTTER_SCROLL_UP,
                               scroll_source, TRUE);
@@ -1298,7 +1298,7 @@ meta_seat_impl_notify_scroll_continuous_in_impl (MetaSeatImpl             *seat_
 
   notify_scroll (input_device, time_us, dx, dy, scroll_source,
                  finish_flags, FALSE);
-  check_notify_discrete_scroll (seat_impl, input_device, time_us, scroll_source);
+  check_notify_scroll_discrete (seat_impl, input_device, time_us, scroll_source);
 }
 
 static ClutterScrollDirection
@@ -1330,7 +1330,7 @@ should_reset_discrete_acc (double current_delta,
 }
 
 void
-meta_seat_impl_notify_discrete_scroll_in_impl (MetaSeatImpl        *seat_impl,
+meta_seat_impl_notify_scroll_discrete_in_impl (MetaSeatImpl        *seat_impl,
                                                ClutterInputDevice  *input_device,
                                                uint64_t             time_us,
                                                double               dx_value120,
@@ -1379,7 +1379,7 @@ meta_seat_impl_notify_discrete_scroll_in_impl (MetaSeatImpl        *seat_impl,
       if (low_res_value == 0)
         low_res_value = (dx_value120 > 0) ? 1 : -1;
 
-      notify_discrete_scroll (input_device, NULL, time_us,
+      notify_scroll_discrete (input_device, NULL, time_us,
                               discrete_to_direction (low_res_value, 0),
                               scroll_source, FALSE);
       evdev_device->value120.acc_dx -= (low_res_value * 120);
@@ -1391,7 +1391,7 @@ meta_seat_impl_notify_discrete_scroll_in_impl (MetaSeatImpl        *seat_impl,
       if (low_res_value == 0)
         low_res_value = (dy_value120 > 0) ? 1 : -1;
 
-      notify_discrete_scroll (input_device, NULL, time_us,
+      notify_scroll_discrete (input_device, NULL, time_us,
                               discrete_to_direction (0, low_res_value),
                               scroll_source, FALSE);
       evdev_device->value120.acc_dy -= (low_res_value * 120);
@@ -2299,7 +2299,7 @@ notify_discrete_axis (MetaSeatImpl                  *seat_impl,
           axis_event, LIBINPUT_POINTER_AXIS_SCROLL_VERTICAL);
     }
 
-  meta_seat_impl_notify_discrete_scroll_in_impl (seat_impl, device,
+  meta_seat_impl_notify_scroll_discrete_in_impl (seat_impl, device,
                                                  time_us,
                                                  dx_value120, dy_value120,
                                                  scroll_source);
@@ -2370,7 +2370,7 @@ process_tablet_axis (MetaSeatImpl          *seat_impl,
       /* Send down a scroll event as well, so Clutter widgetry does not require
        * special handling of the wheel axis.
        */
-      notify_discrete_scroll (device, evdev_device->last_tool,
+      notify_scroll_discrete (device, evdev_device->last_tool,
                               time,
                               ((axes[CLUTTER_INPUT_AXIS_WHEEL] > 0.0) ==
                                meta_input_device_native_has_scroll_inverted (evdev_device)) ?

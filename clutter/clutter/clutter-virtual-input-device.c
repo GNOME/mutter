@@ -114,7 +114,7 @@ clutter_virtual_input_device_notify_keyval (ClutterVirtualInputDevice *virtual_d
 }
 
 void
-clutter_virtual_input_device_notify_discrete_scroll (ClutterVirtualInputDevice *virtual_device,
+clutter_virtual_input_device_notify_scroll_discrete (ClutterVirtualInputDevice *virtual_device,
                                                      uint64_t                   time_us,
                                                      ClutterScrollDirection     direction,
                                                      ClutterScrollSource        scroll_source)
@@ -122,7 +122,7 @@ clutter_virtual_input_device_notify_discrete_scroll (ClutterVirtualInputDevice *
   ClutterVirtualInputDeviceClass *klass =
     CLUTTER_VIRTUAL_INPUT_DEVICE_GET_CLASS (virtual_device);
 
-  klass->notify_discrete_scroll (virtual_device, time_us,
+  klass->notify_scroll_discrete (virtual_device, time_us,
                                  direction, scroll_source);
 }
 
