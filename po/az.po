@@ -3,21 +3,21 @@
 # Copyright (C) 2002,2003, 2004 Free Software Foundation, Inc.
 # Mətin Əmirov <metin@karegen.com>, 2002,2003, 2004.
 # Metin Amiroff <metin@karegen.com>, 2004.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: metacity.HEAD.az\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/mutter/issues/\n"
-"POT-Creation-Date: 2026-11-12 18:46+0000\n"
-"PO-Revision-Date: 2026-11-16 14:42+0400\n"
-"Last-Translator: Metin Amiroff <metin@karegen.com>\n"
-"Language-Team: Azerbaijani <translation-team-az@lists.sourceforge.net>\n"
+"POT-Creation-Date: 2026-12-14 14:24+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.10\n"
 
 #: data/50-mutter-navigation.xml:6
 msgid "Navigation"
@@ -25,115 +25,115 @@ msgstr "Naviqasiya"
 
 #: data/50-mutter-navigation.xml:9
 msgid "Move window to workspace 1"
-msgstr "Pəncərəni 1-ci iş sahəsinə daşı"
+msgstr "Pəncərəni 1-ci iş sahəsinə köçür"
 
 #: data/50-mutter-navigation.xml:12
 msgid "Move window to workspace 2"
-msgstr "Pəncərəni 2-ci iş sahəsinə daşı"
+msgstr "Pəncərəni 2-ci iş sahəsinə köçür"
 
 #: data/50-mutter-navigation.xml:15
 msgid "Move window to workspace 3"
-msgstr "Pəncərəni 3-cü iş sahəsinə daşı"
+msgstr "Pəncərəni 3-cü iş sahəsinə köçür"
 
 #: data/50-mutter-navigation.xml:18
 msgid "Move window to workspace 4"
-msgstr "Pəncərəni 4-cü iş sahəsinə daşı"
+msgstr "Pəncərəni 4-cü iş sahəsinə köçür"
 
 #: data/50-mutter-navigation.xml:21
 msgid "Move window to last workspace"
-msgstr "Pəncərəni sonuncu iş sahəsinə daşı"
+msgstr "Pəncərəni sonuncu iş sahəsinə köçür"
 
 #: data/50-mutter-navigation.xml:24
 msgid "Move window one workspace to the left"
-msgstr "Pəncərəni bir iş sahəsi sola daşı"
+msgstr "Pəncərəni bir iş sahəsi sola köçür"
 
 #: data/50-mutter-navigation.xml:27
 msgid "Move window one workspace to the right"
-msgstr "Pəncərəni bir iş sahəsi sağa daşı"
+msgstr "Pəncərəni bir iş sahəsi sağa köçür"
 
 #: data/50-mutter-navigation.xml:31
 msgid "Move window one workspace up"
-msgstr "Pəncərəni bir iş sahəsi yuxarı daşı"
+msgstr "Pəncərəni bir iş sahəsi yuxarı köçür"
 
 #: data/50-mutter-navigation.xml:35
 msgid "Move window one workspace down"
-msgstr "Pəncərəni bir iş sahəsi aşağı daşı"
+msgstr "Pəncərəni bir iş sahəsi aşağı köçür"
 
 #: data/50-mutter-navigation.xml:38
 msgid "Move window one monitor to the left"
-msgstr "Pəncərəni bir monitor sola daşı"
+msgstr "Pəncərəni bir monitor sola köçür"
 
 #: data/50-mutter-navigation.xml:41
 msgid "Move window one monitor to the right"
-msgstr "Pəncərəni bir monitor sağa daşı"
+msgstr "Pəncərəni bir monitor sağa köçür"
 
 #: data/50-mutter-navigation.xml:44
 msgid "Move window one monitor up"
-msgstr "Pəncərəni bir monitor yuxarı daşı"
+msgstr "Pəncərəni bir monitor yuxarı köçür"
 
 #: data/50-mutter-navigation.xml:47
 msgid "Move window one monitor down"
-msgstr "Pəncərəni bir monitor aşağı daşı"
+msgstr "Pəncərəni bir monitor aşağı köçür"
 
 #: data/50-mutter-navigation.xml:51
 msgid "Switch applications"
-msgstr ""
+msgstr "Tətbiqlər arasında keç"
 
 #: data/50-mutter-navigation.xml:56
 msgid "Switch to previous application"
-msgstr "Öncəki tətbiqetməyə dəyiş"
+msgstr "Əvvəlki tətbiqə keç"
 
 #: data/50-mutter-navigation.xml:60
 msgid "Switch windows"
-msgstr ""
+msgstr "Pəncərələr arasında keç"
 
 #: data/50-mutter-navigation.xml:65
 msgid "Switch to previous window"
-msgstr ""
+msgstr "Əvvəlki pəncərəyə keç"
 
 #: data/50-mutter-navigation.xml:69
 msgid "Switch windows of an application"
-msgstr ""
+msgstr "Tətbiqin pəncərələri arasında keç"
 
 #: data/50-mutter-navigation.xml:74
 msgid "Switch to previous window of an application"
-msgstr ""
+msgstr "Tətbiqin əvvəlki pəncərəsinə keç"
 
 #: data/50-mutter-navigation.xml:78
 msgid "Switch system controls"
-msgstr ""
+msgstr "Sistem idarəetmələri arasında keç"
 
 #: data/50-mutter-navigation.xml:83
 msgid "Switch to previous system control"
-msgstr ""
+msgstr "Əvvəlki sistem idarəetməsinə keç"
 
 #: data/50-mutter-navigation.xml:87
 msgid "Switch windows directly"
-msgstr ""
+msgstr "Pəncərələr arasında birbaşa keç"
 
 #: data/50-mutter-navigation.xml:92
 msgid "Switch directly to previous window"
-msgstr ""
+msgstr "Birbaşa əvvəlki pəncərəyə keç"
 
 #: data/50-mutter-navigation.xml:96
 msgid "Switch windows of an app directly"
-msgstr ""
+msgstr "Tətbiqin pəncərələri arasında birbaşa keç"
 
 #: data/50-mutter-navigation.xml:101
 msgid "Switch directly to previous window of an app"
-msgstr ""
+msgstr "Birbaşa tətbiqin əvvəlki pəncərəsinə keç"
 
 #: data/50-mutter-navigation.xml:105
 msgid "Switch system controls directly"
-msgstr ""
+msgstr "Sistem idarəetmələri arasında birbaşa keç"
 
 #: data/50-mutter-navigation.xml:110
 msgid "Switch directly to previous system control"
-msgstr ""
+msgstr "Birbaşa əvvəlki sistem idarəetməsinə keç"
 
 #: data/50-mutter-navigation.xml:113
 msgid "Hide all normal windows"
-msgstr "Bütün normal pəncərələri gizlə"
+msgstr "Bütün adi pəncərələri gizlət"
 
 #: data/50-mutter-navigation.xml:116
 msgid "Switch to workspace 1"
@@ -177,11 +177,11 @@ msgstr "Sistem"
 
 #: data/50-mutter-system.xml:8
 msgid "Show the run command prompt"
-msgstr ""
+msgstr "Əmr işlətmə pəncərəsini göstər"
 
 #: data/50-mutter-wayland.xml:8
 msgid "Restore the keyboard shortcuts"
-msgstr ""
+msgstr "Klaviatura qısayollarını bərpa et"
 
 #: data/50-mutter-windows.xml:6
 msgid "Windows"
@@ -189,15 +189,15 @@ msgstr "Pəncərələr"
 
 #: data/50-mutter-windows.xml:8
 msgid "Activate the window menu"
-msgstr "Pəncərə menyusunu fəallaşdır"
+msgstr "Pəncərə menyusunu aç"
 
 #: data/50-mutter-windows.xml:10
 msgid "Toggle fullscreen mode"
-msgstr "Tam ekran nümayiş modunu aç"
+msgstr "Tam ekran rejimini aç/bağla"
 
 #: data/50-mutter-windows.xml:12
 msgid "Toggle maximization state"
-msgstr "Maksimumlaşdırma vəziyyətini aç"
+msgstr "Böyüdülmə vəziyyətini dəyiş"
 
 #: data/50-mutter-windows.xml:14
 msgid "Maximize window"
@@ -213,31 +213,31 @@ msgstr "Pəncərəni bağla"
 
 #: data/50-mutter-windows.xml:20
 msgid "Hide window"
-msgstr "Pəncərəni gizlə"
+msgstr "Pəncərəni gizlət"
 
 #: data/50-mutter-windows.xml:22
 msgid "Move window"
-msgstr "Pəncərəni daşı"
+msgstr "Pəncərəni köçür"
 
 #: data/50-mutter-windows.xml:24
 msgid "Resize window"
-msgstr "Pəncərəni ölçüləndir"
+msgstr "Pəncərənin ölçüsünü dəyiş"
 
 #: data/50-mutter-windows.xml:27
 msgid "Toggle window on all workspaces or one"
-msgstr ""
+msgstr "Pəncərəni bütün iş sahələrində və ya birində göstər"
 
 #: data/50-mutter-windows.xml:29
 msgid "Raise window if covered, otherwise lower it"
-msgstr ""
+msgstr "Pəncərə örtülüdürsə qaldır, əks halda endir"
 
 #: data/50-mutter-windows.xml:31
 msgid "Raise window above other windows"
-msgstr "Pəncərəni digər pəncərələrin üstünə gətir"
+msgstr "Pəncərəni digər pəncərələrin üstünə qaldır"
 
 #: data/50-mutter-windows.xml:33
 msgid "Lower window below other windows"
-msgstr "Pəncərənin digər pəncərələrin arxasına qoy"
+msgstr "Pəncərəni digər pəncərələrin altına endir"
 
 #: data/50-mutter-windows.xml:35
 msgid "Maximize window vertically"
@@ -245,304 +245,233 @@ msgstr "Pəncərəni şaquli istiqamətdə böyüt"
 
 #: data/50-mutter-windows.xml:37
 msgid "Maximize window horizontally"
-msgstr "Pəncərəni üfqi istiqamətdə böyüt"
+msgstr "Pəncərəni üfüqi istiqamətdə böyüt"
 
 #: data/50-mutter-windows.xml:41 data/org.gnome.mutter.gschema.xml.in:142
 msgid "View split on left"
-msgstr ""
+msgstr "Solda bölünmüş göstər"
 
 #: data/50-mutter-windows.xml:45 data/org.gnome.mutter.gschema.xml.in:147
 msgid "View split on right"
-msgstr ""
+msgstr "Sağda bölünmüş göstər"
 
 #: data/org.gnome.mutter.experimental.gschema.xml.in:7
 msgid "Always allocate scanout buffers with explicit modifiers"
-msgstr ""
+msgstr "Çıxış buferlərini həmişə açıq dəyişdiricilərlə ayır"
 
 #: data/org.gnome.mutter.experimental.gschema.xml.in:8
-msgid ""
-"When true, mutter will always allocate scanout buffers with explicit "
-"modifiers, if supported by the driver. This option requires a restart."
-msgstr ""
+msgid "When true, mutter will always allocate scanout buffers with explicit modifiers, if supported by the driver. This option requires a restart."
+msgstr "Doğru olduqda, sürücü dəstəkləyirsə, mutter çıxış buferlərini həmişə açıq dəyişdiricilərlə ayıracaq. Bu seçim yenidən başlatmağı tələb edir."
 
 #: data/org.gnome.mutter.experimental.gschema.xml.in:17
 msgid "Automatically terminate Xwayland after last client is gone"
-msgstr ""
+msgstr "Sonuncu müştəri bağlandıqdan sonra Xwayland-ı avtomatik sonlandır"
 
 #: data/org.gnome.mutter.experimental.gschema.xml.in:18
-msgid ""
-"When true, mutter will automatically terminate Xwayland after the last "
-"relevant client is gone. This option requires a restart."
-msgstr ""
+msgid "When true, mutter will automatically terminate Xwayland after the last relevant client is gone. This option requires a restart."
+msgstr "Doğru olduqda, mutter sonuncu müvafiq müştəri bağlandıqdan sonra Xwayland-ı avtomatik sonlandıracaq. Bu seçim yenidən başlatmağı tələb edir."
 
 #: data/org.gnome.mutter.gschema.xml.in:15
 msgid "Modifier to use for extended window management operations"
-msgstr ""
+msgstr "Genişləndirilmiş pəncərə idarəetməsi əməliyyatları üçün dəyişdirici düymə"
 
 #: data/org.gnome.mutter.gschema.xml.in:16
-msgid ""
-"This key will initiate the “overlay”, which is a combination window overview "
-"and application launching system. The default is intended to be the “Windows "
-"key” on PC hardware. It’s expected that this binding either the default or "
-"set to the empty string."
-msgstr ""
+msgid "This key will initiate the “overlay”, which is a combination window overview and application launching system. The default is intended to be the “Windows key” on PC hardware. It’s expected that this binding either the default or set to the empty string."
+msgstr "Bu düymə pəncərələrin ümumi görünüşü ilə tətbiq başlatma sistemini birləşdirən “örtüyü” açacaq. Standart dəyər kompüter klaviaturasındakı “Windows düyməsi” üçün nəzərdə tutulub. Bu düymənin standart dəyərdə qalması və ya boş sətir kimi təyin edilməsi gözlənilir."
 
 #: data/org.gnome.mutter.gschema.xml.in:28
 msgid "Attach modal dialogs"
-msgstr ""
+msgstr "Modal dialoq pəncərələrini birləşdir"
 
 #: data/org.gnome.mutter.gschema.xml.in:29
-msgid ""
-"When true, instead of having independent titlebars, modal dialogs appear "
-"attached to the titlebar of the parent window and are moved together with "
-"the parent window."
-msgstr ""
+msgid "When true, instead of having independent titlebars, modal dialogs appear attached to the titlebar of the parent window and are moved together with the parent window."
+msgstr "Doğru olduqda, modal dialoq pəncərələri ayrıca başlıq zolağı ilə deyil, ana pəncərənin başlıq zolağına birləşmiş şəkildə görünür və ana pəncərə ilə birlikdə hərəkət edir."
 
 #: data/org.gnome.mutter.gschema.xml.in:38
 msgid "Enable edge tiling when dropping windows on screen edges"
-msgstr ""
+msgstr "Pəncərələr ekranın kənarlarına buraxıldıqda kənara döşəməni aktivləşdir"
 
 #: data/org.gnome.mutter.gschema.xml.in:39
-msgid ""
-"If enabled, dropping windows on vertical screen edges maximizes them "
-"vertically and resizes them horizontally to cover half of the available "
-"area. Dropping windows on the top screen edge maximizes them completely."
-msgstr ""
+msgid "If enabled, dropping windows on vertical screen edges maximizes them vertically and resizes them horizontally to cover half of the available area. Dropping windows on the top screen edge maximizes them completely."
+msgstr "Aktivləşdirildikdə, pəncərələri ekranın şaquli kənarlarına buraxmaq onları şaquli istiqamətdə böyüdür və əlçatan sahənin yarısını tutacaq şəkildə üfüqi ölçüsünü dəyişir. Pəncərələri ekranın yuxarı kənarına buraxmaq onları tam böyüdür."
 
 #: data/org.gnome.mutter.gschema.xml.in:48
 msgid "Workspaces are managed dynamically"
-msgstr ""
+msgstr "İş sahələri dinamik idarə olunur"
 
 #: data/org.gnome.mutter.gschema.xml.in:49
-msgid ""
-"Determines whether workspaces are managed dynamically or whether there’s a "
-"static number of workspaces (determined by the num-workspaces key in "
-"org.gnome.desktop.wm.preferences)."
-msgstr ""
+msgid "Determines whether workspaces are managed dynamically or whether there’s a static number of workspaces (determined by the num-workspaces key in org.gnome.desktop.wm.preferences)."
+msgstr "İş sahələrinin dinamik idarə olunduğunu, yoxsa sayının sabit olduğunu (org.gnome.desktop.wm.preferences içindəki num-workspaces açarı ilə təyin edilir) müəyyənləşdirir."
 
 #: data/org.gnome.mutter.gschema.xml.in:58
 msgid "Workspaces only on primary"
-msgstr ""
+msgstr "İş sahələri yalnız əsas monitorda"
 
 #: data/org.gnome.mutter.gschema.xml.in:59
-msgid ""
-"Determines whether workspace switching should happen for windows on all "
-"monitors or only for windows on the primary monitor."
-msgstr ""
+msgid "Determines whether workspace switching should happen for windows on all monitors or only for windows on the primary monitor."
+msgstr "İş sahələri arasında keçidin bütün monitorlardakı pəncərələrə, yoxsa yalnız əsas monitordakı pəncərələrə aid olduğunu müəyyənləşdirir."
 
 #: data/org.gnome.mutter.gschema.xml.in:67
 msgid "Delay focus changes until the pointer stops moving"
-msgstr ""
+msgstr "Göstərici dayananadək fokus dəyişikliklərini gecikdir"
 
 #: data/org.gnome.mutter.gschema.xml.in:68
-msgid ""
-"If set to true, and the focus mode is either “sloppy” or “mouse” then the "
-"focus will not be changed immediately when entering a window, but only after "
-"the pointer stops moving."
-msgstr ""
+msgid "If set to true, and the focus mode is either “sloppy” or “mouse” then the focus will not be changed immediately when entering a window, but only after the pointer stops moving."
+msgstr "Doğru olaraq təyin edildikdə və fokus rejimi “sloppy” və ya “mouse” olduqda, fokus pəncərəyə girən kimi deyil, yalnız göstərici dayandıqdan sonra dəyişəcək."
 
 #: data/org.gnome.mutter.gschema.xml.in:78
 msgid "Draggable border width"
-msgstr ""
+msgstr "Sürüşdürülən haşiyənin eni"
 
 #: data/org.gnome.mutter.gschema.xml.in:79
-msgid ""
-"The amount of total draggable borders. If the theme’s visible borders are "
-"not enough, invisible borders will be added to meet this value."
-msgstr ""
+msgid "The amount of total draggable borders. If the theme’s visible borders are not enough, invisible borders will be added to meet this value."
+msgstr "Sürüşdürülən haşiyələrin ümumi eni. Mövzunun görünən haşiyələri kifayət etmədikdə, bu dəyərə çatmaq üçün görünməz haşiyələr əlavə ediləcək."
 
 #: data/org.gnome.mutter.gschema.xml.in:88
 msgid "Auto maximize nearly monitor sized windows"
-msgstr ""
+msgstr "Ölçüsü monitora yaxın olan pəncərələri avtomatik böyüt"
 
 #: data/org.gnome.mutter.gschema.xml.in:89
-msgid ""
-"If enabled, new windows that are initially the size of the monitor "
-"automatically get maximized."
-msgstr ""
+msgid "If enabled, new windows that are initially the size of the monitor automatically get maximized."
+msgstr "Aktivləşdirildikdə, başlanğıcda monitor ölçüsündə olan yeni pəncərələr avtomatik böyüdülür."
 
 #: data/org.gnome.mutter.gschema.xml.in:97
 msgid "Place new windows in the center"
-msgstr ""
+msgstr "Yeni pəncərələri mərkəzdə yerləşdir"
 
 #: data/org.gnome.mutter.gschema.xml.in:98
-msgid ""
-"When true, the new windows will always be put in the center of the active "
-"screen of the monitor."
-msgstr ""
+msgid "When true, the new windows will always be put in the center of the active screen of the monitor."
+msgstr "Doğru olduqda, yeni pəncərələr həmişə monitorun aktiv ekranının mərkəzində yerləşdiriləcək."
 
 #: data/org.gnome.mutter.gschema.xml.in:106
 msgid "Modifier to use to locate the pointer"
-msgstr ""
+msgstr "Göstəricinin yerini tapmaq üçün dəyişdirici düymə"
 
 #: data/org.gnome.mutter.gschema.xml.in:107
 msgid "This key will initiate the “locate pointer” action."
-msgstr ""
+msgstr "Bu düymə “göstəricinin yerini tap” gedişatını başladacaq."
 
 #: data/org.gnome.mutter.gschema.xml.in:114
 msgid "Timeout for check-alive ping"
-msgstr ""
+msgstr "İşləklik yoxlaması üçün vaxt aşımı"
 
 #: data/org.gnome.mutter.gschema.xml.in:115
-msgid ""
-"Number of milliseconds a client has to respond to a ping request in order to "
-"not be detected as frozen. Using 0 will disable the alive check completely."
-msgstr ""
+msgid "Number of milliseconds a client has to respond to a ping request in order to not be detected as frozen. Using 0 will disable the alive check completely."
+msgstr "Müştərinin donmuş sayılmaması üçün yoxlama sorğusuna cavab verməli olduğu müddət (millisaniyə). 0 dəyəri işləklik yoxlamasını tamamilə deaktivləşdirəcək."
 
 #. TRANSLATORS: Luminance is different from brightness.
 #. See https://en.wikipedia.org/wiki/Luminance
 #: data/org.gnome.mutter.gschema.xml.in:126
 msgid "Per output luminance settings"
-msgstr ""
+msgstr "Hər çıxış üçün işıqlıq tənzimləmələri"
 
 #: data/org.gnome.mutter.gschema.xml.in:127
-msgid ""
-"Per output and color mode luminance setting. Each entry consists of a tuple "
-"with connector, vendor, product, serial, and a color mode, as well as an "
-"associated floating point value representing the output luminance in percent "
-"(%). The default when not specified is 100%."
-msgstr ""
+msgid "Per output and color mode luminance setting. Each entry consists of a tuple with connector, vendor, product, serial, and a color mode, as well as an associated floating point value representing the output luminance in percent (%). The default when not specified is 100%."
+msgstr "Hər çıxış və rəng rejimi üçün işıqlıq tənzimləməsi. Hər giriş birləşdirici, istehsalçı, məhsul, seriya nömrəsi və rəng rejimindən ibarət qrupdan, həmçinin çıxışın işıqlığını faizlə (%) göstərən kəsr ədəddən ibarətdir. Göstərilmədikdə standart dəyər 100%-dir."
 
 #: data/org.gnome.mutter.gschema.xml.in:152
 msgid "Switch monitor configurations"
-msgstr ""
+msgstr "Monitor konfiqurasiyasını dəyiş"
 
 #: data/org.gnome.mutter.gschema.xml.in:157
 msgid "Rotates the built-in monitor configuration"
-msgstr ""
+msgstr "Daxili monitorun konfiqurasiyasını döndərir"
 
 #: data/org.gnome.mutter.gschema.xml.in:162
 msgid "Cancel any active input capture session"
-msgstr ""
+msgstr "Aktiv giriş tutma seanslarını ləğv et"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:12
 msgid "Switch to VT 1"
-msgstr ""
+msgstr "VT 1-ə keç"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:16
 msgid "Switch to VT 2"
-msgstr ""
+msgstr "VT 2-yə keç"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:20
 msgid "Switch to VT 3"
-msgstr ""
+msgstr "VT 3-ə keç"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:24
 msgid "Switch to VT 4"
-msgstr ""
+msgstr "VT 4-ə keç"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:28
 msgid "Switch to VT 5"
-msgstr ""
+msgstr "VT 5-ə keç"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:32
 msgid "Switch to VT 6"
-msgstr ""
+msgstr "VT 6-ya keç"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:36
 msgid "Switch to VT 7"
-msgstr ""
+msgstr "VT 7-yə keç"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:40
 msgid "Switch to VT 8"
-msgstr ""
+msgstr "VT 8-ə keç"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:44
 msgid "Switch to VT 9"
-msgstr ""
+msgstr "VT 9-a keç"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:48
 msgid "Switch to VT 10"
-msgstr ""
+msgstr "VT 10-a keç"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:52
 msgid "Switch to VT 11"
-msgstr ""
+msgstr "VT 11-ə keç"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:56
 msgid "Switch to VT 12"
-msgstr ""
+msgstr "VT 12-yə keç"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:60
 msgid "Re-enable shortcuts"
-msgstr ""
+msgstr "Qısayolları yenidən aktivləşdir"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:70
 msgid "Allow X11 grabs to lock keyboard focus with Xwayland"
-msgstr ""
+msgstr "X11 tutmalarının Xwayland ilə klaviatura fokusunu kilidləməsinə icazə ver"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:71
-msgid ""
-"Allow all keyboard events to be routed to X11 “override redirect” windows "
-"with a grab when running in Xwayland. This option is to support X11 clients "
-"which map an “override redirect” window (which do not receive keyboard "
-"focus) and issue a keyboard grab to force all keyboard events to that "
-"window. This option is seldom used and has no effect on regular X11 windows "
-"which can receive keyboard focus under normal circumstances. For a X11 grab "
-"to be taken into account under Wayland, the client must also either send a "
-"specific X11 ClientMessage to the root window or be among the applications "
-"allowed in key “xwayland-grab-access-rules”."
-msgstr ""
+msgid "Allow all keyboard events to be routed to X11 “override redirect” windows with a grab when running in Xwayland. This option is to support X11 clients which map an “override redirect” window (which do not receive keyboard focus) and issue a keyboard grab to force all keyboard events to that window. This option is seldom used and has no effect on regular X11 windows which can receive keyboard focus under normal circumstances. For a X11 grab to be taken into account under Wayland, the client must also either send a specific X11 ClientMessage to the root window or be among the applications allowed in key “xwayland-grab-access-rules”."
+msgstr "Xwayland-da işləyərkən bütün klaviatura hadisələrinin tutma ilə birlikdə X11 “override redirect” pəncərələrinə yönləndirilməsinə icazə ver. Bu seçim “override redirect” pəncərəsi (klaviatura fokusu almayan) açan və bütün klaviatura hadisələrini həmin pəncərəyə yönəltmək üçün klaviaturanı tutan X11 müştərilərini dəstəkləmək üçündür. Seçimdən nadir hallarda istifadə olunur və adi şəraitdə klaviatura fokusu ala bilən adi X11 pəncərələrinə təsiri yoxdur. X11 tutmasının Wayland altında nəzərə alınması üçün müştəri kök pəncərəyə müəyyən X11 ClientMessage də göndərməli və ya “xwayland-grab-access-rules” açarında icazə verilmiş tətbiqlər arasında olmalıdır."
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:90
 msgid "Xwayland applications allowed to issue keyboard grabs"
-msgstr ""
+msgstr "Klaviaturanı tutmasına icazə verilən Xwayland tətbiqləri"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:91
-msgid ""
-"List the resource names or resource class of X11 windows either allowed or "
-"not allowed to issue X11 keyboard grabs under Xwayland. The resource name or "
-"resource class of a given X11 window can be obtained using the command "
-"“xprop WM_CLASS”. Wildcards “*” and jokers “?” in the values are supported. "
-"Values starting with “!” are denied, which has precedence over the list of "
-"values allowed, to revoke applications from the default system list. The "
-"default system list includes the following applications: "
-"“@XWAYLAND_GRAB_DEFAULT_ACCESS_RULES@” Users can break an existing grab by "
-"using the specific keyboard shortcut defined by the keybinding key “restore-"
-"shortcuts”."
-msgstr ""
+msgid "List the resource names or resource class of X11 windows either allowed or not allowed to issue X11 keyboard grabs under Xwayland. The resource name or resource class of a given X11 window can be obtained using the command “xprop WM_CLASS”. Wildcards “*” and jokers “?” in the values are supported. Values starting with “!” are denied, which has precedence over the list of values allowed, to revoke applications from the default system list. The default system list includes the following applications: “@XWAYLAND_GRAB_DEFAULT_ACCESS_RULES@” Users can break an existing grab by using the specific keyboard shortcut defined by the keybinding key “restore-shortcuts”."
+msgstr "Xwayland altında X11 klaviatura tutması etməsinə icazə verilən və ya verilməyən X11 pəncərələrinin resurs adlarını və ya resurs siniflərini sadalayın. X11 pəncərəsinin resurs adını və ya sinfini “xprop WM_CLASS” əmri ilə öyrənmək olar. Dəyərlərdə “*” və “?” əvəzedici simvolları dəstəklənir. “!” ilə başlayan dəyərlər rədd edilir; bu, icazəli dəyərlər siyahısından üstündür və tətbiqləri standart sistem siyahısından çıxarmağa imkan verir. Standart sistem siyahısına bu tətbiqlər daxildir: “@XWAYLAND_GRAB_DEFAULT_ACCESS_RULES@” İstifadəçilər mövcud tutmanı “restore-shortcuts” açarı ilə müəyyən edilmiş klaviatura qısayolu ilə dayandıra bilərlər."
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:116
 msgid "Disable selected X extensions in Xwayland"
-msgstr ""
+msgstr "Xwayland-da seçilmiş X genişləndirmələrini deaktivləşdir"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:117
-msgid ""
-"This option disables the selected X extensions in Xwayland if Xwayland was "
-"built with support for those X extensions. This option has no effect if "
-"Xwayland was built without support for the selected extensions. Xwayland "
-"needs to be restarted for this setting to take effect."
-msgstr ""
+msgid "This option disables the selected X extensions in Xwayland if Xwayland was built with support for those X extensions. This option has no effect if Xwayland was built without support for the selected extensions. Xwayland needs to be restarted for this setting to take effect."
+msgstr "Bu seçim, Xwayland həmin X genişləndirmələrinin dəstəyi ilə yığılıbsa, seçilmiş genişləndirmələri Xwayland-da deaktivləşdirir. Xwayland seçilmiş genişləndirmələrin dəstəyi olmadan yığılıbsa, seçimin təsiri yoxdur. Tənzimləmənin qüvvəyə minməsi üçün Xwayland yenidən başladılmalıdır."
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:130
 msgid "Allow X11 clients with a different endianness to connect to Xwayland"
-msgstr ""
+msgstr "Bayt sırası fərqli olan X11 müştərilərinin Xwayland-a qoşulmasına icazə ver"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:131
-msgid ""
-"Allow connections from clients with an endianness different to that of "
-"Xwayland. The X server byte-swapping code is a huge attack surface, much of "
-"that code in Xwayland is prone to security issues. The use-case of byte-"
-"swapped clients is very niche, and disabled by default in Xwayland. Enable "
-"this option to instruct Xwayland to accept connections from X11 clients with "
-"a different endianness. This option has no effect if Xwayland does not "
-"support the command line option +byteswappedclients/-byteswappedclients to "
-"control that setting. Xwayland needs to be restarted for this setting to "
-"take effect."
-msgstr ""
+msgid "Allow connections from clients with an endianness different to that of Xwayland. The X server byte-swapping code is a huge attack surface, much of that code in Xwayland is prone to security issues. The use-case of byte-swapped clients is very niche, and disabled by default in Xwayland. Enable this option to instruct Xwayland to accept connections from X11 clients with a different endianness. This option has no effect if Xwayland does not support the command line option +byteswappedclients/-byteswappedclients to control that setting. Xwayland needs to be restarted for this setting to take effect."
+msgstr "Bayt sırası Xwayland-ınkından fərqli olan müştərilərin bağlantılarına icazə ver. X serverinin bayt sırasını dəyişən kodu hücum üçün geniş sahə yaradır və Xwayland-dakı həmin kodun çox hissəsi təhlükəsizlik problemlərinə meyllidir. Bayt sırası dəyişdirilən müştərilərə çox nadir hallarda rast gəlinir və bu imkan Xwayland-da standart olaraq deaktivdir. Xwayland-ın bayt sırası fərqli olan X11 müştərilərinin bağlantılarını qəbul etməsi üçün bu seçimi aktivləşdirin. Xwayland bu tənzimləməni idarə edən +byteswappedclients/-byteswappedclients əmr sətri seçimini dəstəkləmirsə, seçimin təsiri yoxdur. Tənzimləmənin qüvvəyə minməsi üçün Xwayland yenidən başladılmalıdır."
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:154
 msgid "Configure the Xwayland scaling factor"
-msgstr ""
+msgstr "Xwayland miqyaslama əmsalını tənzimlə"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:155
-msgid ""
-"Scale the Xwayland coordinate space according to this factor. This will "
-"affect what scale HiDPI capable X11 clients will present themselves as, and "
-"how the compositor scales X11 client windows. Setting the scale to 0 means "
-"the scale will be automatically calculated. The scale will as of now be "
-"rounded to the closest integer."
-msgstr ""
+msgid "Scale the Xwayland coordinate space according to this factor. This will affect what scale HiDPI capable X11 clients will present themselves as, and how the compositor scales X11 client windows. Setting the scale to 0 means the scale will be automatically calculated. The scale will as of now be rounded to the closest integer."
+msgstr "Xwayland koordinat fəzasını bu əmsala görə miqyasla. Bu, HiDPI dəstəkləyən X11 müştərilərinin hansı miqyasda görünəcəyinə və kompozitorun X11 müştəri pəncərələrini necə miqyaslayacağına təsir edəcək. Miqyasın 0 olaraq təyin edilməsi onun avtomatik hesablanacağı deməkdir. Hazırda miqyas ən yaxın tam ədədə yuvarlaqlaşdırılacaq."
 
 #: mdk/mdk-launcher-adder.c:451 mdk/mdk-launcher-adder.ui:22
 msgid "Application"
@@ -550,7 +479,7 @@ msgstr "Tətbiqetmə"
 
 #: mdk/mdk-launcher-adder.c:456 mdk/mdk-launcher-adder.ui:23
 msgid "Executable"
-msgstr ""
+msgstr "İcra edilən fayl"
 
 #: mdk/mdk-launcher-adder.ui:3
 msgid "Add Launcher"
@@ -570,7 +499,7 @@ msgstr "Əlavə et"
 
 #: mdk/mdk-launcher-entry.c:204
 msgid "Run"
-msgstr "İşə sal"
+msgstr "İcra et"
 
 #: mdk/mdk-launcher-entry.ui:12
 msgid "Delete"
@@ -578,7 +507,7 @@ msgstr "Sil"
 
 #: mdk/mdk-launcher-entry.ui:20
 msgid "Action"
-msgstr "Əməliyyat"
+msgstr "Gedişat"
 
 #: mdk/mdk-launchers-editor.ui:3
 msgid "Edit Launchers"
@@ -594,15 +523,15 @@ msgstr "_Giriş"
 
 #: mdk/mdk-main-window.ui:9
 msgid "_Emulate touch"
-msgstr ""
+msgstr "_Toxunuşu təqlid et"
 
 #: mdk/mdk-main-window.ui:13
 msgid "_Inhibit system shortcuts"
-msgstr ""
+msgstr "_Sistem qısayollarını əngəllə"
 
 #: mdk/mdk-main-window.ui:17
 msgid "Use host _keymap"
-msgstr ""
+msgstr "Hostun _düymə düzümündən istifadə et"
 
 #: mdk/mdk-main-window.ui:24
 msgid "_Monitors"
@@ -610,11 +539,11 @@ msgstr "_Monitorlar"
 
 #: mdk/mdk-main-window.ui:26
 msgid "_Add monitor"
-msgstr "Monitor _əlavə et"
+msgstr "_Monitor əlavə et"
 
 #: mdk/mdk-main-window.ui:30
 msgid "_Emulate monitor modes"
-msgstr ""
+msgstr "Monitor rejimlərini _təqlid et"
 
 #: mdk/mdk-main-window.ui:37
 msgid "_Launchers"
@@ -626,11 +555,11 @@ msgstr "Başladıcıları _redaktə et"
 
 #: mdk/mdk-main-window.ui:48
 msgid "_About Mutter Development Kit"
-msgstr ""
+msgstr "Mutter Tərtibat Dəsti _haqqında"
 
 #: mdk/mdk-main-window.ui:54 mdk/mdk-main.c:60
 msgid "Mutter Development Kit"
-msgstr ""
+msgstr "Mutter Tərtibat Dəsti"
 
 #: mdk/mdk-main-window.ui:64
 msgid "Main Menu"
@@ -642,130 +571,124 @@ msgstr "Mutter komandası"
 
 #: mdk/mdk-main.c:66
 msgid "Mutter software development kit"
-msgstr ""
+msgstr "Mutter proqram tərtibatı dəsti"
 
 #: mdk/mdk-main.c:69
 msgid "About Mutter Development Kit"
-msgstr ""
+msgstr "Mutter Tərtibat Dəsti haqqında"
 
 #: mdk/mdk-main.c:397 mdk/mdk-main.c:398
 msgid "Devkit options"
-msgstr "Devkit seçimləri"
+msgstr "Tərtibat dəsti seçimləri"
 
 #: mdk/mdk-monitor.c:561
 msgid "Failed to create monitor"
-msgstr "Monitor yaradıla bilmədi"
+msgstr "Monitor yaratmaq mümkün olmadı"
 
-#: src/backends/meta-monitor.c:283
+#: src/backends/meta-monitor.c:282
 msgid "Built-in display"
-msgstr ""
+msgstr "Daxili ekran"
 
-#: src/backends/meta-monitor.c:310
+#: src/backends/meta-monitor.c:308
 msgid "Unknown"
 msgstr "Naməlum"
 
-#: src/backends/meta-monitor.c:312
+#: src/backends/meta-monitor.c:310
 msgid "Unknown Display"
 msgstr "Naməlum ekran"
 
-#: src/backends/meta-monitor.c:320
+#: src/backends/meta-monitor.c:317
 #, c-format
-msgctxt ""
-"This is a monitor vendor name, followed by a size in inches, like 'Dell 15\"'"
+msgctxt "This is a monitor vendor name, followed by a size in inches, like 'Dell 15\"'"
 msgid "%s %s"
 msgstr "%s %s"
 
-#: src/backends/meta-monitor.c:328
+#: src/backends/meta-monitor.c:325
 #, c-format
-msgctxt ""
-"This is a monitor vendor name followed by product/model name where size in "
-"inches could not be calculated, e.g. Dell U2414H"
+msgctxt "This is a monitor vendor name followed by product/model name where size in inches could not be calculated, e.g. Dell U2414H"
 msgid "%s %s"
-msgstr ""
+msgstr "%s %s"
 
 #: src/core/bell.c:237
 msgid "Bell event"
-msgstr ""
+msgstr "Zəng hadisəsi"
 
 #: src/core/display.c:603
 msgid "Privacy Screen Enabled"
-msgstr ""
+msgstr "Məxfilik ekranı aktivdir"
 
 #: src/core/display.c:604
 msgid "Privacy Screen Disabled"
-msgstr ""
+msgstr "Məxfilik ekranı deaktivdir"
 
 #: src/core/meta-context-main.c:344
 msgid "Run as a wayland compositor"
-msgstr ""
+msgstr "Wayland kompozitoru kimi işə sal"
 
 #: src/core/meta-context-main.c:351
 msgid "Run wayland compositor without starting Xwayland"
-msgstr ""
+msgstr "Wayland kompozitorunu Xwayland başlatmadan işə sal"
 
 #: src/core/meta-context-main.c:358
 msgid "Specify Wayland display name to use"
-msgstr ""
+msgstr "İstifadə ediləcək Wayland ekranının adını göstər"
 
 #: src/core/meta-context-main.c:364
 msgid "Run as a full display server, rather than nested"
-msgstr ""
+msgstr "İç-içə deyil, tam ekran serveri kimi işə sal"
 
 #: src/core/meta-context-main.c:369
 msgid "Run as a headless display server"
-msgstr ""
+msgstr "Ekransız ekran serveri kimi işə sal"
 
 #: src/core/meta-context-main.c:374
 msgid "Add persistent virtual monitor (WxH or WxH@R)"
-msgstr ""
+msgstr "Daimi virtual monitor əlavə et (ExH və ya ExH@T)"
 
 #: src/core/meta-context-main.c:380
 msgid "Run development kit"
-msgstr ""
+msgstr "Tərtibat dəstini işə sal"
 
 #: src/core/meta-context-main.c:385
 msgid "Development kit arguments"
-msgstr ""
+msgstr "Tərtibat dəstinin arqumentləri"
 
 #: src/core/meta-context-main.c:396
 msgid "Profile performance using trace instrumentation"
-msgstr ""
+msgstr "İzləmə vasitəsilə məhsuldarlığın profilini çıxar"
 
 #: src/core/meta-context-main.c:402
 msgid "Enable debug control D-Bus interface"
-msgstr ""
+msgstr "Sazlama idarəetməsinin D-Bus interfeysini aktivləşdir"
 
 #. TRANSLATORS: This string refers to a button that switches between
 #. * different modes in that button group.
-#.
 #: src/core/meta-pad-action-mapper.c:617
 #, c-format
 msgid "Mode Switch (Group %d)"
-msgstr ""
+msgstr "Rejim dəyişdiricisi (Qrup %d)"
 
 #. TRANSLATORS: This string refers to a button that switches between
 #. * different modes.
-#.
 #: src/core/meta-pad-action-mapper.c:624
 #, c-format
 msgid "Mode Switch"
-msgstr ""
+msgstr "Rejim dəyişdiricisi"
 
 #. TRANSLATORS: This string refers to an action, cycles drawing tablets'
 #. * mapping through the available outputs.
-#.
 #: src/core/meta-pad-action-mapper.c:647
 msgid "Switch monitor"
-msgstr ""
+msgstr "Monitoru dəyiş"
 
 #: src/core/meta-pad-action-mapper.c:649
 msgid "Show on-screen help"
-msgstr ""
+msgstr "Ekranda köməyi göstər"
 
 #. Translators: this string will appear in Sysprof
 #: src/core/meta-profiler.c:109 src/core/meta-profiler.c:303
 msgid "Compositor"
-msgstr ""
+msgstr "Kompozitor"
 
 #: src/core/mutter.c:75
 msgid "Print version"
@@ -773,2555 +696,54 @@ msgstr "Versiyanı çap et"
 
 #: src/core/mutter.c:81
 msgid "Mutter plugin to use"
-msgstr ""
+msgstr "İstifadə ediləcək Mutter plagini"
 
 #: src/core/prefs.c:1866
 #, c-format
 msgid "Workspace %d"
-msgstr "İş Sahəsi %d"
+msgstr "İş sahəsi %d"
 
 #: src/core/util.c:154
 msgid "Mutter was compiled without support for verbose mode"
-msgstr ""
+msgstr "Mutter təfərrüatlı rejim dəstəyi olmadan kompilyasiya edilib"
 
 #: src/core/workspace.c:510
 msgid "Workspace switched"
-msgstr "İş sahəsi dəyişildi"
+msgstr "İş sahəsi dəyişdirildi"
 
 #: src/wayland/meta-wayland-tablet-pad.c:558
 #, c-format
 msgid "Mode Switch: Mode %d"
-msgstr ""
+msgstr "Rejim dəyişdiricisi: Rejim %d"
 
 #: src/x11/meta-x11-display.c:729
 #, c-format
 msgid "Display “%s” already has a window manager"
-msgstr ""
+msgstr "“%s” ekranının artıq pəncərə idarəçisi var"
 
 #: src/x11/meta-x11-display.c:1092
 #, c-format
 msgid "Failed to open X Window System display “%s”"
-msgstr ""
+msgstr "X Window System ekranı “%s” açılmadı"
 
 #: src/x11/meta-x11-display.c:1236
 #, c-format
 msgid "Screen %d on display “%s” is invalid"
-msgstr ""
+msgstr "“%2$s” displeyindəki %1$d nömrəli ekran etibarsızdır"
 
 #. This probably means that a non-WM compositor like xcompmgr is running;
 #. * we have no way to get it to exit
 #: src/x11/meta-x11-display.c:2410
 #, c-format
-msgid ""
-"Another compositing manager is already running on screen %i on display “%s”."
-msgstr ""
+msgid "Another compositing manager is already running on screen %i on display “%s”."
+msgstr "“%2$s” displeyindəki %1$i nömrəli ekranda artıq başqa kompozitor idarəçisi işləyir."
 
 #: src/x11/meta-x11-selection-input-stream.c:475
 #, c-format
 msgid "Format %s not supported"
-msgstr ""
+msgstr "%s formatı dəstəklənmir"
 
 #: src/x11/window-props.c:565
 #, c-format
 msgid "%s (on %s)"
 msgstr "%s (%s üzərində)"
-
-#, c-format
-#~ msgid "Usage: %s\n"
-#~ msgstr "İstifadə Qaydası: %s\n"
-
-#, c-format
-#~ msgid "Could not parse \"%s\" as an integer"
-#~ msgstr "\"%s\" integer olaraq oxuna bilmədi"
-
-#, c-format
-#~ msgid "Did not understand trailing characters \"%s\" in string \"%s\""
-#~ msgstr "\"%s\" qatarının sonundakı \"%s\" hərfləri başa düşülmədi"
-
-#, c-format
-#~ msgid "Failed to parse message \"%s\" from dialog process\n"
-#~ msgstr "Dialoq prosesindən gələn \"%s\" ismarışı oxuna bilmədi\n"
-
-#, c-format
-#~ msgid "Error reading from dialog display process: %s\n"
-#~ msgstr "Dialoq ekran gedişatından oxuma xətası: %s\n"
-
-#, c-format
-#~ msgid ""
-#~ "Error launching metacity-dialog to ask about killing an application: %s\n"
-#~ msgstr ""
-#~ "Tə'minatı sonlandırma haqqında metacity-dialoqu başlatma xətası: %s\n"
-
-#, c-format
-#~ msgid "Failed to get hostname: %s\n"
-#~ msgstr "Verici adı alına bilmədi: %s\n"
-
-#, c-format
-#~ msgid ""
-#~ "Lost connection to the display '%s';\n"
-#~ "most likely the X server was shut down or you killed/destroyed\n"
-#~ "the window manager.\n"
-#~ msgstr ""
-#~ "'%s' displeyi ilə bağlantı itirildi;\n"
-#~ "böyük ehtimalla X verici pəncərə idarəçisini ya söndürdü\n"
-#~ "ya da öldürdü/dağıtdı.\n"
-
-#, c-format
-#~ msgid "Fatal IO error %d (%s) on display '%s'.\n"
-#~ msgstr "Fatal IO error %d (%s) on display '%s'.\n"
-
-#~ msgid "Close Window"
-#~ msgstr "Pəncərəni Bağla"
-
-#~ msgid "Minimize Window"
-#~ msgstr "Pəncərəni Kiçilt"
-
-#~ msgid "Maximize Window"
-#~ msgstr "Pəncərəni Böyüt"
-
-#~ msgid "Unmaximize Window"
-#~ msgstr "Pəncərəni Balacalaşdır"
-
-#, c-format
-#~ msgid ""
-#~ "Some other program is already using the key %s with modifiers %x as a "
-#~ "binding\n"
-#~ msgstr ""
-#~ "Başqa bir proqram hazırda %s açarını %x modifayrlı bağlayıcı olaraq "
-#~ "işlədir\n"
-
-#, c-format
-#~ msgid ""
-#~ "Error launching metacity-dialog to print an error about a command: %s\n"
-#~ msgstr "Əmr haqqında xəta metacity-dialoqu başlatma xətası: %s\n"
-
-#, c-format
-#~ msgid "No command %d has been defined.\n"
-#~ msgstr "%d əmri tə'yin edilməyib.\n"
-
-#, fuzzy
-#~ msgid "No terminal command has been defined.\n"
-#~ msgstr "%d əmri tə'yin edilməyib.\n"
-
-#, c-format
-#~ msgid ""
-#~ "metacity %s\n"
-#~ "Copyright (C) 2001-2002 Havoc Pennington, Red Hat, Inc., and others\n"
-#~ "This is free software; see the source for copying conditions.\n"
-#~ "There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A "
-#~ "PARTICULAR PURPOSE.\n"
-#~ msgstr ""
-#~ "metacity %s\n"
-#~ "Müəllif Hüququ (C) 2001-2002 Havoc Pennington, Red Hat, Inc. və "
-#~ "başqaları\n"
-
-#, c-format
-#~ msgid "Failed to scan themes directory: %s\n"
-#~ msgstr "Örtük qovluğu oxuna bilmədi: %s\n"
-
-#, c-format
-#~ msgid ""
-#~ "Could not find a theme! Be sure %s exists and contains the usual themes."
-#~ msgstr ""
-#~ "Örtük tapıla bilmədi! %s'in yerində olduğundanə əyani örtüklər daxil "
-#~ "etdiyindən əmin olun."
-
-#~ msgid "Mi_nimize"
-#~ msgstr "_Kiçilt"
-
-#~ msgid "Ma_ximize"
-#~ msgstr "Bö_yüt"
-
-#~ msgid "Unma_ximize"
-#~ msgstr "_Balacalaşdır"
-
-#~ msgid "Roll _Up"
-#~ msgstr "_Üstə Bur"
-
-#~ msgid "_Unroll"
-#~ msgstr "_Geri bur"
-
-#~ msgid "On _Top"
-#~ msgstr "Ü_stdə"
-
-#~ msgid "_Move"
-#~ msgstr "_Daşı"
-
-#~ msgid "_Resize"
-#~ msgstr "_Böyüklüyünü Dəyişdir"
-
-#~ msgid "_Close"
-#~ msgstr "_Bağla"
-
-#, fuzzy
-#~ msgid "_Always on Visible Workspace"
-#~ msgstr "Ancaq _Bu İş Sahəsinə"
-
-#, fuzzy
-#~ msgid "_Only on This Workspace"
-#~ msgstr "Ancaq _Bu İş Sahəsinə"
-
-#~ msgid "Move to Workspace _Left"
-#~ msgstr "S_oldakı İş Sahəsinə Daşı"
-
-#~ msgid "Move to Workspace R_ight"
-#~ msgstr "S_ağdakı İş Sahəsinə Daşı"
-
-#~ msgid "Move to Workspace _Up"
-#~ msgstr "Ü_stdəki İş Sahəsinə Daşı"
-
-#~ msgid "Move to Workspace _Down"
-#~ msgstr "_Altdakı İş Sahəsinə Daşı"
-
-#~ msgid "Workspace 1_0"
-#~ msgstr "İş Sahəsi 1_0"
-
-#~ msgid "Move to Another _Workspace"
-#~ msgstr "_Başqa İş Sahəsinə Daşı"
-
-#~ msgid "Shift"
-#~ msgstr "Shift"
-
-#~ msgid "Ctrl"
-#~ msgstr "Ctrl"
-
-#~ msgid "Alt"
-#~ msgstr "Alt"
-
-#~ msgid "Meta"
-#~ msgstr "Meta"
-
-#~ msgid "Super"
-#~ msgstr "Super"
-
-#~ msgid "Hyper"
-#~ msgstr "Hyper"
-
-#~ msgid "Mod2"
-#~ msgstr "Mod2"
-
-#~ msgid "Mod3"
-#~ msgstr "Mod3"
-
-#~ msgid "Mod4"
-#~ msgstr "Mod4"
-
-#~ msgid "Mod5"
-#~ msgstr "Mod5"
-
-#, c-format
-#~ msgid "The window \"%s\" is not responding."
-#~ msgstr "\"%s\" pəncərəsi cavab vermir."
-
-#~ msgid ""
-#~ "Forcing this application to quit will cause you to lose any unsaved "
-#~ "changes."
-#~ msgstr ""
-#~ "Bu tə'minatı çıxışa məcbur etmək qeyd edilməmiş mə'lumatları itirməyə "
-#~ "səbəb olacaq."
-
-#~ msgid "_Force Quit"
-#~ msgstr "Çixmağa _Məcbur Et"
-
-#~ msgid "Title"
-#~ msgstr "Başlıq"
-
-#~ msgid "Class"
-#~ msgstr "Sinif"
-
-#~ msgid ""
-#~ "These windows do not support \"save current setup\" and will have to be "
-#~ "restarted manually next time you log in."
-#~ msgstr ""
-#~ "Bu pəncərələr \"hazırkı iclası qeyd et\" xassəsini dəstəkləmir və növbəti "
-#~ "girişdə əllə başladılmalıdır."
-
-#, c-format
-#~ msgid ""
-#~ "There was an error running \"%s\":\n"
-#~ "%s."
-#~ msgstr ""
-#~ "\"%s\" icra edilərkən xəta yarandı:\n"
-#~ "%s."
-
-#~ msgid "Metacity"
-#~ msgstr "Metacity"
-
-#~ msgid ""
-#~ "(Not implemented) Navigation works in terms of applications not windows"
-#~ msgstr ""
-#~ "(Yazılmayıb) Naviqasiya tə'minatlar qaydasında işləyir, pəncərələr "
-#~ "qaydasında yox"
-
-#~ msgid ""
-#~ "A font description string describing a font for window titlebars. The "
-#~ "size from the description will only be used if the titlebar_font_size "
-#~ "option is set to 0, however. Also, this option is disabled if the "
-#~ "titlebar_uses_desktop_font option is set to true. By default, "
-#~ "titlebar_font is unset, causing Metacity to fall back to the desktop font "
-#~ "even if titlebar_uses_desktop_font is false."
-#~ msgstr "Pəncərələrin etiket çubuğunun yazı növünü izah edən qatar."
-
-#~ msgid "Action on title bar double-click"
-#~ msgstr "Başlıq çubuğuna cüt tıqlama gedişatı"
-
-#~ msgid "Arrangement of buttons on the titlebar"
-#~ msgstr "Başlıq çubuğundakı düymələrin ardıcıllığı"
-
-#~ msgid ""
-#~ "Arrangement of buttons on the titlebar. The value should be a string, "
-#~ "such as \"menu:minimize,maximize,close\"; the colon separates the left "
-#~ "corner of the window from the right corner, and the button names are "
-#~ "comma-separated. Duplicate buttons are not allowed. Unknown button names "
-#~ "are silently ignored so that buttons can be added in future metacity "
-#~ "versions without breaking older versions."
-#~ msgstr ""
-#~ "Başlıq çubuğundakı düymələrin ardıcıllığı. Bu qiymət buna bənzər "
-#~ "olmalıdır: \"menu:minimize,maximize,close\"; İki nöqtə üst üstə "
-#~ "pəncərənin sağ tərəfi  ilə sol tərəfi ayırır. Və düymə adlarının arasında "
-#~ "vergül yer alır. Eyni düymə  birdən çox dəfə yer ala bilməz. Namə'lum "
-#~ "düymə adları göstərilməyəcək."
-
-#~ msgid "Automatically raises the focused window"
-#~ msgstr "Fokus sahibi olan pəncərəni avtomatik olaraq üstə gətirir"
-
-#~ msgid ""
-#~ "Clicking a window while holding down this modifier key will move the "
-#~ "window (left click), resize the window (middle click), or show the window "
-#~ "menu (right click). Modifier is expressed as \"&lt;Alt&gt;\" or "
-#~ "\"&lt;Super&gt;\" for example."
-#~ msgstr ""
-#~ "Bu düymə basılı ikən siçanın sol düyməsi ilə pəncərələr daşına bilər, "
-#~ "orta düyməsi ilə ölçüləndirilə bilər, sağ düyməsi ilə isə pəncərə menyusu "
-#~ "göstərilə bilər. Bu misal üçün \"&lt;Alt&gt;\" ya da \"&lt;Super&gt;\" "
-#~ "ola bilər."
-
-#~ msgid "Commands to run in response to keybindings"
-#~ msgstr "Klaviatura qısa yollarına cavabla icra ediləcək əmrlər"
-
-#~ msgid "Current theme"
-#~ msgstr "Hazırkı örtük"
-
-#~ msgid "Delay in milliseconds for the auto raise option"
-#~ msgstr "Avtomatik üstə gəlmə xassəsi üçün millisaniyə olaraq gecikmə"
-
-#~ msgid ""
-#~ "Determines whether applications or the system can generate audible "
-#~ "'beeps'; may be used in conjunction with 'visual bell' to allow silent "
-#~ "'beeps'."
-#~ msgstr ""
-#~ "Eşidilən bip səslərini proqramların ya da sistemin çala bilməsinini "
-#~ "müəyyən edir; 'sakit bipləri' fəallaşdırmaq üçün 'əyani zəng' ilə bərabər "
-#~ "istifadə edilə bilər."
-
-#~ msgid "Disable misfeatures that are required by old or broken applications"
-#~ msgstr "Köhnə pozulmuş tə'minatların pis xassələrini qeyri-fəallaşdırır"
-
-#~ msgid "Enable Visual Bell"
-#~ msgstr "Əyani Zəngi Fəallaşdır"
-
-#~ msgid "Hide all windows and focus desktop"
-#~ msgstr "Bütün pəncərələri gizlət və masa üstünü fokusa al"
-
-#~ msgid ""
-#~ "If true, ignore the titlebar_font option, and use the standard "
-#~ "application font for window titles."
-#~ msgstr ""
-#~ "Seçilidirsə, titlebar_font seçimini rədd et və pəncərə başlıqları üçün "
-#~ "proqramların standart yazı növünü işlət."
-
-#, fuzzy
-#~ msgid ""
-#~ "If true, metacity will give the user less feedback and less sense of "
-#~ "\"direct manipulation\", by using wireframes, avoiding animations, or "
-#~ "other means. This is a significant reduction in usability for many users, "
-#~ "but may allow legacy applications and terminal servers to function when "
-#~ "they would otherwise be impractical. However, the wireframe feature is "
-#~ "disabled when accessibility is on to avoid weird desktop breakages."
-#~ msgstr ""
-#~ "Əgər true isə, metacity istifadəçiyə daha az animasiya və başqa ehtiyat "
-#~ "alıcı gedişatlar göstərərək daha az ehtiyat/mənbə işlədəcəkdir. Bu, "
-#~ "bəziləri üçün yaxşı, bəziləri üçün isə xoş olmayan nəticələrə səbəb ola "
-#~ "bilər. Amma bunun köməyi ilə daha öncə işləməyən köhnə proqramlar, "
-#~ "terminal xidmətləri kimi tə'minatlar da istifadə edilə biləcəkdir."
-
-#~ msgid ""
-#~ "If true, then Metacity works in terms of applications rather than "
-#~ "windows. The concept is a bit abstract, but in general an application-"
-#~ "based setup is more like the Mac and less like Windows. When you focus a "
-#~ "window in application-based mode, all the windows in the application will "
-#~ "be raised. Also, in application-based mode, focus clicks are not passed "
-#~ "through to windows in other applications. The existence of this setting "
-#~ "is somewhat questionable. But it's better than having settings for all "
-#~ "the specific details of application-based vs. window-based, e.g. whether "
-#~ "to pass through clicks. Also, application-based mode is largely "
-#~ "unimplemented at the moment."
-#~ msgstr ""
-#~ "Seçilidirsə, Metacity pəncərə təməlli deyil, proqram təməlli işləyəcək. "
-#~ "Bu xassə hələlik hazır deyil."
-
-#~ msgid "If true, trade off usability for less resource usage"
-#~ msgstr "Əgər true isə, daha az ehtiyat/mənbə işlət"
-
-#~ msgid "Minimize window"
-#~ msgstr "Pəncərəni kiçilt"
-
-#~ msgid "Move backward between panels and the desktop immediately"
-#~ msgstr "Panellər və masa üstü arasında cəld geri hərəkət et"
-
-#~ msgid "Move backwards between panels and the desktop with popup"
-#~ msgstr "Panellər və masa üstü arasında popup ilə geri hərəkət et"
-
-#~ msgid "Move backwards between windows immediately"
-#~ msgstr "Pəncərələr arasında cəld geri hərəkət et"
-
-#~ msgid "Move between panels and the desktop immediately"
-#~ msgstr "Panellər və masa üstü arasında cəld hərəkət et"
-
-#~ msgid "Move between panels and the desktop with popup"
-#~ msgstr "Panellər və masa üstü arasında popup ilə hərəkət et"
-
-#~ msgid "Move between windows immediately"
-#~ msgstr "Pəncərələr arasında cəld hərəkət et"
-
-#~ msgid "Move between windows with popup"
-#~ msgstr "Pəncərələr arasında popup ilə hərəkət et"
-
-#~ msgid "Move focus backwards between windows using popup display"
-#~ msgstr ""
-#~ "Popup displeyi göstərərək pəncərələr arasında fokusu arxaya doğru daşı"
-
-#~ msgid "Move window to workspace 10"
-#~ msgstr "Pəncərəni 10-cu iş sahəsinə daşı"
-
-#~ msgid "Move window to workspace 11"
-#~ msgstr "Pəncərəni 11-ci iş sahəsinə daşı"
-
-#~ msgid "Move window to workspace 12"
-#~ msgstr "Pəncərəni 12-ci iş sahəsinə daşı"
-
-#~ msgid "Move window to workspace 5"
-#~ msgstr "Pəncərəni 5-ci iş sahəsinə daşı"
-
-#~ msgid "Move window to workspace 6"
-#~ msgstr "Pəncərəni 6-cı iş sahəsinə daşı"
-
-#~ msgid "Move window to workspace 7"
-#~ msgstr "Pəncərəni 7-ci iş sahəsinə daşı"
-
-#~ msgid "Move window to workspace 8"
-#~ msgstr "Pəncərəni 8-ci iş sahəsinə daşı"
-
-#~ msgid "Move window to workspace 9"
-#~ msgstr "Pəncərəni 9-cu iş sahəsinə daşı"
-
-#~ msgid "Name of workspace"
-#~ msgstr "İş sahəsinin adı"
-
-#~ msgid "Number of workspaces"
-#~ msgstr "İş sahələri ədədi"
-
-#~ msgid ""
-#~ "Number of workspaces. Must be more than zero, and has a fixed maximum (to "
-#~ "prevent accidentally destroying your desktop by asking for 34 million "
-#~ "workspaces)."
-#~ msgstr ""
-#~ "İş sahəsi ədədi. Sıfırdan böyük olmalıdır və maksimal ədədi də müəyyən "
-#~ "edilib (səhvən 34 miliyon iş sahəsi istəyərək masa üstünüzü dağıtmamanıq "
-#~ "üçün)."
-
-#~ msgid "Run a defined command"
-#~ msgstr "Tə'yin edilmiş əmri icra et"
-
-#~ msgid "Show the panel menu"
-#~ msgstr "Panel menyusunu göstər"
-
-#~ msgid "Show the panel run application dialog"
-#~ msgstr "Panel icra dialoqunu göstər"
-
-#~ msgid ""
-#~ "Some applications break specifications in ways that result in window "
-#~ "manager misfeatures. For example, ideally Metacity would place all "
-#~ "dialogs in a consistent position with respect to their parent window. "
-#~ "This requires ignoring application-specified positions for dialogs. But "
-#~ "some versions of Java/Swing mark their popup menus as dialogs, so "
-#~ "Metacity has to disable dialog positioning to allow menus to work in "
-#~ "broken Java applications. There are several other examples like this. "
-#~ "This option puts Metacity in full-on Correct mode, which perhaps gives a "
-#~ "moderately nicer UI if you don't need to run any broken apps. Sadly, "
-#~ "workarounds must be enabled by default; the real world is an ugly place. "
-#~ "Some of the workarounds are workarounds for limitations in the "
-#~ "specifications themselves, so sometimes a bug in no-workarounds mode "
-#~ "won't be fixable without amending a spec."
-#~ msgstr ""
-#~ "Bə'zi proqramlar pəncərə idarəçisinin pəncərələri yerləşdirmə yöntəmini "
-#~ "ləğv edərək öz xassələrinə görə yerləşdirirlər. Ona görə də onların bunu "
-#~ "etməsini buradan bağlamaq lazımdır. Ancaq misal üçün Java/Swing popup "
-#~ "menyularını dialoq olaraq işarələyir və ona görə də Metacity Java "
-#~ "proqramlarında menyuların göstərilə bilməsi üçün dialoq "
-#~ "yerləşdirilməsinin qeyri-fəallaşdırmalıdır."
-
-#~ msgid "Switch to workspace above this one"
-#~ msgstr "Üstdəki iş sahəsinə keç"
-
-#~ msgid "Switch to workspace below this one"
-#~ msgstr "Altdakı iş sahəsinə keç"
-
-#~ msgid "System Bell is Audible"
-#~ msgstr "Sistem Zəngi Eşidilsin"
-
-#~ msgid "Take a screenshot"
-#~ msgstr "Ekran görüntüsünü al"
-
-#~ msgid "Take a screenshot of a window"
-#~ msgstr "Pəncərənin görüntüsünü al"
-
-#~ msgid ""
-#~ "Tells Metacity how to implement the visual indication that the system "
-#~ "bell or another application 'bell' indicator has been rung. Currently "
-#~ "there are two valid values, \"fullscreen\", which causes a fullscreen "
-#~ "white-black flash, and \"frame_flash\" which causes the titlebar of the "
-#~ "application which sent the bell signal to flash. If the application which "
-#~ "sent the bell is unknown (as is usually the case for the default \"system "
-#~ "beep\"), the currently focused window's titlebar is flashed."
-#~ msgstr ""
-#~ "Metacity'yə sistem ya da başqa proqramın səsinin çaldığını əyani şəkildə "
-#~ "necə bildiriləcəyini müəyyən edir. Hazırda iki qiymət mümkündür. "
-#~ "\"fullscreen\" tam ekran modunda ikən proqramın yanıb sönməyə məcbur "
-#~ "edir. \"frame_flash\" isə siqnalı göndərən proqramın etiket çubuğunu "
-#~ "yanıb sönməyə məcbur edir. Əgər səsi çalan proqram mə'lum deyilsə, "
-#~ "hazırda fokusa malik olan pəncərənin etiket çubuğu yanıb sönəcək."
-
-#~ msgid ""
-#~ "The /apps/metacity/global_keybindings/run_command_N keys define "
-#~ "keybindings that correspond to these commands. Pressing the keybinding "
-#~ "for run_command_N will execute command_N."
-#~ msgstr ""
-#~ "/apps/metacity/global_keybindings/run_command_N açarları bu əmrlərə uyğun "
-#~ "gələn qısa yolları müəyyən edir. run_command_N üçün klaviatura qısa "
-#~ "yoluna basaraq command_N icra edilə bilər."
-
-#~ msgid ""
-#~ "The /apps/metacity/global_keybindings/run_command_screenshot key defines "
-#~ "a keybinding which causes the command specified by this setting to be "
-#~ "invoked."
-#~ msgstr ""
-#~ "/apps/metacity/global_keybindings/run_command_screenshot açarı, buaçar "
-#~ "ilə müəyyən edilən əmri icra edən qısa yolu müəyyən edir."
-
-#~ msgid ""
-#~ "The /apps/metacity/global_keybindings/run_command_window_screenshot key "
-#~ "defines a keybinding which causes the command specified by this setting "
-#~ "to be invoked."
-#~ msgstr ""
-#~ "/apps/metacity/global_keybindings/run_command_window_screenshot açarı, "
-#~ "buaçar ilə müəyyən edilən əmri icra edən qısa yolu müəyyən edir."
-
-#~ msgid ""
-#~ "The keybinding that runs the correspondingly-numbered command in /apps/"
-#~ "metacity/keybinding_commands The format looks like \"&lt;Control&gt;a\" "
-#~ "or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and "
-#~ "allows lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;"
-#~ "\" and \"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "/apps/metacity/keybinding_command içindəki uyğun olaraq nömrələnmiş əmri "
-#~ "icra edən qısa yol. Format belədir: \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Oxuyucu liberaldır və kiçik və böyük hərf "
-#~ "arasında fərqi nəzərə almır, eyni zamanda \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə icazəsi də verir. Əgər "
-#~ "bu seçimi \"disabled\" olaraq seçsəniz, bu əmr üçün heç bir qısa yol "
-#~ "mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to the workspace above the current "
-#~ "workspace. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "Üstdəki iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər, və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da  işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , "
-#~ "bu gedişat ilə əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to the workspace below the current "
-#~ "workspace. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "Altdakı iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da  "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to the workspace on the left of the current "
-#~ "workspace. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "Soldakı iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to the workspace on the right of the current "
-#~ "workspace. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "Sağdakı iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da  "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to workspace 1. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "1ci iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to workspace 10. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "10cu iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to workspace 11. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "11ci iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to workspace 12. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "12ci iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to workspace 2. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "2ci iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to workspace 3. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "3cü iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to workspace 4. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "4cü iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to workspace 5. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "5ci iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to workspace 6. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "6cı iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to workspace 7. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "7ci iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to workspace 8. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "8ci iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding that switches to workspace 9. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "9cu iş sahəsinə keçiş qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to activate the window menu. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərə menyusunu açma qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to close a window. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni bağlama qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to enter \"move mode\" and begin moving a window "
-#~ "using the keyboard. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "\"hərəkət modu\"na keçiş və klaviatura vasitəsiylə pəncərəni daşıma qısa "
-#~ "yolu. Format \"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. "
-#~ "Kiçik ya da böyük  hərf istifadə edilə bilər, və eyni zamanda  "
-#~ "\"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da işlədilə bilər. "
-#~ "Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə əlaqəli heç bir "
-#~ "qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to enter \"resize mode\" and begin resizing a window "
-#~ "using the keyboard. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "\"ölçüləndirmə modu\"na keçiş və klaviatura vasitəsiylə pəncərəni "
-#~ "ölçüləndirmə  qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya  da böyük hərf istifadə edilə "
-#~ "bilər, və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu "
-#~ "gedişat ilə əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to hide all normal windows and set the focus to the "
-#~ "desktop background. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "Bütün normal pəncərələri gizlədib fokusu masa üstünə vermə qısa yolu. "
-#~ "Format \"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya "
-#~ "da böyük hərf istifadə edilə bilər, və eyni zamanda  \"&lt;Ctl&gt;\" və  "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmalar da işlədilə bilər. Əgər bu qiymətə "
-#~ "\"disabled\" versəniz , bu gedişat ilə əlaqəli heç bir qısa yol mövcud "
-#~ "olmayacaq."
-
-#, fuzzy
-#~ msgid ""
-#~ "The keybinding used to maximize a window. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni böyütmə qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər  və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu "
-#~ "gedişat ilə əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to minimize a window. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni kiçiltmə qısa yolu. Format \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə bilər "
-#~ "və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmalar da "
-#~ "işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu gedişat ilə "
-#~ "əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window one workspace down. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni bir altdakı iş sahəsinə daşıma qısa yolu. Format "
-#~ "\"&lt;Control&gt;a\"  ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da "
-#~ "böyük hərf istifadə edilə bilər və eyni zamanda  \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmalar da işlədilə  bilər. Əgər bu qiymətə "
-#~ "\"disabled\" versəniz , bu gedişat ilə əlaqəli heç bir  qısa yol mövcud "
-#~ "olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window one workspace to the left. The "
-#~ "format looks like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". "
-#~ "The parser is fairly liberal and allows lower or upper case, and also "
-#~ "abbreviations such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set "
-#~ "the option to the special string \"disabled\", then there will be no "
-#~ "keybinding for this action."
-#~ msgstr ""
-#~ "Pəncərəni bir soldakı iş sahəsinə daşıma qısa yolu. Format "
-#~ "\"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da "
-#~ "böyük hərf istifadə edilə bilər və eyni zamanda  \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmalar da işlədilə  bilər. Əgər bu qiymətə "
-#~ "\"disabled\" versəniz , bu gedişat ilə əlaqəli heç bir  qısa yol mövcud "
-#~ "olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window one workspace to the right. The "
-#~ "format looks like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". "
-#~ "The parser is fairly liberal and allows lower or upper case, and also "
-#~ "abbreviations such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set "
-#~ "the option to the special string \"disabled\", then there will be no "
-#~ "keybinding for this action."
-#~ msgstr ""
-#~ "Pəncərəni bir sağdakı iş sahəsinə daşıma qısa yolu. Format "
-#~ "\"&lt;Control&gt;a\"  ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da "
-#~ "böyük hərf istifadə edilə bilər və eyni zamanda  \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmalar da işlədilə  bilər. Əgər bu qiymətə "
-#~ "\"disabled\" versəniz , bu gedişat ilə əlaqəli heç bir  qısa yol mövcud "
-#~ "olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window one workspace up. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni bir üstdəki iş sahəsinə daşıma qısa yolu. Format "
-#~ "\"&lt;Control&gt;a\"  ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da "
-#~ "böyük hərf istifadə edilə bilər və eyni zamanda  \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmalar da işlədilə  bilər. Əgər bu qiymətə "
-#~ "\"disabled\" versəniz , bu gedişat ilə əlaqəli heç bir  qısa yol mövcud "
-#~ "olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window to workspace 1. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni 1ci iş sahəsinə daşıma qısa yolu. Format \"&lt;Control&gt;a\" "
-#~ "ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da  işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , "
-#~ "bu gedişat ilə əlaqəli  heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window to workspace 10. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni 10cu iş sahəsinə daşıma qısa yolu. Format \"&lt;Control&gt;a\" "
-#~ "ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da işlədilə  bilər. Əgər bu qiymətə \"disabled\" versəniz , "
-#~ "bu gedişat ilə əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window to workspace 11. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni 11ci iş sahəsinə daşıma qısa yolu. Format \"&lt;Control&gt;a\" "
-#~ "ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu "
-#~ "gedişat ilə əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window to workspace 12. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni 12ci iş sahəsinə daşıma qısa yolu. Format \"&lt;Control&gt;a\" "
-#~ "ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da işlədilə  bilər. Əgər bu qiymətə \"disabled\" versəniz , "
-#~ "bu gedişat ilə əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window to workspace 2. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni 2ci iş sahəsinə daşıma qısa yolu. Format \"&lt;Control&gt;a\" "
-#~ "ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da işlədilə  bilər. Əgər bu qiymətə \"disabled\" versəniz , "
-#~ "bu gedişat ilə əlaqəli heç bir  qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window to workspace 3. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni 3cü iş sahəsinə daşıma qısa yolu. Format \"&lt;Control&gt;a\" "
-#~ "ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da işlədilə  bilər. Əgər bu qiymətə \"disabled\" versəniz , "
-#~ "bu gedişat ilə əlaqəli heç bir  qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window to workspace 4. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni 4cü iş sahəsinə daşıma qısa yolu. Format \"&lt;Control&gt;a\" "
-#~ "ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu "
-#~ "gedişat ilə əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window to workspace 5. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni 5ci iş sahəsinə daşıma qısa yolu. Format \"&lt;Control&gt;a\" "
-#~ "ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu "
-#~ "gedişat ilə əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window to workspace 6. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni 6cı iş sahəsinə daşıma qısa yolu. Format \"&lt;Control&gt;a\" "
-#~ "ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu "
-#~ "gedişat ilə əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window to workspace 7. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni 7ci iş sahəsinə daşıma qısa yolu. Format \"&lt;Control&gt;a\" "
-#~ "ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu "
-#~ "gedişat ilə əlaqəli heç bir  qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window to workspace 8. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni 8ci iş sahəsinə daşıma qısa yolu. Format \"&lt;Control&gt;a\" "
-#~ "ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu "
-#~ "gedişat ilə əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move a window to workspace 9. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni 9cu iş sahəsinə daşıma qısa yolu. Format \"&lt;Control&gt;a\" "
-#~ "ya da \"&lt;Shift&gt;&lt;Alt&gt;F1. Kiçik ya da böyük hərf istifadə edilə "
-#~ "bilər və eyni zamanda  \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi "
-#~ "qısaltmalar da işlədilə bilər. Əgər bu qiymətə \"disabled\" versəniz , bu "
-#~ "gedişat ilə əlaqəli heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move focus backwards between panels and the "
-#~ "desktop, using a popup window. The format looks like \"&lt;Control&gt;a\" "
-#~ "or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and "
-#~ "allows lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;"
-#~ "\" and \"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "Panel və masa üstü arasında fokusu arxaya doğru popup pəncərə ilə daşıyan "
-#~ "qısa yol. Format belədir: \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Oxuyucu liberaldır və kiçik və böyük hərf "
-#~ "arasında fərqi nəzərə almır, eyni zamanda \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə icazəsi də verir. Əgər "
-#~ "bu seçimi \"disabled\" olaraq seçsəniz, bu əmr üçün heç bir qısa yol "
-#~ "mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move focus backwards between panels and the "
-#~ "desktop, without a popup window. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Panel və masa üstü arasında fokusu arxaya doğru popup pəncərəsi olmadan "
-#~ "daşıyan qısa yol. Format belədir: \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Oxuyucu liberaldır və kiçik və böyük hərf "
-#~ "arasında fərqi nəzərə almır, eyni zamanda \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə icazəsi də verir. Əgər "
-#~ "bu seçimi \"disabled\" olaraq seçsəniz, bu əmr üçün heç bir qısa yol "
-#~ "mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move focus backwards between windows without a "
-#~ "popup window. Holding \"shift\" together with this binding makes the "
-#~ "direction go forward again. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "Pəncərələr arasında fokusu arxaya doğru popup pəncərəsiz daşıyan qısa "
-#~ "yol. Bu qısa yol ilə bərabər \"Shift\" düyməsinə basılarsa fokus önə "
-#~ "doğru daşınacaq. Format belədir: \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Oxuyucu liberaldır və kiçik və böyük hərf "
-#~ "arasında fərqi nəzərə almır, eyni zamanda \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə icazəsi də verir. Əgər "
-#~ "bu seçimi \"disabled\" olaraq seçsəniz, bu əmr üçün heç bir qısa yol "
-#~ "mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move focus backwards between windows, using a "
-#~ "popup window. Holding \"shift\" together with this binding makes the "
-#~ "direction go forward again. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "Pəncərələr arasında fokusu arxaya doğru popup pəncərə ilə daşıyan qısa "
-#~ "yol. Bu qısa yol ilə bərabər \"Shift\" düyməsinə basılarsa fokus önə "
-#~ "doğru daşınacaq. Format belədir: \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Oxuyucu liberaldır və kiçik və böyük hərf "
-#~ "arasında fərqi nəzərə almır, eyni zamanda \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə icazəsi də verir. Əgər "
-#~ "bu seçimi \"disabled\" olaraq seçsəniz, bu əmr üçün heç bir qısa yol "
-#~ "mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move focus between panels and the desktop, using a "
-#~ "popup window. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "Panellər və masa üstü arasında fokusu popup pəncərə ilə daşıyan qısa "
-#~ "yol.Format belədir: \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Oxuyucu liberaldır və kiçik və böyük hərf "
-#~ "arasında fərqi nəzərə almır, eyni zamanda \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə icazəsi də verir. Əgər "
-#~ "bu seçimi \"disabled\" olaraq seçsəniz, bu əmr üçün heç bir qısa yol "
-#~ "mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move focus between panels and the desktop, without "
-#~ "a popup window. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "Panellər və masa üstü arasında fokusu popup pəncərəsiz daşıyan qısa "
-#~ "yol.Format belədir: \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1. Oxuyucu liberaldır və kiçik və böyük hərf "
-#~ "arasında fərqi nəzərə almır, eyni zamanda \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə icazəsi də verir. Əgər "
-#~ "bu seçimi \"disabled\" olaraq seçsəniz, bu əmr üçün heç bir qısa yol "
-#~ "mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move focus between windows without a popup window. "
-#~ "(Traditionally &lt;Alt&gt;Escape) Holding the \"shift\" key while using "
-#~ "this binding reverses the direction of movement. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərələr arasında fokusu popup pəncərəsiz daşıyan qısa yol.(Ənənəvi "
-#~ "&lt;Alt&gt;Escape). Bu qısa yol istifadə edilirkən \"shift\" düyməsinə "
-#~ "basaraq istiqamət tərs çevirilə bilər. Format belədir: "
-#~ "\"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır "
-#~ "və kiçik və böyük hərf arasında fərqi nəzərə almır, eyni zamanda "
-#~ "\"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə "
-#~ "icazəsi də verir. Əgər bu seçimi \"disabled\" olaraq seçsəniz, bu əmr "
-#~ "üçün heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to move focus between windows, using a popup window. "
-#~ "(Traditionally &lt;Alt&gt;Tab) Holding the \"shift\" key while using this "
-#~ "binding reverses the direction of movement. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərələr arasında fokusu popup pəncərəsi ilə daşıyan qısa yol.(Ənənəvi "
-#~ "&lt;Alt&gt;Tab). Bu qısa yol istifadə edilirkən \"shift\" düyməsinə "
-#~ "basaraq istiqamət tərs çevirilə bilər. Format belədir: "
-#~ "\"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır "
-#~ "və kiçik və böyük hərf arasında fərqi nəzərə almır, eyni zamanda "
-#~ "\"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə "
-#~ "icazəsi də verir. Əgər bu seçimi \"disabled\" olaraq seçsəniz, bu əmr "
-#~ "üçün heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to toggle always on top. A window that is always on "
-#~ "top will always be visible over other overlapping windows. The format "
-#~ "looks like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The "
-#~ "parser is fairly liberal and allows lower or upper case, and also "
-#~ "abbreviations such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set "
-#~ "the option to the special string \"disabled\", then there will be no "
-#~ "keybinding for this action."
-#~ msgstr ""
-#~ "Həmişə üstdə modunu fəallaşdıran qısa yol. Həmişə üstdə modunda olan "
-#~ "pəncərə bütün pəncərələrin üstündə göstəriləcəkdir. Format belədir: "
-#~ "\"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır "
-#~ "və kiçik və böyük hərf arasında fərqi nəzərə almır, eyni zamanda "
-#~ "\"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə "
-#~ "icazəsi də verir. Əgər bu seçimi \"disabled\" olaraq seçsəniz, bu əmr "
-#~ "üçün heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to toggle fullscreen mode. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Tam ekran moduna keçiş üçün işlədiləcək qısa yol. Format belədir: "
-#~ "\"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır "
-#~ "və kiçik və böyük hərf arasında fərqi nəzərə almır, eyni zamanda "
-#~ "\"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə "
-#~ "icazəsi də verir. Əgər bu seçimi \"disabled\" olaraq seçsəniz, bu əmr "
-#~ "üçün heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to toggle maximization. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Maksimal böyüklüyə gətirmə üçün işlədiləcək qısa yol. Format belədir: "
-#~ "\"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır "
-#~ "və kiçik və böyük hərf arasında fərqi nəzərə almır, eyni zamanda "
-#~ "\"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə "
-#~ "icazəsi də verir. Əgər bu seçimi \"disabled\" olaraq seçsəniz, bu əmr "
-#~ "üçün heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to toggle shaded/unshaded state. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Burma və açma üçün işlədiləcək qısa yol. Format belədir: "
-#~ "\"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır "
-#~ "və kiçik və böyük hərf arasında fərqi nəzərə almır, eyni zamanda "
-#~ "\"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə "
-#~ "icazəsi də verir. Əgər bu seçimi \"disabled\" olaraq seçsəniz, bu əmr "
-#~ "üçün heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to toggle whether the window is on all workspaces or "
-#~ "just one. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "Pəncərəni bütün iş sahələrinə ya da sadəcə olaraq birisinə yerləşdirmək "
-#~ "üçün işlədiləcək qısa yol. Format belədir: \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır və kiçik və böyük hərf "
-#~ "arasında fərqi nəzərə almır, eyni zamanda \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə icazəsi də verir. Əgər "
-#~ "bu seçimi \"disabled\" olaraq seçsəniz, bu əmr üçün heç bir qısa yol "
-#~ "mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding used to unmaximize a window. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Pəncərəni balacalaşdırmaq üçün işlədiləcək qısa yol. Format belədir: "
-#~ "\"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır "
-#~ "və kiçik və böyük hərf arasında fərqi nəzərə almır, eyni zamanda "
-#~ "\"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə "
-#~ "icazəsi də verir. Əgər bu seçimi \"disabled\" olaraq seçsəniz, bu əmr "
-#~ "üçün heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding which display's the panel's \"Run Application\" dialog "
-#~ "box. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "\"Proqram İcra Et\" dialoq qutusunu göstərən qısa yol. Format belədir: "
-#~ "\"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır "
-#~ "və kiçik və böyük hərf arasında fərqi nəzərə almır, eyni zamanda "
-#~ "\"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə "
-#~ "icazəsi də verir. Əgər bu seçimi \"disabled\" olaraq seçsəniz, bu əmr "
-#~ "üçün heç bir qısa yol mövcud olmayacaq."
-
-#, fuzzy
-#~ msgid ""
-#~ "The keybinding which invokes a terminal. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Panelin ana menyusunu göstərən qısa yol. Format belədir: "
-#~ "\"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır "
-#~ "və kiçik və böyük hərf arasında fərqi nəzərə almır, eyni zamanda "
-#~ "\"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə "
-#~ "icazəsi də verir. Əgər bu seçimi \"disabled\" olaraq seçsəniz, bu əmr "
-#~ "üçün heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding which invokes the panel's screenshot utility to take a "
-#~ "screenshot of a window. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "Ekran görüntüsü tə'minatını işə salaraq pəncərənin şəklini çəkən qısa "
-#~ "yol. Format belədir: \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır və kiçik və böyük hərf "
-#~ "arasında fərqi nəzərə almır, eyni zamanda \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə icazəsi də verir. Əgər "
-#~ "bu seçimi \"disabled\" olaraq seçsəniz, bu əmr üçün heç bir qısa yol "
-#~ "mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding which invokes the panel's screenshot utility. The format "
-#~ "looks like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The "
-#~ "parser is fairly liberal and allows lower or upper case, and also "
-#~ "abbreviations such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set "
-#~ "the option to the special string \"disabled\", then there will be no "
-#~ "keybinding for this action."
-#~ msgstr ""
-#~ "Ekran görüntüsü tə'minatını işə salan qısa yol. Format belədir: "
-#~ "\"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır "
-#~ "və kiçik və böyük hərf arasında fərqi nəzərə almır, eyni zamanda "
-#~ "\"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə "
-#~ "icazəsi də verir. Əgər bu seçimi \"disabled\" olaraq seçsəniz, bu əmr "
-#~ "üçün heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "The keybinding which shows the panel's main menu. The format looks like "
-#~ "\"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is "
-#~ "fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Panelin ana menyusunu göstərən qısa yol. Format belədir: "
-#~ "\"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır "
-#~ "və kiçik və böyük hərf arasında fərqi nəzərə almır, eyni zamanda "
-#~ "\"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə "
-#~ "icazəsi də verir. Əgər bu seçimi \"disabled\" olaraq seçsəniz, bu əmr "
-#~ "üçün heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid "The name of a workspace."
-#~ msgstr "İş sahəsinin adı."
-
-#~ msgid "The screenshot command"
-#~ msgstr "Ekran görüntüsü əmri"
-
-#~ msgid ""
-#~ "The theme determines the appearance of window borders, titlebar, and so "
-#~ "forth."
-#~ msgstr ""
-#~ "Örtük pəncərə kənarlarının, başlıq çubuqlarının və s. görünüşünü müəyyən "
-#~ "edir."
-
-#~ msgid ""
-#~ "The time delay before raising a window if auto_raise is set to true. The "
-#~ "delay is given in thousandths of a second."
-#~ msgstr ""
-#~ "auto_raise true seçilidirsə, pəncərəni üstə gətirmədən əvvəlki gecikmə. "
-#~ "Bu gecikmə saniyənin mində biri ilə ölçülür."
-
-#~ msgid ""
-#~ "The window focus mode indicates how windows are activated. It has three "
-#~ "possible values; \"click\" means windows must be clicked in order to "
-#~ "focus them, \"sloppy\" means windows are focused when the mouse enters "
-#~ "the window, and \"mouse\" means windows are focused when the mouse enters "
-#~ "the window and unfocused when the mouse leaves the window."
-#~ msgstr ""
-#~ "Pəncərə fokusu pəncərələrin necə fəal vəziyyətə keçəcəklərini müəyyən "
-#~ "edir. Üç mümkün qiymət ala bilər;\"click\" - pəncərəyə fokus vermək üçün "
-#~ "ona tıqlamaq lazımdır, \"sloppy\" - pəncərəyə fokus vermək üçün siçanın "
-#~ "pəncərənin sahəsinə daxil olması lazımdır, \"mouse\" - siçan pəncərə "
-#~ "sahəsinə daxil olanda pəncərə fokusa malik olacaq, siçan pəncərə "
-#~ "sahəsindən çıxanda isə fokusu itirəcəkdir."
-
-#~ msgid "The window screenshot command"
-#~ msgstr "Pəncərə görüntüsü əmri"
-
-#~ msgid ""
-#~ "This keybinding changes whether a window is above or below other windows. "
-#~ "If the window is covered by another window, it raises the window above "
-#~ "other windows. If the window is already fully visible, it lowers the "
-#~ "window below other windows. The format looks like \"&lt;Control&gt;a\" or "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser is fairly liberal and allows "
-#~ "lower or upper case, and also abbreviations such as \"&lt;Ctl&gt;\" and "
-#~ "\"&lt;Ctrl&gt;\". If you set the option to the special string "
-#~ "\"disabled\", then there will be no keybinding for this action."
-#~ msgstr ""
-#~ "BU qısa yol pəncərənin üstdə ya da altda olmasını müəyyən edir. Əgər "
-#~ "pəncərənin üstündə başqa bir pəncərə varsa altda olan pəncərə üstə "
-#~ "gətiriləcəkdir. Əgər pəncərə hazırda tamamilə görünürsə bu pəncərə diqər "
-#~ "pəncərələrin altına göndəriləcəkdir. Format belədir: \"&lt;Control&gt;a\" "
-#~ "ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır və kiçik və böyük "
-#~ "hərf arasında fərqi nəzərə almır, eyni zamanda \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə icazəsi də verir. Əgər "
-#~ "bu seçimi \"disabled\" olaraq seçsəniz, bu əmr üçün heç bir qısa yol "
-#~ "mövcud olmayacaq."
-
-#~ msgid ""
-#~ "This keybinding lowers a window below other windows. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Bu qısa yol pəncərəni digər pəncərələrin altına göndərəcəkdir. Format "
-#~ "belədir: \"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu "
-#~ "liberaldır və kiçik və böyük hərf arasında fərqi nəzərə almır, eyni "
-#~ "zamanda \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə "
-#~ "etmə icazəsi də verir. Əgər bu seçimi \"disabled\" olaraq seçsəniz, bu "
-#~ "əmr üçün heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "This keybinding raises the window above other windows. The format looks "
-#~ "like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". The parser "
-#~ "is fairly liberal and allows lower or upper case, and also abbreviations "
-#~ "such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set the option to "
-#~ "the special string \"disabled\", then there will be no keybinding for "
-#~ "this action."
-#~ msgstr ""
-#~ "Bu qısa yol pəncərəni digər pəncərələrin üstünə gətirəcəkdir.Format "
-#~ "belədir: \"&lt;Control&gt;a\" ya da \"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu "
-#~ "liberaldır və kiçik və böyük hərf arasında fərqi nəzərə almır, eyni "
-#~ "zamanda \"&lt;Ctl&gt;\" və \"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə "
-#~ "etmə icazəsi də verir. Əgər bu seçimi \"disabled\" olaraq seçsəniz, bu "
-#~ "əmr üçün heç bir qısa yol mövcud olmayacaq."
-
-#~ msgid ""
-#~ "This keybinding resizes a window to fill available horizontal space. The "
-#~ "format looks like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". "
-#~ "The parser is fairly liberal and allows lower or upper case, and also "
-#~ "abbreviations such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set "
-#~ "the option to the special string \"disabled\", then there will be no "
-#~ "keybinding for this action."
-#~ msgstr ""
-#~ "Bu qısa yol ilə pəncərə üfüqi olaraq maksimal sahəni əhatə edəcəkdir. "
-#~ "Format belədir: \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır və kiçik və böyük hərf "
-#~ "arasında fərqi nəzərə almır, eyni zamanda \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə icazəsi də verir. Əgər "
-#~ "bu seçimi \"disabled\" olaraq seçsəniz, bu əmr üçün heç bir qısa yol "
-#~ "mövcud olmayacaq."
-
-#~ msgid ""
-#~ "This keybinding resizes a window to fill available vertical space. The "
-#~ "format looks like \"&lt;Control&gt;a\" or \"&lt;Shift&gt;&lt;Alt&gt;F1\". "
-#~ "The parser is fairly liberal and allows lower or upper case, and also "
-#~ "abbreviations such as \"&lt;Ctl&gt;\" and \"&lt;Ctrl&gt;\". If you set "
-#~ "the option to the special string \"disabled\", then there will be no "
-#~ "keybinding for this action."
-#~ msgstr ""
-#~ "Bu qısa yol ilə pəncərə şaquli olaraq maksimal sahəni əhatə edəcəkdir. "
-#~ "Format belədir: \"&lt;Control&gt;a\" ya da "
-#~ "\"&lt;Shift&gt;&lt;Alt&gt;F1Oxuyucu liberaldır və kiçik və böyük hərf "
-#~ "arasında fərqi nəzərə almır, eyni zamanda \"&lt;Ctl&gt;\" və "
-#~ "\"&lt;Ctrl&gt;\" kimi qısaltmaları istifadə etmə icazəsi də verir. Əgər "
-#~ "bu seçimi \"disabled\" olaraq seçsəniz, bu əmr üçün heç bir qısa yol "
-#~ "mövcud olmayacaq."
-
-#~ msgid ""
-#~ "This option determines the effects of double-clicking on the title bar. "
-#~ "Current valid options are 'toggle_shade', which will shade/unshade the "
-#~ "window, and 'toggle_maximize' which will maximize/unmaximize the window."
-#~ msgstr ""
-#~ "Bu seçim başlıq çubuğuna cüt tıqlananda nə ediləcəyini müəyyən edir. "
-#~ "Mümkün qiymətlər: pəncərəni üstə burmaq/geri açmaq üçün 'toggle_shade', "
-#~ "pəncərənin böyütmək/kiçiltmək üçün 'toggle_maximize' istifadə edilə bilər."
-
-#~ msgid "Toggle always on top state"
-#~ msgstr "Həmişə üstdə modunu aç"
-
-#~ msgid "Toggle shaded state"
-#~ msgstr "Burulu vəziyyəti aç"
-
-#~ msgid ""
-#~ "Turns on a visual indication when an application or the system issues a "
-#~ "'bell' or 'beep'; useful for the hard-of-hearing and for use in noisy "
-#~ "environments, or when 'audible bell' is off."
-#~ msgstr ""
-#~ "Proqram tə'minatının ya da sistemin bip səsi yaratdığı an əyani "
-#~ "bildiricini fəallaşdırır. Bu eşitmə qüvvəsi zəyif olanlar, səsli "
-#~ "mühitlərdə işləyənlər ya da 'eşidilə bilən səs' xassəsi bağlı olanlar "
-#~ "üçün faydalıdır."
-
-#~ msgid "Unmaximize window"
-#~ msgstr "Pəncərəni balacalaşdır"
-
-#~ msgid "Use standard system font in window titles"
-#~ msgstr "Pəncərə başlıqlarında standart sistem yazı növünü işlət"
-
-#~ msgid "Visual Bell Type"
-#~ msgstr "Əyani Zəng Növü"
-
-#~ msgid "Window focus mode"
-#~ msgstr "Pəncərə Fokus Modu"
-
-#~ msgid "Window title font"
-#~ msgstr "Pəncərə başlığının yazı növü"
-
-#, c-format
-#~ msgid "GConf key \"%s\" is set to an invalid type\n"
-#~ msgstr "GConf açarı \"%s\" hökmsüz növlə tə'yin edilib\n"
-
-#, c-format
-#~ msgid ""
-#~ "\"%s\" found in configuration database is not a valid value for mouse "
-#~ "button modifier\n"
-#~ msgstr ""
-#~ "Quraşdırma bazasında tapılan \"%s\" hökmlü siçan sür'ətləndiricisi deyil\n"
-
-#, c-format
-#~ msgid "GConf key '%s' is set to an invalid value\n"
-#~ msgstr "GConf açarı \"%s\" hökmsüz qiymətlə tə'yin edilib\n"
-
-#, c-format
-#~ msgid "Could not parse font description \"%s\" from GConf key %s\n"
-#~ msgstr "\"%s\" yazı növü izahatı oxuna bilmədi. Gconf açarı: %s\n"
-
-#, c-format
-#~ msgid ""
-#~ "%d stored in GConf key %s is not a reasonable number of workspaces, "
-#~ "current maximum is %d\n"
-#~ msgstr ""
-#~ "%d GConf %s  açarında iş sahəsi ədədini düzgün bildirmir, hazırkı "
-#~ "maksimal qiymət %d-dır\n"
-
-#~ msgid ""
-#~ "Workarounds for broken applications disabled. Some applications may not "
-#~ "behave properly.\n"
-#~ msgstr ""
-#~ "Xarab tə'minatlar üçün düzəltmə qeyri-fəaldır. Bə'zi proqramlar "
-#~ "düzgündavranmaya bilər.\n"
-
-#, c-format
-#~ msgid "%d stored in GConf key %s is out of range 0 to %d\n"
-#~ msgstr "%d GConf %s açarında 0 ilə %d aralığının xaricindədir\n"
-
-#, c-format
-#~ msgid "Error setting number of workspaces to %d: %s\n"
-#~ msgstr "İş sahələrinin ədədi %d seçilirkən xəta: %s\n"
-
-#, c-format
-#~ msgid ""
-#~ "\"%s\" found in configuration database is not a valid value for "
-#~ "keybinding \"%s\"\n"
-#~ msgstr ""
-#~ "Quraşdırma bazasında tapılan \"%s\", \"%s\" qısa yolu üçün hökmlü qiymət "
-#~ "deyil\n"
-
-#, c-format
-#~ msgid "Error setting name for workspace %d to \"%s\": %s\n"
-#~ msgstr "%d iş sahəsinin adı \"%s\" ilə dəyişdirilirkən xəta: %s\n"
-
-#, c-format
-#~ msgid "%d x %d"
-#~ msgstr "%d x %d"
-
-#, c-format
-#~ msgid ""
-#~ "Screen %d on display \"%s\" already has a window manager; try using the --"
-#~ "replace option to replace the current window manager.\n"
-#~ msgstr ""
-#~ "%d ekranı \"%s\" displeyində onsuz da pəncərə idarəçisinə malikdir; "
-#~ "hazırkı pəncərə idarəçisini əvəz etmək üçün --replace seçimini işlətməyi "
-#~ "sınayın.\n"
-
-#, c-format
-#~ msgid "Could not release screen %d on display \"%s\"\n"
-#~ msgstr "Could not release screen %d on display \"%s\"\n"
-
-#, c-format
-#~ msgid "Could not create directory '%s': %s\n"
-#~ msgstr "'%s' cərgəsi yaradıla bilmir: %s\n"
-
-#, c-format
-#~ msgid "Could not open session file '%s' for writing: %s\n"
-#~ msgstr "'%s' iclas faylı yazmaq üçün açıla bilmir: %s\n"
-
-#, c-format
-#~ msgid "Error writing session file '%s': %s\n"
-#~ msgstr "'%s' iclas faylı yazma xətası: %s\n"
-
-#, c-format
-#~ msgid "Error closing session file '%s': %s\n"
-#~ msgstr "'%s' iclas faylı bağlama xətası: %s\n"
-
-#, c-format
-#~ msgid "Failed to read saved session file %s: %s\n"
-#~ msgstr "'%s' iclas faylı oxunması bacarılmadı: %s\n"
-
-#, c-format
-#~ msgid "Failed to parse saved session file: %s\n"
-#~ msgstr "Qeyd edilmiş iclas faylı darana bilmədi: %s\n"
-
-#~ msgid "<metacity_session> attribute seen but we already have the session ID"
-#~ msgstr ""
-#~ "<metacity_session> atribut görüldü yalnız onsuzda iclas ID'miz mövcuddur"
-
-#, c-format
-#~ msgid "Unknown attribute %s on <metacity_session> element"
-#~ msgstr "<metacity_session> elementi üstündə namə'lum %s atributu"
-
-#~ msgid "nested <window> tag"
-#~ msgstr "yuvalanmış <window> teqi"
-
-#, c-format
-#~ msgid "Unknown attribute %s on <window> element"
-#~ msgstr "<window> elementində namə'lum %s atributu"
-
-#, c-format
-#~ msgid "Unknown attribute %s on <maximized> element"
-#~ msgstr "<maximized> elementində namə'lum %s atributu"
-
-#, c-format
-#~ msgid "Unknown attribute %s on <geometry> element"
-#~ msgstr "<geometry> elementində namə'lum %s atributu"
-
-#, c-format
-#~ msgid "Unknown element %s"
-#~ msgstr "Namə'lum %s elementi"
-
-#, c-format
-#~ msgid ""
-#~ "Error launching metacity-dialog to warn about apps that don't support "
-#~ "session management: %s\n"
-#~ msgstr ""
-#~ "İclas idarəsini dəstəkləməyən proqramlar haqqında xəbərdarlıq pəncərəsi "
-#~ "açılırkən xəta yarandı: %s\n"
-
-#, c-format
-#~ msgid "Line %d character %d: %s"
-#~ msgstr "Sətir %d hərf %d: %s"
-
-#, c-format
-#~ msgid "Attribute \"%s\" repeated twice on the same <%s> element"
-#~ msgstr "\"%s\" ayributu eyni <%s> elementi üstündə iki dəfə əvəz edilib"
-
-#, c-format
-#~ msgid "Attribute \"%s\" is invalid on <%s> element in this context"
-#~ msgstr "Bu məzmunda \"%s\" atributu <%s> elementi üçün hökmsüzdür"
-
-#, c-format
-#~ msgid "Integer %ld must be positive"
-#~ msgstr "%ld integeri müsbət olmalıdır"
-
-#, c-format
-#~ msgid "Integer %ld is too large, current max is %d"
-#~ msgstr "%ld integeri çox böyükdür, hazırkı maksimal qiymət %d'dır"
-
-#, c-format
-#~ msgid "Could not parse \"%s\" as a floating point number"
-#~ msgstr "\"%s\" üzən nöqtə olaraq oxuna bilmədi"
-
-#, c-format
-#~ msgid "Boolean values must be \"true\" or \"false\" not \"%s\""
-#~ msgstr "Boolean qiymətlər \"%s\" yox, \"true\" ya da \"false\" olmalıdır"
-
-#, c-format
-#~ msgid "Angle must be between 0.0 and 360.0, was %g\n"
-#~ msgstr "Bucaq 0.0 və 360.0 arasında olmalıdır, yalnız %g'dır\n"
-
-#, c-format
-#~ msgid ""
-#~ "Alpha must be between 0.0 (invisible) and 1.0 (fully opaque), was %g\n"
-#~ msgstr ""
-#~ "Alfa 0.0 (görünməz) və 1.0 (tamamilə qeyri-şəffaf) arasında olmalıdır, "
-#~ "yalnız %g'dır\n"
-
-#, c-format
-#~ msgid ""
-#~ "Invalid title scale \"%s\" (must be one of xx-small,x-"
-#~ "small,small,medium,large,x-large,xx-large)\n"
-#~ msgstr ""
-#~ "Hökmsüz başlıq ölçüsü \"%s\" (bunlardan biri olmalıdır: xx-small,x-small, "
-#~ "small,medium,large,x-large,xx-large)\n"
-
-#, c-format
-#~ msgid "No \"%s\" attribute on <%s> element"
-#~ msgstr "<%s> elementi üstündə \"%s\" atributu yoxdur"
-
-#, c-format
-#~ msgid "<%s> name \"%s\" used a second time"
-#~ msgstr "<%s> ad \"%s\" iki dəfə işlədilib"
-
-#, c-format
-#~ msgid "<%s> parent \"%s\" has not been defined"
-#~ msgstr "<%s> valideyn \"%s\" tə'yin edilməyib"
-
-#, c-format
-#~ msgid "<%s> geometry \"%s\" has not been defined"
-#~ msgstr "<%s> quruluşu \"%s\" tə'yin edilməyib"
-
-#, c-format
-#~ msgid "<%s> must specify either a geometry or a parent that has a geometry"
-#~ msgstr "<%s> ya quruluşu ya da quruluşa malik olan valideyni bildirməlidir"
-
-#, c-format
-#~ msgid "Unknown type \"%s\" on <%s> element"
-#~ msgstr "<%s> elementi üstündə namə'lum \"%s\" növü"
-
-#, c-format
-#~ msgid "Unknown style_set \"%s\" on <%s> element"
-#~ msgstr "<%s> elementi üstündə namə'lum \"%s\" style_set"
-
-#, c-format
-#~ msgid "Window type \"%s\" has already been assigned a style set"
-#~ msgstr "\"%s\" pəncərə növü onsuzda tərz dəstəsinə verilib"
-
-#, c-format
-#~ msgid "Unknown function \"%s\" for menu icon"
-#~ msgstr "Menyu timsalı üçün namə'lum \"%s\" funksiyası"
-
-#, c-format
-#~ msgid "Unknown state \"%s\" for menu icon"
-#~ msgstr "Menyu timsalı üçün namə'lum \"%s\" vəziyyəti"
-
-#, c-format
-#~ msgid "Theme already has a menu icon for function %s state %s"
-#~ msgstr "Örtük onsuzda funksiya %s vəziyyət %s üçün menyu timsalına malikdir"
-
-#, c-format
-#~ msgid "No <draw_ops> with the name \"%s\" has been defined"
-#~ msgstr "\"%s\" adlı heç bir <draw_ops> tə'yin edilməyib"
-
-#, c-format
-#~ msgid "Element <%s> is not allowed below <%s>"
-#~ msgstr "<%s> elementinin <%s> altında olmasına icazə verilmir"
-
-#, c-format
-#~ msgid "No \"name\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"ad\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"value\" attribute on element <%s>"
-#~ msgstr "<%s> elementinin \"value\" atributu yoxdur"
-
-#~ msgid ""
-#~ "Cannot specify both button_width/button_height and aspect ratio for "
-#~ "buttons"
-#~ msgstr ""
-#~ "Düymələr üçün button_width/button_height və görünüş nisbətinin ikisi də "
-#~ "verilə bilməz"
-
-#, c-format
-#~ msgid "Distance \"%s\" is unknown"
-#~ msgstr "\"%s\" uzaqlığı namə'lumdur"
-
-#, c-format
-#~ msgid "Aspect ratio \"%s\" is unknown"
-#~ msgstr "\"%s\" nisbəti namə'lumdur"
-
-#, c-format
-#~ msgid "No \"top\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"yuxarı\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"bottom\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"aşağı\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"left\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"sol\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"right\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"sağ\" atributu yoxdur"
-
-#, c-format
-#~ msgid "Border \"%s\" is unknown"
-#~ msgstr "\"%s\" kənarı namə'lumdur"
-
-#, c-format
-#~ msgid "No \"color\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"rəng\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"x1\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"x1\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"y1\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"y1\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"x2\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"x2\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"y2\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"y2\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"x\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"x\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"y\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"y\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"width\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"en\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"height\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"hündürlük\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"start_angle\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"başlanğıc_bucağı\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"extent_angle\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"uzatma_bucağı\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"alpha\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"şəffaflıq\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"type\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"növ\" atributu yoxdur"
-
-#, c-format
-#~ msgid "Did not understand value \"%s\" for type of gradient"
-#~ msgstr "Rəng keçiş növü üçün \"%s\" qiyməti başa düşülmədi "
-
-#, c-format
-#~ msgid "No \"filename\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"fayl adı\" atributu yoxdur"
-
-#, c-format
-#~ msgid "Did not understand fill type \"%s\" for <%s> element"
-#~ msgstr "<%s> elementi üçün \"%s\" doldurma növü başa düşülmədi "
-
-#, c-format
-#~ msgid "No \"state\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"vəziyyət\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"shadow\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"kölgə\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"arrow\" attribute on element <%s>"
-#~ msgstr "<%s> elementi üstündə \"ox\" atributu yoxdur"
-
-#, c-format
-#~ msgid "Did not understand state \"%s\" for <%s> element"
-#~ msgstr "<%s> elementi üçün \"%s\" vəziyyəti başa düşülmədi "
-
-#, c-format
-#~ msgid "Did not understand shadow \"%s\" for <%s> element"
-#~ msgstr "<%s> elementi üçün \"%s\" kölgəsi başa düşülmədi "
-
-#, c-format
-#~ msgid "Did not understand arrow \"%s\" for <%s> element"
-#~ msgstr "<%s> elementi üçün \"%s\" oxu başa düşülmədi "
-
-#, c-format
-#~ msgid "No <draw_ops> called \"%s\" has been defined"
-#~ msgstr "\"%s\" adında heç bir <draw_ops> tə'yin edilməyib"
-
-#, c-format
-#~ msgid "Including draw_ops \"%s\" here would create a circular reference"
-#~ msgstr ""
-#~ "draw_ops \"%s\"ları burada daxil etmək sirkular bağları yaradacaqdır"
-
-#, c-format
-#~ msgid "No \"value\" attribute on <%s> element"
-#~ msgstr "<%s> elementi üstündə \"qiymət\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"position\" attribute on <%s> element"
-#~ msgstr "<%s> elementi üstündə \"yer\" atributu yoxdur"
-
-#, c-format
-#~ msgid "Unknown position \"%s\" for frame piece"
-#~ msgstr "Çərçivə parçası üçün namə'lum \"%s\" mövqeyi"
-
-#, c-format
-#~ msgid "Frame style already has a piece at position %s"
-#~ msgstr "Çərçivə tərzi %s mövqeyində onsuzda parçaya malikdir"
-
-#, c-format
-#~ msgid "No \"function\" attribute on <%s> element"
-#~ msgstr "<%s> elementi üstündə \"funksiya\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"state\" attribute on <%s> element"
-#~ msgstr "<%s> elementi üstündə \"vəziyyət\" atributu yoxdur"
-
-#, c-format
-#~ msgid "Unknown function \"%s\" for button"
-#~ msgstr "Düymə üçün namə'lum \"%s\" funksiya"
-
-#, c-format
-#~ msgid "Unknown state \"%s\" for button"
-#~ msgstr "Düymə üçün namə'lum \"%s\" vəziyyəti"
-
-#, c-format
-#~ msgid "Frame style already has a button for function %s state %s"
-#~ msgstr ""
-#~ "Çərçivə tərzi %s funksiyası %s vəziyyəti üçün onsuzda düyməyə malikdir"
-
-#, c-format
-#~ msgid "No \"focus\" attribute on <%s> element"
-#~ msgstr "<%s> elementi üstündə \"fokus\" atributu yoxdur"
-
-#, c-format
-#~ msgid "No \"style\" attribute on <%s> element"
-#~ msgstr "<%s> elementi üstündə \"tərz\" atributu yoxdur"
-
-#, c-format
-#~ msgid "\"%s\" is not a valid value for focus attribute"
-#~ msgstr "\"%s\" fokus atributu üçün hökmlü qiymət deyil"
-
-#, c-format
-#~ msgid "\"%s\" is not a valid value for state attribute"
-#~ msgstr "\"%s\" vəziyyət atributu üçün hökmlü qiymət deyil"
-
-#, c-format
-#~ msgid "A style called \"%s\" has not been defined"
-#~ msgstr "\"%s\" adlı tərz tə'yin edilməyib"
-
-#, c-format
-#~ msgid "No \"resize\" attribute on <%s> element"
-#~ msgstr "<%s> elementi üstündə \"ölçüləndir\" atributu yoxdur"
-
-#, c-format
-#~ msgid "\"%s\" is not a valid value for resize attribute"
-#~ msgstr "\"%s\" ölçüləndirmə atributu üçün hökmlü vəziyyət deyil"
-
-#, c-format
-#~ msgid ""
-#~ "Should not have \"resize\" attribute on <%s> element for maximized/shaded "
-#~ "states"
-#~ msgstr ""
-#~ "<%s> elementi üçün maksimumlaşdırılmış və bükülmüş vəziyyətlər üçün "
-#~ "\"resize\" atributu olmamalıdır."
-
-#, c-format
-#~ msgid "Style has already been specified for state %s resize %s focus %s"
-#~ msgstr ""
-#~ "Tərz onsuzda %s vəziyyəti, %s ölçüləndirməsi və %s fokusu üçün tə'yin "
-#~ "edilib"
-
-#, c-format
-#~ msgid "Style has already been specified for state %s focus %s"
-#~ msgstr "Tərz onsuzda %s vəziyyəti və %s fokusu üçün tə'yin edilib"
-
-#~ msgid ""
-#~ "Can't have a two draw_ops for a <piece> element (theme specified a "
-#~ "draw_ops attribute and also a <draw_ops> element, or specified two "
-#~ "elements)"
-#~ msgstr "<piece> elementi üçün iki draw_ops maliki oluna bilməz."
-
-#~ msgid ""
-#~ "Can't have a two draw_ops for a <button> element (theme specified a "
-#~ "draw_ops attribute and also a <draw_ops> element, or specified two "
-#~ "elements)"
-#~ msgstr "<button> elementi üçün iki draw_ops maliki oluna bilməz."
-
-#~ msgid ""
-#~ "Can't have a two draw_ops for a <menu_icon> element (theme specified a "
-#~ "draw_ops attribute and also a <draw_ops> element, or specified two "
-#~ "elements)"
-#~ msgstr "<menu_icon> elementi üçün iki draw_ops maliki oluna bilməz."
-
-#, c-format
-#~ msgid "Outermost element in theme must be <metacity_theme> not <%s>"
-#~ msgstr "Örtükdəki outermost elementi <%s> yox <metacity_theme> olmalıdır"
-
-#, c-format
-#~ msgid ""
-#~ "Element <%s> is not allowed inside a name/author/date/description element"
-#~ msgstr ""
-#~ "<%s> elementi name/author/date/description elementinin içində yer ala "
-#~ "bilməz"
-
-#, c-format
-#~ msgid "Element <%s> is not allowed inside a <constant> element"
-#~ msgstr "<%s> elementi <constant> elementinin içində yer ala bilməz"
-
-#, c-format
-#~ msgid ""
-#~ "Element <%s> is not allowed inside a distance/border/aspect_ratio element"
-#~ msgstr ""
-#~ "<%s> elementi distance/border/aspect_ratio elementinin içində yer ala "
-#~ "bilməz"
-
-#, c-format
-#~ msgid "Element <%s> is not allowed inside a draw operation element"
-#~ msgstr "<%s> elementi draw gedişat elementinin içində yer ala bilməz"
-
-#, c-format
-#~ msgid "Element <%s> is not allowed inside a <%s> element"
-#~ msgstr "<%s> ielementi <%s> elementinin içində yer ala bilməz"
-
-#~ msgid "No draw_ops provided for frame piece"
-#~ msgstr "Çərçivə hissəsi üçün draw_ops verilməyib"
-
-#~ msgid "No draw_ops provided for button"
-#~ msgstr "Düymə üçün draw_ops verilməyib"
-
-#~ msgid "No draw_ops provided for menu icon"
-#~ msgstr "Menyu timsalı üçün draw_ops verilməyib"
-
-#, c-format
-#~ msgid "No text is allowed inside element <%s>"
-#~ msgstr "<%s> elementi içində mətnə icazə yoxdur"
-
-#~ msgid "<name> specified twice for this theme"
-#~ msgstr "bu örtük üçün <name> iki dəfə verilib"
-
-#~ msgid "<author> specified twice for this theme"
-#~ msgstr "bu örtük üçün <author> iki dəfə verilib"
-
-#~ msgid "<copyright> specified twice for this theme"
-#~ msgstr "bu örtük üçün <copyright> iki dəfə verilib"
-
-#~ msgid "<date> specified twice for this theme"
-#~ msgstr "bu örtük üçün <date> iki dəfə verilib"
-
-#~ msgid "<description> specified twice for this theme"
-#~ msgstr "bu örtük üçün <description> iki dəfə verilib"
-
-#, c-format
-#~ msgid "Failed to read theme from file %s: %s\n"
-#~ msgstr "%s faylından örtük oxunması bacarılmadı: %s\n"
-
-#, c-format
-#~ msgid "Theme file %s did not contain a root <metacity_theme> element"
-#~ msgstr "Örtük faylı %s kök <metacity_theme> elementini daxil etmir"
-
-#~ msgid "/Windows/tearoff"
-#~ msgstr "/Pəncərələr/ayırma"
-
-#~ msgid "/Windows/_Dialog"
-#~ msgstr "/Pəncərələr/_Dialoq"
-
-#~ msgid "/Windows/_Modal dialog"
-#~ msgstr "/Pəncərələr/_Modal dialoq"
-
-#~ msgid "/Windows/_Utility"
-#~ msgstr "/Pəncərələr/_Vasitə"
-
-#~ msgid "/Windows/_Splashscreen"
-#~ msgstr "/Pəncərələr/_Başlanğıc rəsmi"
-
-#~ msgid "/Windows/_Top dock"
-#~ msgstr "/Pəncərələr/Ü_st dock"
-
-#~ msgid "/Windows/_Bottom dock"
-#~ msgstr "/Pəncərələr/A_lt dock"
-
-#~ msgid "/Windows/_Left dock"
-#~ msgstr "/Pəncərələr/_Sol hissə"
-
-#~ msgid "/Windows/_Right dock"
-#~ msgstr "/Pəncərələr/S_ağ hissə"
-
-#~ msgid "/Windows/_All docks"
-#~ msgstr "/Pəncərələr/_Bütün dock-lar"
-
-#~ msgid "/Windows/Des_ktop"
-#~ msgstr "/Pəncərələr/_Masa üstü"
-
-#~ msgid "Open another one of these windows"
-#~ msgstr "Bu pəncərələrdən bir başqasını aç"
-
-#~ msgid "This is a demo button with an 'open' icon"
-#~ msgstr "Bu üstündə 'aç' timsalı olan nümunə düymədir"
-
-#~ msgid "This is a demo button with a 'quit' icon"
-#~ msgstr "Bu üstündə 'çıx' timsalı olan nümunə düymədir"
-
-#~ msgid "This is a sample message in a sample dialog"
-#~ msgstr "Bu, nümunə dialoq içindəki nümunə ismarışdır"
-
-#, c-format
-#~ msgid "Fake menu item %d\n"
-#~ msgstr "Yalançı menyu üzvü %d\n"
-
-#~ msgid "Border-only window"
-#~ msgstr "Ancaq kənarlığı olan pəncərə"
-
-#~ msgid "Bar"
-#~ msgstr "Çubuq"
-
-#~ msgid "Dialog Box"
-#~ msgstr "Dialoq Qutusu"
-
-#~ msgid "Modal Dialog Box"
-#~ msgstr "Modal Dialoq Qutusu"
-
-#~ msgid "Utility Palette"
-#~ msgstr "Vasitə Palitrası"
-
-#~ msgid "Torn-off Menu"
-#~ msgstr "Ayırılan Menyu"
-
-#~ msgid "Border"
-#~ msgstr "Kənarlıq"
-
-#, c-format
-#~ msgid "Button layout test %d"
-#~ msgstr "Düymə düzülüş sınağı %d"
-
-#, c-format
-#~ msgid "%g milliseconds to draw one window frame"
-#~ msgstr "bir pəncərə çərçivəsini göstərmək üçün %g millisaniyə"
-
-#~ msgid "Usage: metacity-theme-viewer [THEMENAME]\n"
-#~ msgstr "İstifadə qaydası: metacity-theme-viewer [ÖRTÜKADI]\n"
-
-#, c-format
-#~ msgid "Error loading theme: %s\n"
-#~ msgstr "Örtük yükləmə xətası: %s\n"
-
-#, c-format
-#~ msgid "Loaded theme \"%s\" in %g seconds\n"
-#~ msgstr "\"%s\" örtüyü %g saniyədə yükləndi\n"
-
-#~ msgid "Normal Title Font"
-#~ msgstr "Normal Başlıq Yazı Növü"
-
-#~ msgid "Small Title Font"
-#~ msgstr "Kiçik Başlıq Yazı Növü"
-
-#~ msgid "Large Title Font"
-#~ msgstr "Geniş Başlıq Yazı Növü"
-
-#~ msgid "Button Layouts"
-#~ msgstr "Düymə Düzülüşləri"
-
-#~ msgid "Benchmark"
-#~ msgstr "Sür'ət Sınağı"
-
-#~ msgid "Window Title Goes Here"
-#~ msgstr "Pəncərə Başlığı Burada Yer Alır"
-
-#, c-format
-#~ msgid ""
-#~ "Drew %d frames in %g client-side seconds (%g milliseconds per frame) and "
-#~ "%g seconds wall clock time including X server resources (%g milliseconds "
-#~ "per frame)\n"
-#~ msgstr ""
-#~ "%d çərçivə %g alıcı-tərəfli saniyədə göstərildi (çərçivə başına %g "
-#~ "millisaniyə) və X vericisi mənbələri də daxil edilərək %g divar saadı "
-#~ "saniyəsi (çərçivə başına  %g millisaniyə)\n"
-
-#~ msgid "position expression test returned TRUE but set error"
-#~ msgstr "mövqe ifadəsi sınağı TRUE döndərdi amma xəta bildirdi"
-
-#~ msgid "position expression test returned FALSE but didn't set error"
-#~ msgstr "mövqe ifadəsi sınağı FALSE döndərdi amma xəta bildirmədi"
-
-#~ msgid "Error was expected but none given"
-#~ msgstr "Xəta gözlənirdi amma alınmadı"
-
-#, c-format
-#~ msgid "Error %d was expected but %d given"
-#~ msgstr "%d xətası gözlənirdi amma %d alındı"
-
-#, c-format
-#~ msgid "Error not expected but one was returned: %s"
-#~ msgstr "Xəta gözlənmirdi amma alındı: %s"
-
-#, c-format
-#~ msgid "x value was %d, %d was expected"
-#~ msgstr "x qiyməti %d oldu, %d gözlənirdi"
-
-#, c-format
-#~ msgid "y value was %d, %d was expected"
-#~ msgstr "y qiyməti %d oldu, %d gözlənirdi"
-
-#, c-format
-#~ msgid ""
-#~ "%d coordinate expressions parsed in %g seconds (%g seconds average)\n"
-#~ msgstr ""
-#~ "%d koordinat ifadəsi %g saniyə içində oxundu (ortalama olaraq %g saniyə)\n"
-
-#~ msgid "top"
-#~ msgstr "üst"
-
-#~ msgid "bottom"
-#~ msgstr "alt"
-
-#~ msgid "left"
-#~ msgstr "sol"
-
-#~ msgid "right"
-#~ msgstr "sağ"
-
-#, c-format
-#~ msgid "frame geometry does not specify \"%s\" dimension"
-#~ msgstr "çərçivə quruluşu \"%s\" ölçüsünü bildirmir"
-
-#, c-format
-#~ msgid "frame geometry does not specify dimension \"%s\" for border \"%s\""
-#~ msgstr "çərçivə quruluşu \"%s\" ölçüsünü \"%s\" kənarı üçün bildirmir"
-
-#, c-format
-#~ msgid "Button aspect ratio %g is not reasonable"
-#~ msgstr "%g düymə görünüş nisbəti səbəbsizdir"
-
-#~ msgid "Frame geometry does not specify size of buttons"
-#~ msgstr "Çərçivə quruluşu düymələrin böyüklüyünü bildirmir"
-
-#~ msgid "Gradients should have at least two colors"
-#~ msgstr "Rəng keçişləri ən az iki rəngə malik olmalıdır"
-
-#, c-format
-#~ msgid ""
-#~ "GTK color specification must have the state in brackets, e.g. "
-#~ "gtk:fg[NORMAL] where NORMAL is the state; could not parse \"%s\""
-#~ msgstr ""
-#~ "GTK rəng spesifikasiyasında vəziyyət mö'tərizə içində olmalıdır, "
-#~ "mis.gtk:fg[NORMAL] burada NORMAL vəziyyətdir; \"%s\" oxuna bilmədi"
-
-#, c-format
-#~ msgid ""
-#~ "GTK color specification must have a close bracket after the state, e.g. "
-#~ "gtk:fg[NORMAL] where NORMAL is the state; could not parse \"%s\""
-#~ msgstr ""
-#~ "GTK rəng spesifikasiyasında vəziyyətdən sonra mö'tərizə bağlanmalıdır, "
-#~ "mis. gtk:fg[NORMAL] burada NORMAL vəziyyətdir; \"%s\" oxuna bilmədi"
-
-#, c-format
-#~ msgid "Did not understand state \"%s\" in color specification"
-#~ msgstr "Rəng spesifikasiyasındakı \"%s\" vəziyyəti başa düşülmədi"
-
-#, c-format
-#~ msgid "Did not understand color component \"%s\" in color specification"
-#~ msgstr "Rəng spesifikasiyasındakı \"%s\" rəng tərkib hissəsi başa düşülmədi"
-
-#, c-format
-#~ msgid ""
-#~ "Blend format is \"blend/bg_color/fg_color/alpha\", \"%s\" does not fit "
-#~ "the format"
-#~ msgstr ""
-#~ "Qarışdırma formatı \"blend/bg_color/fg_color/alpha\"dır, \"%s\" formata "
-#~ "uyğun gəlmir"
-
-#, c-format
-#~ msgid "Could not parse alpha value \"%s\" in blended color"
-#~ msgstr "Qarışıq rəngdəki alfa qiyməti \"%s\" oxuna bilmədi"
-
-#, c-format
-#~ msgid "Alpha value \"%s\" in blended color is not between 0.0 and 1.0"
-#~ msgstr "Alfa qiyməti \"%s\" 0.0 ilə 1.0 arasında deyil"
-
-#, c-format
-#~ msgid ""
-#~ "Shade format is \"shade/base_color/factor\", \"%s\" does not fit the "
-#~ "format"
-#~ msgstr ""
-#~ "Bükmə formatı \"shade/base_color/factor\"dır, \"%s\" formata uyğun gəlmir"
-
-#, c-format
-#~ msgid "Could not parse shade factor \"%s\" in shaded color"
-#~ msgstr "Bükülmüş rəngdəki \"%s\" bükmə faktoru oxuna bilmədi"
-
-#, c-format
-#~ msgid "Shade factor \"%s\" in shaded color is negative"
-#~ msgstr "Bükülmüş rəngdəki bükmə faktoru \"%s\" mənfidir"
-
-#, c-format
-#~ msgid "Could not parse color \"%s\""
-#~ msgstr "\"%s\" rəngi oxuna bilmədi"
-
-#, c-format
-#~ msgid "Coordinate expression contains character '%s' which is not allowed"
-#~ msgstr "Birgə ifadə icazə verilməyən '%s' hərfini daxil edir"
-
-#, c-format
-#~ msgid ""
-#~ "Coordinate expression contains floating point number '%s' which could not "
-#~ "be parsed"
-#~ msgstr "Birgə ifadə oxuna bilməyən '%s' üzən nöqtə daxil edir"
-
-#, c-format
-#~ msgid ""
-#~ "Coordinate expression contains integer '%s' which could not be parsed"
-#~ msgstr "Birgə ifadə oxuna bilməyən '%s' integer'ini daxil edir"
-
-#, c-format
-#~ msgid ""
-#~ "Coordinate expression contained unknown operator at the start of this "
-#~ "text: \"%s\""
-#~ msgstr "Birgə ifadə bu mətnin başında namə'lum idarəçiyə malikdir: \"%s\""
-
-#~ msgid "Coordinate expression was empty or not understood"
-#~ msgstr "Birgə ifadə boş idi ya da başa düşülmədi"
-
-#~ msgid "Coordinate expression results in division by zero"
-#~ msgstr "Birgə ifadə sıfıra bölmə ilə nəticələnir"
-
-#~ msgid ""
-#~ "Coordinate expression tries to use mod operator on a floating-point number"
-#~ msgstr ""
-#~ "Birgə ifadə üzən-nöqtə ədədi üstündə mod idarəçisini işlətməyə cəhd edir"
-
-#, c-format
-#~ msgid ""
-#~ "Coordinate expression has an operator \"%s\" where an operand was expected"
-#~ msgstr "Birgə ifadə operand gözlənildiyi yerdə \"%s\" idarəçisinə malikdir"
-
-#~ msgid "Coordinate expression had an operand where an operator was expected"
-#~ msgstr "Birgə ifadə idarəçi gözləndiyi yerdə operand'a malikdir"
-
-#~ msgid "Coordinate expression ended with an operator instead of an operand"
-#~ msgstr "Birgə ifadə operand yerinə idarəçi ilə sonlandı"
-
-#, c-format
-#~ msgid ""
-#~ "Coordinate expression has operator \"%c\" following operator \"%c\" with "
-#~ "no operand in between"
-#~ msgstr ""
-#~ "Birgə ifadə \"%c\" ilə \"%c\" idarəçisi arasında operand'a malik deyil"
-
-#~ msgid ""
-#~ "Coordinate expression parser overflowed its buffer, this is really a "
-#~ "Metacity bug, but are you sure you need a huge expression like that?"
-#~ msgstr ""
-#~ "Birgə ifadə ara yaddaşını doldurub daşırdı. Bu qədər böyük ifadəyə "
-#~ "ehtiyac var idi ki?"
-
-#~ msgid ""
-#~ "Coordinate expression had a close parenthesis with no open parenthesis"
-#~ msgstr "Birgə ifadə açılmadan bağlanan qövsvari mö'tərizəyə malikdir"
-
-#, c-format
-#~ msgid "Coordinate expression had unknown variable or constant \"%s\""
-#~ msgstr "Birgə ifadə namə'lum \"%s\" dəyişən ya da sabitə malikdir"
-
-#~ msgid ""
-#~ "Coordinate expression had an open parenthesis with no close parenthesis"
-#~ msgstr "Birgə ifadə açılıb bağlanmayan qövsvari mö'tərizəyə malikdir"
-
-#~ msgid "Coordinate expression doesn't seem to have any operators or operands"
-#~ msgstr "Birgə ifadə operatorlara malik görünmür"
-
-#, c-format
-#~ msgid "Theme contained an expression \"%s\" that resulted in an error: %s\n"
-#~ msgstr "Örtükdə xətaya səbəb olan \"%s\" idafəsi var: %s\n"
-
-#, c-format
-#~ msgid ""
-#~ "<button function=\"%s\" state=\"%s\" draw_ops=\"whatever\"/> must be "
-#~ "specified for this frame style"
-#~ msgstr ""
-#~ "Bu örtük növü üçün <button function=\"%s\" state=\"%s\" "
-#~ "draw_ops=\"whatever\"/> tə'yin edilməlidir"
-
-#, c-format
-#~ msgid ""
-#~ "Missing <frame state=\"%s\" resize=\"%s\" focus=\"%s\" style=\"whatever\"/"
-#~ ">"
-#~ msgstr ""
-#~ "Əksik <frame state=\"%s\" resize=\"%s\" focus=\"%s\" style=\"whatever\"/>"
-
-#, c-format
-#~ msgid "Failed to load theme \"%s\": %s\n"
-#~ msgstr "\"%s\" örtüyü yüklənə bilmədi: %s\n"
-
-#, c-format
-#~ msgid "No <%s> set for theme \"%s\""
-#~ msgstr "\"%s\" örtüyü üçün <%s> tə'yin edilməyib"
-
-#, c-format
-#~ msgid ""
-#~ "No frame style set for window type \"%s\" in theme \"%s\", add a <window "
-#~ "type=\"%s\" style_set=\"whatever\"/> element"
-#~ msgstr ""
-#~ "\"%s\" örtüyündə \"%s\" pəncərə növü üçün heç bir çərçivə tərzi tə'yin "
-#~ "edilməyib. <window type=\"%s\" style_set=\"whatever\"/> elementini əlavə "
-#~ "edin"
-
-#, c-format
-#~ msgid ""
-#~ "<menu_icon function=\"%s\" state=\"%s\" draw_ops=\"whatever\"/> must be "
-#~ "specified for this theme"
-#~ msgstr ""
-#~ "Bu örtük üçün <menu_icon function=\"%s\" state=\"%s\" "
-#~ "draw_ops=\"whatever\"/> tə'yin edilməlidir"
-
-#, c-format
-#~ msgid ""
-#~ "User-defined constants must begin with a capital letter; \"%s\" does not"
-#~ msgstr ""
-#~ "İstifadəçi tə'yinli sabitlər böyük hərflə başlamalıdır; \"%s\" isə "
-#~ "başlamır"
-
-#, c-format
-#~ msgid "Constant \"%s\" has already been defined"
-#~ msgstr "\"%s\" sabiti onsuzda tə'yin edilib"
-
-#, c-format
-#~ msgid "Failed to open debug log: %s\n"
-#~ msgstr "Xəta ayırma qeydi %s açıla bilmədi\n"
-
-#, c-format
-#~ msgid "Failed to fdopen() log file %s: %s\n"
-#~ msgstr "%s qeyd faylı üstündə fdopen() bacarılmadı : %s\n"
-
-#, c-format
-#~ msgid "Opened log file %s\n"
-#~ msgstr "%s qeyd faylı açıldı\n"
-
-#~ msgid "Window manager: "
-#~ msgstr "Pəncərə idarəçisi: "
-
-#~ msgid "Bug in window manager: "
-#~ msgstr "Pəncərə idarəçisində xəta:"
-
-#~ msgid "Window manager warning: "
-#~ msgstr "Pəncərə idarəçisi xəbərdarlığı:"
-
-#~ msgid "Window manager error: "
-#~ msgstr "Pəncərə idarəçisi xətası:"
-
-#, c-format
-#~ msgid "Application set a bogus _NET_WM_PID %ld\n"
-#~ msgstr "Proqram tə'minatı xətalı _NET_WM_PID %ld tə'yin etdi\n"
-
-#, c-format
-#~ msgid ""
-#~ "Window %s sets SM_CLIENT_ID on itself, instead of on the WM_CLIENT_LEADER "
-#~ "window as specified in the ICCCM.\n"
-#~ msgstr ""
-#~ "%s pəncərəsi özünə SM_CLIENT_ID tə'yin edir, yalnız ICCCM'də bildirilib "
-#~ "ki bu WM_CLIENT_LEADER pəncərəsinə tə'yin edilməlidir.\n"
-
-#, c-format
-#~ msgid ""
-#~ "Window %s sets an MWM hint indicating it isn't resizable, but sets min "
-#~ "size %d x %d and max size %d x %d; this doesn't make much sense.\n"
-#~ msgstr ""
-#~ "%s pəncərəsi ölçüləndirilə bilmədiyini MWM ehkamı ilə bildirir, yalnız "
-#~ "minimal. %d x %d və maksimal %d x %d böyüklüyünü alır; buna bir mə'na "
-#~ "verə bilmirəm.\n"
-
-#, c-format
-#~ msgid ""
-#~ "Window 0x%lx has property %s\n"
-#~ "that was expected to have type %s format %d\n"
-#~ "and actually has type %s format %d n_items %d.\n"
-#~ "This is most likely an application bug, not a window manager bug.\n"
-#~ "The window has title=\"%s\" class=\"%s\" name=\"%s\"\n"
-#~ msgstr ""
-#~ "0x%lx pəncərəsi %s xassəsinə malikdir.\n"
-#~ "Əslində %s formatında %d gözlənirdi yalnız alınan növ\n"
-#~ "%s formatında %d n_items'lər %d alındı.\n"
-#~ "Bu böyük ehtimalla proqram xətasıdır, pəncərə idarəçisinin xətası deyil.\n"
-#~ "Pəncərənin başlığı=\"%s\" sinifi=\"%s\" adı=\"%s\"\n"
-
-#, c-format
-#~ msgid "Property %s on window 0x%lx contained invalid UTF-8\n"
-#~ msgstr "Property %s on window 0x%lx contained invalid UTF-8\n"
-
-#, c-format
-#~ msgid ""
-#~ "Property %s on window 0x%lx contained invalid UTF-8 for item %d in the "
-#~ "list\n"
-#~ msgstr ""
-#~ "Property %s on window 0x%lx contained invalid UTF-8 for item %d in the "
-#~ "list\n"
