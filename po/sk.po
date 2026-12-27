@@ -168,7 +168,7 @@ msgstr "Priamo prepnúť na predchádzajúci ovládací prvok systému"
 # description
 #: data/50-mutter-navigation.xml:113
 msgid "Hide all normal windows"
-msgstr "Skryť všetky normálne okná"
+msgstr "Skryť všetky bežné okná"
 
 # description
 #: data/50-mutter-navigation.xml:116
