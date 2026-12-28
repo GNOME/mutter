@@ -8,21 +8,22 @@
 # SPDX-FileCopyrightText: 2011, 2024 Rudolfs <rudolfs.mazurs@gmail.com>
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011, 2012.
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: lv\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/mutter/issues/\n"
-"POT-Creation-Date: 2024-09-03 20:10+0000\n"
-"PO-Revision-Date: 2024-09-11 22:29+0300\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"POT-Creation-Date: 2026-12-01 18:07+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 23.08.5\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: data/50-mutter-navigation.xml:6
 msgid "Navigation"
@@ -30,39 +31,39 @@ msgstr "Navigācija"
 
 #: data/50-mutter-navigation.xml:9
 msgid "Move window to workspace 1"
-msgstr "Pārvietot logu uz 1. darbvietu"
+msgstr "Pārvietot logu uz 1. darba vietu"
 
 #: data/50-mutter-navigation.xml:12
 msgid "Move window to workspace 2"
-msgstr "Pārvietot logu uz 2. darbvietu"
+msgstr "Pārvietot logu uz 2. darba vietu"
 
 #: data/50-mutter-navigation.xml:15
 msgid "Move window to workspace 3"
-msgstr "Pārvietot logu uz 3. darbvietu"
+msgstr "Pārvietot logu uz 3. darba vietu"
 
 #: data/50-mutter-navigation.xml:18
 msgid "Move window to workspace 4"
-msgstr "Pārvietot logu uz 4. darbvietu"
+msgstr "Pārvietot logu uz 4. darba vietu"
 
 #: data/50-mutter-navigation.xml:21
 msgid "Move window to last workspace"
-msgstr "Pārvietot logu uz pēdējo darbvietu"
+msgstr "Pārvietot logu uz pēdējo darba vietu"
 
 #: data/50-mutter-navigation.xml:24
 msgid "Move window one workspace to the left"
-msgstr "Pārvietot logu uz darbvietu pa kreisi"
+msgstr "Pārvietot logu uz darba vietu pa kreisi"
 
 #: data/50-mutter-navigation.xml:27
 msgid "Move window one workspace to the right"
-msgstr "Pārvietot logu uz darbvietu pa labi"
+msgstr "Pārvietot logu uz darba vietu pa labi"
 
 #: data/50-mutter-navigation.xml:31
 msgid "Move window one workspace up"
-msgstr "Pārvietot logu uz darbvietu augšup"
+msgstr "Pārvietot logu uz darba vietu augšup"
 
 #: data/50-mutter-navigation.xml:35
 msgid "Move window one workspace down"
-msgstr "Pārvietot logu uz darbvietu lejup"
+msgstr "Pārvietot logu uz darba vietu lejup"
 
 #: data/50-mutter-navigation.xml:38
 msgid "Move window one monitor to the left"
@@ -142,39 +143,39 @@ msgstr "Slēpt visus parastos logus"
 
 #: data/50-mutter-navigation.xml:116
 msgid "Switch to workspace 1"
-msgstr "Pārslēgties uz 1. darbvietu"
+msgstr "Pārslēgties uz 1. darba vietu"
 
 #: data/50-mutter-navigation.xml:119
 msgid "Switch to workspace 2"
-msgstr "Pārslēgties uz 2. darbvietu"
+msgstr "Pārslēgties uz 2. darba vietu"
 
 #: data/50-mutter-navigation.xml:122
 msgid "Switch to workspace 3"
-msgstr "Pārslēgties uz 3. darbvietu"
+msgstr "Pārslēgties uz 3. darba vietu"
 
 #: data/50-mutter-navigation.xml:125
 msgid "Switch to workspace 4"
-msgstr "Pārslēgties uz 4. darbvietu"
+msgstr "Pārslēgties uz 4. darba vietu"
 
 #: data/50-mutter-navigation.xml:128
 msgid "Switch to last workspace"
-msgstr "Pārslēgties uz pēdējo darbvietu"
+msgstr "Pārslēgties uz pēdējo darba vietu"
 
 #: data/50-mutter-navigation.xml:131
 msgid "Switch to workspace on the left"
-msgstr "Pārslēgties uz darbvietu pa kreisi"
+msgstr "Pārslēgties uz darba vietu pa kreisi"
 
 #: data/50-mutter-navigation.xml:134
 msgid "Switch to workspace on the right"
-msgstr "Pārslēgties uz darbvietu pa labi"
+msgstr "Pārslēgties uz darba vietu pa labi"
 
 #: data/50-mutter-navigation.xml:138
 msgid "Switch to workspace above"
-msgstr "Pārslēgties uz darbvietu augšā"
+msgstr "Pārslēgties uz darba vietu augšā"
 
 #: data/50-mutter-navigation.xml:142
 msgid "Switch to workspace below"
-msgstr "Pārslēgties uz darbvietu lejā"
+msgstr "Pārslēgties uz darba vietu lejā"
 
 #: data/50-mutter-system.xml:6 data/50-mutter-wayland.xml:6
 msgid "System"
@@ -230,7 +231,7 @@ msgstr "Mainīt loga izmēru"
 
 #: data/50-mutter-windows.xml:27
 msgid "Toggle window on all workspaces or one"
-msgstr "Pārslēgt, vai logam jābūt visās darbvietās vai vienā"
+msgstr "Pārslēgt, vai logam jābūt visās darba vietās vai vienā"
 
 #: data/50-mutter-windows.xml:29
 msgid "Raise window if covered, otherwise lower it"
@@ -252,207 +253,170 @@ msgstr "Maksimizēt logu vertikāli"
 msgid "Maximize window horizontally"
 msgstr "Maksimizēt logu horizontāli"
 
-#: data/50-mutter-windows.xml:41 data/org.gnome.mutter.gschema.xml.in:174
+#: data/50-mutter-windows.xml:41 data/org.gnome.mutter.gschema.xml.in:142
 msgid "View split on left"
 msgstr "Izvietot kreisajā ekrāna pusē"
 
-#: data/50-mutter-windows.xml:45 data/org.gnome.mutter.gschema.xml.in:179
+#: data/50-mutter-windows.xml:45 data/org.gnome.mutter.gschema.xml.in:147
 msgid "View split on right"
 msgstr "Izvietot labajā ekrāna pusē"
 
-#: data/org.gnome.mutter.gschema.xml.in:16
-msgid "Modifier to use for extended window management operations"
-msgstr "Modifikators, kuru lietot paplašinātām loga pārvaldības darbībām"
+#: data/org.gnome.mutter.experimental.gschema.xml.in:7
+msgid "Always allocate scanout buffers with explicit modifiers"
+msgstr "Vienmēr piešķirt scanout buferus ar eksplicītiem modifikatoriem"
 
-#: data/org.gnome.mutter.gschema.xml.in:17
+#: data/org.gnome.mutter.experimental.gschema.xml.in:8
+msgid ""
+"When true, mutter will always allocate scanout buffers with explicit "
+"modifiers, if supported by the driver. This option requires a restart."
+msgstr ""
+"Ja patiess, mutter vienmēr piešķirs scanout buferus ar eksplicītiem "
+"modifikatoriem, ja draiveris to atbalsta. Šai opcijai vajag pārstartēšanu."
+
+#: data/org.gnome.mutter.experimental.gschema.xml.in:17
+msgid "Automatically terminate Xwayland after last client is gone"
+msgstr "Automātiski apturēt Xwayland, kad aizgājis pēdējais klients"
+
+#: data/org.gnome.mutter.experimental.gschema.xml.in:18
+msgid ""
+"When true, mutter will automatically terminate Xwayland after the last "
+"relevant client is gone. This option requires a restart."
+msgstr ""
+"Ja patiess, mutter automātiski apturēs Xwayland, kad būs aizgājis pēdējais "
+"būtiskais klients. Šai opcijai vajag pārstartēšanu."
+
+#: data/org.gnome.mutter.gschema.xml.in:15
+msgid "Modifier to use for extended window management operations"
+msgstr "Modificētājtaustiņš, ko lietot paplašinātām logu pārvaldības darbībām"
+
+#: data/org.gnome.mutter.gschema.xml.in:16
 msgid ""
 "This key will initiate the “overlay”, which is a combination window overview "
 "and application launching system. The default is intended to be the “Windows "
 "key” on PC hardware. It’s expected that this binding either the default or "
 "set to the empty string."
 msgstr ""
-"Šis taustiņš inicializēs “pārklāšanu”, kas ir kombināciju loga pārskats un "
-"lietotnes palaišanas sistēma. Noklusētais parasti ir “Windows taustiņš” uz "
-"PC aparatūras. Tiek sagaidīts, ka šī sasaite ir vai nu noklusējuma, vai "
+"Šis taustiņš aktivizēs „pārklājumu”, kas ir apvienots logu pārskats un "
+"lietotņu palaišanas sistēma. Paredzēts, ka noklusējums ir „Windows taustiņš” "
+"datoru aparatūrā. Tiek sagaidīts, ka šī sasaiste ir vai nu noklusējuma, vai "
 "tukša virkne."
 
-#: data/org.gnome.mutter.gschema.xml.in:29
+#: data/org.gnome.mutter.gschema.xml.in:28
 msgid "Attach modal dialogs"
-msgstr "Piesaistīt modālos dialogus"
+msgstr "Piesaistīt modālos dialoglodziņus"
 
-#: data/org.gnome.mutter.gschema.xml.in:30
+#: data/org.gnome.mutter.gschema.xml.in:29
 msgid ""
 "When true, instead of having independent titlebars, modal dialogs appear "
 "attached to the titlebar of the parent window and are moved together with "
 "the parent window."
 msgstr ""
-"Ja patiess, tā vietā, lai būtu neatkarīgas virsraksta joslas, modālais "
-"dialogs būs piesaistīts virsraksta joslai vecāka logam un tiks pārvietots "
-"kopā ar vecāka logu."
+"Ja patiess, tā vietā, lai būtu neatkarīgas virsraksta joslas, modālie "
+"dialoglodziņi būs piesaistīti vecākloga virsraksta joslai un tiks pārvietoti "
+"kopā ar vecāklogu."
+
+#: data/org.gnome.mutter.gschema.xml.in:38
+msgid "Enable edge tiling when dropping windows on screen edges"
+msgstr "Iespējot logu izklāšanu malās, kad logus nomet uz ekrāna malām"
 
 #: data/org.gnome.mutter.gschema.xml.in:39
-msgid "Enable edge tiling when dropping windows on screen edges"
-msgstr "Aktivēt logu sānisko izklāšanu, kad to nomet uz ekrāna malas"
-
-#: data/org.gnome.mutter.gschema.xml.in:40
 msgid ""
 "If enabled, dropping windows on vertical screen edges maximizes them "
 "vertically and resizes them horizontally to cover half of the available "
 "area. Dropping windows on the top screen edge maximizes them completely."
 msgstr ""
-"Ja aktivēts, logi, kas nomesti uz ekrāna labās vai kreisās malas, tiks "
+"Ja iespējots, logi, kas nomesti uz ekrāna labās vai kreisās malas, tiks "
 "izklāti pa visu ekrāna augstumu pusē no pieejamā platuma, bet tie, kas "
 "nomesti uz augšējās malas, tiks izklāti pa visu ekrānu."
 
-#: data/org.gnome.mutter.gschema.xml.in:49
+#: data/org.gnome.mutter.gschema.xml.in:48
 msgid "Workspaces are managed dynamically"
-msgstr "Darbvirsmas tiek pārvaldītas dinamiski"
+msgstr "Darba vietas tiek pārvaldītas dinamiski"
 
-#: data/org.gnome.mutter.gschema.xml.in:50
+#: data/org.gnome.mutter.gschema.xml.in:49
 msgid ""
 "Determines whether workspaces are managed dynamically or whether there’s a "
-"static number of workspaces (determined by the num-workspaces key in org."
-"gnome.desktop.wm.preferences)."
+"static number of workspaces (determined by the num-workspaces key in "
+"org.gnome.desktop.wm.preferences)."
 msgstr ""
-"Nosaka, vai darbvirsmas tiek pārvaldītas dinamiski, vai arī ir statisks "
-"darbvirsmu skaits (ko nosaka num-workspaces atslēga laukā org.gnome.desktop."
-"wm.preferences)."
+"Nosaka, vai darba vietas tiek pārvaldītas dinamiski, vai arī ir statisks "
+"darba vietu skaits (ko nosaka atslēga num-workspaces shēmā "
+"org.gnome.desktop.wm.preferences)."
+
+#: data/org.gnome.mutter.gschema.xml.in:58
+msgid "Workspaces only on primary"
+msgstr "Darba vietas tikai galvenajā monitorā"
 
 #: data/org.gnome.mutter.gschema.xml.in:59
-msgid "Workspaces only on primary"
-msgstr "Darbvietas tikai uz galvenā"
-
-#: data/org.gnome.mutter.gschema.xml.in:60
 msgid ""
 "Determines whether workspace switching should happen for windows on all "
 "monitors or only for windows on the primary monitor."
 msgstr ""
-"Nosaka, vai darbvietu pārslēgšanai vajadzētu notikt visiem logiem visos "
+"Nosaka, vai darba vietu pārslēgšanai vajadzētu notikt visiem logiem visos "
 "monitoros, vai tikai logiem galvenajā monitorā."
 
-#: data/org.gnome.mutter.gschema.xml.in:68
+#: data/org.gnome.mutter.gschema.xml.in:67
 msgid "Delay focus changes until the pointer stops moving"
 msgstr "Aizkavēt fokusa izmaiņas, līdz rādītājs pārstāj kustēties"
 
-#: data/org.gnome.mutter.gschema.xml.in:69
+#: data/org.gnome.mutter.gschema.xml.in:68
 msgid ""
 "If set to true, and the focus mode is either “sloppy” or “mouse” then the "
 "focus will not be changed immediately when entering a window, but only after "
 "the pointer stops moving."
 msgstr ""
-"Ja patiess un fokusēšanas režīms ir vai nu “sloppy” (paviršs) vai “mouse” "
+"Ja patiess un fokusēšanas režīms ir vai nu „sloppy” (paviršs), vai „mouse” "
 "(pele), tad fokuss nemainīsies uzreiz pēc ieiešanas logā, bet tikai pēc tam, "
 "kad rādītājs beidzis kustēties."
 
-#: data/org.gnome.mutter.gschema.xml.in:79
+#: data/org.gnome.mutter.gschema.xml.in:78
 msgid "Draggable border width"
-msgstr "Velkams malas platums"
+msgstr "Velkamās malas platums"
 
-#: data/org.gnome.mutter.gschema.xml.in:80
+#: data/org.gnome.mutter.gschema.xml.in:79
 msgid ""
 "The amount of total draggable borders. If the theme’s visible borders are "
 "not enough, invisible borders will be added to meet this value."
 msgstr ""
-"Kopējo velkamo malu apjoms. Ja motīva redzamās robežas nav pietiekamas, tiks "
-"pievienotas neredzamas robežas, lai iegūtu šo vērtību."
+"Kopējais velkamo malu apjoms. Ja motīva redzamās malas nav pietiekamas, tiks "
+"pievienotas neredzamas malas, lai sasniegtu šo vērtību."
 
-#: data/org.gnome.mutter.gschema.xml.in:89
+#: data/org.gnome.mutter.gschema.xml.in:88
 msgid "Auto maximize nearly monitor sized windows"
 msgstr "Automātiski maksimizēt logus, kas ir gandrīz ar monitora izmēru"
 
-#: data/org.gnome.mutter.gschema.xml.in:90
+#: data/org.gnome.mutter.gschema.xml.in:89
 msgid ""
 "If enabled, new windows that are initially the size of the monitor "
 "automatically get maximized."
 msgstr ""
-"Ja aktivizēts, jauni logi, kuru izmērs ir gandrīz tāds pats, kā monitoram, "
-"tiks maksimizēti."
+"Ja iespējots, jauni logi, kuru izmērs ir gandrīz tāds pats kā monitoram, "
+"tiks automātiski maksimizēti."
+
+#: data/org.gnome.mutter.gschema.xml.in:97
+msgid "Place new windows in the center"
+msgstr "Novietot jaunus logus centrā"
 
 #: data/org.gnome.mutter.gschema.xml.in:98
-msgid "Place new windows in the center"
-msgstr "Novietot logu vidū"
-
-#: data/org.gnome.mutter.gschema.xml.in:99
 msgid ""
 "When true, the new windows will always be put in the center of the active "
 "screen of the monitor."
 msgstr ""
 "Ja patiess, jaunie logi vienmēr tiks novietoti monitora aktīvā ekrāna vidū."
 
-#: data/org.gnome.mutter.gschema.xml.in:108
-msgid "Enable experimental features"
-msgstr "Ieslēgt eksperimentālās iespējas"
-
-#: data/org.gnome.mutter.gschema.xml.in:109
-#| msgid ""
-#| "To enable experimental features, add the feature keyword to the list. "
-#| "Whether the feature requires restarting the compositor depends on the "
-#| "given feature. Any experimental feature is not required to still be "
-#| "available, or configurable. Don’t expect adding anything in this setting "
-#| "to be future proof. Currently possible keywords: • “scale-monitor-"
-#| "framebuffer” — makes mutter default to layout logical monitors in a "
-#| "logical pixel coordinate space, while scaling monitor framebuffers "
-#| "instead of window content, to manage HiDPI monitors. Does not require a "
-#| "restart. • “kms-modifiers” — makes mutter always allocate scanout buffers "
-#| "with explicit modifiers, if supported by the driver. Requires a restart. "
-#| "• “autoclose-xwayland” — automatically terminates Xwayland if all "
-#| "relevant X11 clients are gone. Requires a restart. • “variable-refresh-"
-#| "rate” — makes mutter dynamically adjust the refresh rate of the monitor "
-#| "when applicable if supported by the monitor, GPU and DRM driver. "
-#| "Configurable in Settings. Requires a restart."
-msgid ""
-"To enable experimental features, add the feature keyword to the list. "
-"Whether the feature requires restarting the compositor depends on the given "
-"feature. Any experimental feature is not required to still be available, or "
-"configurable. Don’t expect adding anything in this setting to be future "
-"proof. Currently possible keywords: • “scale-monitor-framebuffer” — makes "
-"mutter default to layout logical monitors in a logical pixel coordinate "
-"space, while scaling monitor framebuffers instead of window content, to "
-"manage HiDPI monitors. Does not require a restart. • “kms-modifiers” — makes "
-"mutter always allocate scanout buffers with explicit modifiers, if supported "
-"by the driver. Requires a restart. • “autoclose-xwayland” — automatically "
-"terminates Xwayland if all relevant X11 clients are gone. Requires a "
-"restart. • “variable-refresh-rate” — makes mutter dynamically adjust the "
-"refresh rate of the monitor when applicable if supported by the monitor, GPU "
-"and DRM driver. Configurable in Settings. Requires a restart. • “xwayland-"
-"native-scaling” — lets Xwayland clients use their native scaling support. If "
-"scaling is not supported by client, the client will be unscaled. Setting "
-"only takes effect when “scale-monitor-framebuffer” is enabled as well."
-msgstr ""
-"Lai ieslēgtu eksperimentālās iespējas, pievienojiet iespējas atslēgvārdu "
-"sarakstam. Vai iespējai būs nepieciešama kompozitora pārstartēšana, būs "
-"atkarīga no dotās iespējas. Jebkura eksperimentāla iespēja var būt "
-"nepieejama vai nekonfigurējama. Negaidiet, ka jebkura no šīm iespējām "
-"nākotnē strādās. Pašlaik pieejamie atslēgvārdi: • “scale-monitor-"
-"framebuffer” — liek mutter pēc noklusējuma izkārtot loģiskos monitorus "
-"loģisko pikseļu koordināšu telpā, kamēr mērogo monitora kadru buferus, nevis "
-"loga saturu, lai pārvaldītu HiDPI monitorus. Pārstartēšana nav nepieciešama. "
-"• “kms-modifiers” — liek mutter vienmēr piešķirt scanout buferi ar "
-"eksplicītiem modifikatoriem, ja to atbalsta draiveris. Nepieciešama "
-"pārstartēšana. • “autoclose-xwayland” — automātiski aptur Xwayland, ja visi "
-"būtiskie X11 klienti ir pazuduši. Nepieciešama pārstartēšana. • “variable-"
-"refresh-rate” — ja iespējams, liek mutter dinamiski pielāgot "
-"atsvaidzināšanas ātrumu monitoriem, ja to atbalsta monitors, GPU un DRM "
-"draiveris. Konfigurējams iestatījumos. Nepieciešama pārstartēšana. •"
-" “xwayland-"
-"native-scaling” — ļauj Xwayland klientiem izmantot natīvo mērogošanas "
-"atbalstu. Ja klients neatbalsta mērogošanu, klients netiks mērogots. "
-"Iestatījums darbosies tikai tad, kad ir arī ieslēgts"
-" “scale-monitor-framebuffer”."
-
-#: data/org.gnome.mutter.gschema.xml.in:151
+#: data/org.gnome.mutter.gschema.xml.in:106
 msgid "Modifier to use to locate the pointer"
-msgstr "Modifikators, ko izmantot, lai atrastu rādītāju"
+msgstr "Modificētājtaustiņš, ko izmantot, lai atrastu rādītāju"
 
-#: data/org.gnome.mutter.gschema.xml.in:152
+#: data/org.gnome.mutter.gschema.xml.in:107
 msgid "This key will initiate the “locate pointer” action."
-msgstr "Šī atslēga inicializēs “atrast rādītāju” darbību."
+msgstr "Šis taustiņš aktivizēs darbību „Atrast rādītāju”."
 
-#: data/org.gnome.mutter.gschema.xml.in:159
+#: data/org.gnome.mutter.gschema.xml.in:114
 msgid "Timeout for check-alive ping"
 msgstr "Aktivitātes pārbaudes ping noildze"
 
-#: data/org.gnome.mutter.gschema.xml.in:160
+#: data/org.gnome.mutter.gschema.xml.in:115
 msgid ""
 "Number of milliseconds a client has to respond to a ping request in order to "
 "not be detected as frozen. Using 0 will disable the alive check completely."
@@ -461,15 +425,33 @@ msgstr ""
 "klientu neuzskatītu par iesalušu. Ja norādītais laiks ir 0, aktivitātes "
 "pārbaude netiks veikta."
 
-#: data/org.gnome.mutter.gschema.xml.in:184
+#. TRANSLATORS: Luminance is different from brightness.
+#. See https://en.wikipedia.org/wiki/Luminance
+#: data/org.gnome.mutter.gschema.xml.in:126
+msgid "Per output luminance settings"
+msgstr "Izvadu spožuma iestatījumi"
+
+#: data/org.gnome.mutter.gschema.xml.in:127
+msgid ""
+"Per output and color mode luminance setting. Each entry consists of a tuple "
+"with connector, vendor, product, serial, and a color mode, as well as an "
+"associated floating point value representing the output luminance in percent "
+"(%). The default when not specified is 100%."
+msgstr ""
+"Spožuma iestatījums katrai izvadei un krāsu režīmam. Katrs ieraksts sastāv "
+"no korteža ar savienotāju, ražotāju, produktu, sērijas numuru un krāsu "
+"režīmu, kā arī saistītas peldošā komata vērtības, kas norāda izvades spožumu "
+"procentos (%). Ja nav norādīts, noklusējums ir 100%."
+
+#: data/org.gnome.mutter.gschema.xml.in:152
 msgid "Switch monitor configurations"
 msgstr "Pārslēgt monitoru konfigurācijas"
 
-#: data/org.gnome.mutter.gschema.xml.in:189
+#: data/org.gnome.mutter.gschema.xml.in:157
 msgid "Rotates the built-in monitor configuration"
 msgstr "Pagriež iebūvētā monitora konfigurāciju"
 
-#: data/org.gnome.mutter.gschema.xml.in:194
+#: data/org.gnome.mutter.gschema.xml.in:162
 msgid "Cancel any active input capture session"
 msgstr "Atcelt visas aktīvās ievades tveršanas sesijas"
 
@@ -541,15 +523,15 @@ msgid ""
 "specific X11 ClientMessage to the root window or be among the applications "
 "allowed in key “xwayland-grab-access-rules”."
 msgstr ""
-"Atļaut viesus tastatūras notikumus sūtīt cauri X11 “pārrakstīt pārsūtīšanu” "
-"logiem ar satvērienu, kad darbina Xwayland. Šī opcija ir domāta atbalstīt "
-"X11 klientus, kas kartē “pārrakstīt pārsūtīšanu” logu (kas nesaņem "
-"tastatūras fokusu) un veic tastatūras satveršanu, lai forsētu visus "
-"tastatūras notikumus uz šo logu. Šo opciju izmanto reti un tā neietekmē "
-"parastos X11 logus, kuri var saņemt tastatūras fokusu normālos apstākļos. "
-"Lai ņemtu vērā X11 tvērienus Wayland vidē, klientam arī jāsūta specifisks "
-"X11 ClientMessage uz root (saknes) logu, vai arī jābūt atļauto lietotņu "
-"sarakstā atslēgā “xwayland-grab-access-rules”."
+"Atļaut visus tastatūras notikumus novirzīt uz X11 „override redirect” logiem "
+"ar satvērienu, darbojoties Xwayland vidē. Šī opcija ir paredzēta, lai "
+"atbalstītu X11 klientus, kas kartē „override redirect” logu (kas nesaņem "
+"tastatūras fokusu) un veic tastatūras satveršanu, lai visus tastatūras "
+"notikumus piespiedu kārtā novirzītu uz šo logu. Šo opciju izmanto reti, un "
+"tā neietekmē parastos X11 logus, kuri parasti var saņemt tastatūras fokusu. "
+"Lai X11 satvērienu ņemtu vērā Wayland vidē, klientam arī jānosūta īpašs X11 "
+"ClientMessage saknes logam vai jābūt atļauto lietotņu sarakstā atslēgā "
+"„xwayland-grab-access-rules”."
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:90
 msgid "Xwayland applications allowed to issue keyboard grabs"
@@ -568,20 +550,20 @@ msgid ""
 "using the specific keyboard shortcut defined by the keybinding key “restore-"
 "shortcuts”."
 msgstr ""
-"Saraksts ar resursu nosaukumiem vai resursu klasi X11 logiem, kuri vai nu "
-"drīkst, vai nedrīkst pieprasīt X11 tastatūras satveršanu zem Xwayland. "
-"Resursa nosaukumu vai resursa klasi dotajam X11 logam var iegūt, izmantojot "
-"komandu “xprop WM_CLASS”. Vērtībās ir atbalstītas aizstājējzīmes “*” un “?”. "
-"Vērtības, kas sākas ar “!”, ir aizliegto vērtību sarakstā, kam ir prioritāte "
-"pār atļauto vērtību sarakstu, kad atsauc lietotnes no noklusējuma sistēmas "
-"saraksta. Noklusējuma sistēmas sarakstā iekļauj sekojošās lietotnes: "
-"“@XWAYLAND_GRAB_DEFAULT_ACCESS_RULES@” Lietotāji var pārtraukt esošo "
-"tvērienu, izmantojot noteiktus tastatūras īsinājumtaustiņus, kas ir noteikti "
-"“restore-shortcuts” atslēgā."
+"Saraksts ar to X11 logu resursu nosaukumiem vai resursu klasēm, kuri drīkst "
+"vai nedrīkst pieprasīt X11 tastatūras satveršanu Xwayland vidē. Konkrēta X11 "
+"loga resursa nosaukumu vai resursa klasi var iegūt ar komandu „xprop "
+"WM_CLASS”. Vērtībās ir atbalstītas aizstājējzīmes „*” un „?”. Vērtības, kas "
+"sākas ar „!”, tiek aizliegtas, un tām ir prioritāte pār atļauto vērtību "
+"sarakstu — tā var izslēgt lietotnes no noklusējuma sistēmas saraksta. "
+"Noklusējuma sistēmas sarakstā iekļautas šādas lietotnes: "
+"„@XWAYLAND_GRAB_DEFAULT_ACCESS_RULES@” Lietotāji var pārtraukt esošu "
+"satvērienu ar īpašo tastatūras saīsni, kas definēta atslēgā „restore-"
+"shortcuts”."
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:116
 msgid "Disable selected X extensions in Xwayland"
-msgstr "Izslēgt izvēlētos X paplašinājumus Xwayland sistēmā"
+msgstr "Atspējot izvēlētos X paplašinājumus Xwayland"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:117
 msgid ""
@@ -590,14 +572,14 @@ msgid ""
 "Xwayland was built without support for the selected extensions. Xwayland "
 "needs to be restarted for this setting to take effect."
 msgstr ""
-"Šī opcija izslēdz izvēlētos X paplašinājumus Xwayland sistēmā, ja Xwayland "
-"tika uzbūvēts ar atbalstu šiem X paplašinājumiem. Šai opcijai nav ietekmes, "
-"ja Xwayland tika uzbūvēts bez atbalstra izvēlētajiem paplašinājumiem. Lai "
-"šie iestatījumi stātos spēkā, Xwayland ir jāpārstartē."
+"Šī opcija atspējo izvēlētos X paplašinājumus Xwayland, ja Xwayland tika "
+"uzbūvēts ar šo X paplašinājumu atbalstu. Šai opcijai nav ietekmes, ja "
+"Xwayland tika uzbūvēts bez izvēlēto paplašinājumu atbalsta. Lai šis "
+"iestatījums stātos spēkā, Xwayland ir jāpārstartē."
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:130
 msgid "Allow X11 clients with a different endianness to connect to Xwayland"
-msgstr "Atļaut X11 klientiem ar citu bitu secību savienoties ar Xwayland"
+msgstr "Atļaut X11 klientiem ar citu baitu secību savienoties ar Xwayland"
 
 #: data/org.gnome.mutter.wayland.gschema.xml.in:131
 msgid ""
@@ -611,36 +593,165 @@ msgid ""
 "control that setting. Xwayland needs to be restarted for this setting to "
 "take effect."
 msgstr ""
-"Atļaut savienojumus no klientiem ar bitu secību, kas atšķiras no Xwayland "
-"izmantotā. X servera bitu apmaiņas kods ir liels uzbrukumu laukums, un "
-"Xwayland kodam šajā jomā ir drošības problēmas. Bitu apmaiņas klientu kodam "
-"pielietojumi ir ļoti reti, tāpēc tas pēc noklusējuma uz Xwayland ir "
-"izslēgts. Ieslēdziet šo opciju, lai instruētu Xwayland pieņemt savienojumus "
-"no X11 klientiem, kuri izmanto citu bitu secību. Šai opcijai nav efekta, ja "
-"Xwayland neatbalsta komandrindas opciju +byteswappedclients/-"
-"byteswappedclients, lai kontrolētu šo iestatījumu. Lai šis iestatījum stātos "
-"spēkā, ir jāpārstartē Xwayland."
+"Atļaut savienojumus no klientiem, kuru baitu secība atšķiras no Xwayland "
+"baitu secības. X servera baitu apmaiņas kods ir liela uzbrukuma virsma, un "
+"liela daļa šī koda Xwayland ir pakļauta drošības problēmām. Klienti ar "
+"apmainītu baitu secību ir ļoti reti sastopami, tāpēc Xwayland to atbalsts "
+"pēc noklusējuma ir atspējots. Iespējojiet šo opciju, lai liktu Xwayland "
+"pieņemt savienojumus no X11 klientiem ar citu baitu secību. Šai opcijai nav "
+"ietekmes, ja Xwayland neatbalsta komandrindas opciju +byteswappedclients/-"
+"byteswappedclients, ar ko kontrolē šo iestatījumu. Lai šis iestatījums "
+"stātos spēkā, Xwayland ir jāpārstartē."
 
-#: src/backends/meta-monitor.c:240
+#: data/org.gnome.mutter.wayland.gschema.xml.in:154
+msgid "Configure the Xwayland scaling factor"
+msgstr "Konfigurēt Xwayland mērogošanas koeficientu"
+
+#: data/org.gnome.mutter.wayland.gschema.xml.in:155
+msgid ""
+"Scale the Xwayland coordinate space according to this factor. This will "
+"affect what scale HiDPI capable X11 clients will present themselves as, and "
+"how the compositor scales X11 client windows. Setting the scale to 0 means "
+"the scale will be automatically calculated. The scale will as of now be "
+"rounded to the closest integer."
+msgstr ""
+"Mērogot Xwayland koordinātu telpu atbilstoši šim koeficientam. Tas ietekmē, "
+"kādā mērogā sevi parādīs HiDPI spējīgi X11 klienti un kā kompozitors mērogos "
+"X11 klientu logus. Iestatot mērogu uz 0, tas tiks aprēķināts automātiski. "
+"Pašlaik mērogs tiek noapaļots līdz tuvākajam veselajam skaitlim."
+
+#: mdk/mdk-launcher-adder.c:451 mdk/mdk-launcher-adder.ui:22
+msgid "Application"
+msgstr "Lietotne"
+
+#: mdk/mdk-launcher-adder.c:456 mdk/mdk-launcher-adder.ui:23
+msgid "Executable"
+msgstr "Izpildāmā datne"
+
+#: mdk/mdk-launcher-adder.ui:3
+msgid "Add Launcher"
+msgstr "Pievienot palaidēju"
+
+#: mdk/mdk-launcher-adder.ui:15
+msgid "Launcher"
+msgstr "Palaidējs"
+
+#: mdk/mdk-launcher-adder.ui:18
+msgid "Type"
+msgstr "Tips"
+
+#: mdk/mdk-launcher-adder.ui:38 mdk/mdk-launchers-editor.ui:22
+msgid "Add"
+msgstr "Pievienot"
+
+#: mdk/mdk-launcher-entry.c:204
+msgid "Run"
+msgstr "Palaist"
+
+#: mdk/mdk-launcher-entry.ui:12
+msgid "Delete"
+msgstr "Dzēst"
+
+#: mdk/mdk-launcher-entry.ui:20
+msgid "Action"
+msgstr "Darbība"
+
+#: mdk/mdk-launchers-editor.ui:3
+msgid "Edit Launchers"
+msgstr "Rediģēt palaidējus"
+
+#: mdk/mdk-launchers-editor.ui:16
+msgid "Launchers"
+msgstr "Palaidēji"
+
+#: mdk/mdk-main-window.ui:7
+msgid "_Input"
+msgstr "_Ievade"
+
+#: mdk/mdk-main-window.ui:9
+msgid "_Emulate touch"
+msgstr "_Emulēt skārienu"
+
+#: mdk/mdk-main-window.ui:13
+msgid "_Inhibit system shortcuts"
+msgstr "_Kavēt sistēmas saīsnes"
+
+#: mdk/mdk-main-window.ui:17
+msgid "Use host _keymap"
+msgstr "Lietot resursdatora _tastatūras kartējumu"
+
+#: mdk/mdk-main-window.ui:24
+msgid "_Monitors"
+msgstr "_Monitori"
+
+#: mdk/mdk-main-window.ui:26
+msgid "_Add monitor"
+msgstr "_Pievienot monitoru"
+
+#: mdk/mdk-main-window.ui:30
+msgid "_Emulate monitor modes"
+msgstr "_Emulēt monitora režīmus"
+
+#: mdk/mdk-main-window.ui:37
+msgid "_Launchers"
+msgstr "_Palaidēji"
+
+#: mdk/mdk-main-window.ui:41
+msgid "_Edit launchers"
+msgstr "_Rediģēt palaidējus"
+
+#: mdk/mdk-main-window.ui:48
+msgid "_About Mutter Development Kit"
+msgstr "_Par Mutter izstrādes rīkkopu"
+
+#: mdk/mdk-main-window.ui:54 mdk/mdk-main.c:60
+msgid "Mutter Development Kit"
+msgstr "Mutter izstrādes rīkkopa"
+
+#: mdk/mdk-main-window.ui:64
+msgid "Main Menu"
+msgstr "Galvenā izvēlne"
+
+#: mdk/mdk-main.c:53
+msgid "The Mutter Team"
+msgstr "Mutter komanda"
+
+#: mdk/mdk-main.c:66
+msgid "Mutter software development kit"
+msgstr "Mutter programmatūras izstrādes rīkkopa"
+
+#: mdk/mdk-main.c:69
+msgid "About Mutter Development Kit"
+msgstr "Par Mutter izstrādes rīkkopu"
+
+#: mdk/mdk-main.c:397 mdk/mdk-main.c:398
+msgid "Devkit options"
+msgstr "Izstrādes rīkkopas opcijas"
+
+#: mdk/mdk-monitor.c:561
+msgid "Failed to create monitor"
+msgstr "Neizdevās izveidot monitoru"
+
+#: src/backends/meta-monitor.c:283
 msgid "Built-in display"
 msgstr "Iebūvēts displejs"
 
-#: src/backends/meta-monitor.c:267
+#: src/backends/meta-monitor.c:310
 msgid "Unknown"
 msgstr "Nezināms"
 
-#: src/backends/meta-monitor.c:269
+#: src/backends/meta-monitor.c:312
 msgid "Unknown Display"
 msgstr "Nezināms displejs"
 
-#: src/backends/meta-monitor.c:277
+#: src/backends/meta-monitor.c:320
 #, c-format
 msgctxt ""
 "This is a monitor vendor name, followed by a size in inches, like 'Dell 15\"'"
 msgid "%s %s"
 msgstr "%s %s"
 
-#: src/backends/meta-monitor.c:285
+#: src/backends/meta-monitor.c:328
 #, c-format
 msgctxt ""
 "This is a monitor vendor name followed by product/model name where size in "
@@ -648,248 +759,142 @@ msgctxt ""
 msgid "%s %s"
 msgstr "%s %s"
 
-#: src/core/bell.c:193
+#: src/core/bell.c:237
 msgid "Bell event"
 msgstr "Zvana notikums"
 
-#: src/core/display.c:742
+#: src/core/display.c:603
 msgid "Privacy Screen Enabled"
 msgstr "Privātuma ekrāns ieslēgts"
 
-#: src/core/display.c:743
+#: src/core/display.c:604
 msgid "Privacy Screen Disabled"
 msgstr "Privātuma ekrāns izslēgts"
 
-#: src/core/meta-context-main.c:601
-msgid "Replace the running window manager"
-msgstr "Aizvietot darbojošos logu pārvaldnieku"
-
-#: src/core/meta-context-main.c:607
-msgid "X Display to use"
-msgstr "Lietojamais X displejs"
-
-#: src/core/meta-context-main.c:613
-msgid "Disable connection to session manager"
-msgstr "Deaktivēt savienojumu ar sesiju pārvaldnieku"
-
-#: src/core/meta-context-main.c:619
-msgid "Specify session management ID"
-msgstr "Norādiet sesiju pārvaldības ID"
-
-#: src/core/meta-context-main.c:625
-msgid "Initialize session from savefile"
-msgstr "Inicializēt sesiju no saglabātās datnes"
-
-#: src/core/meta-context-main.c:631
-msgid "Make X calls synchronous"
-msgstr "Padarīt X izsaukumus sinhronus"
-
-#: src/core/meta-context-main.c:639
+#: src/core/meta-context-main.c:344
 msgid "Run as a wayland compositor"
 msgstr "Palaist kā wayland kompozitoru"
 
-#: src/core/meta-context-main.c:646
-msgid "Run as a nested compositor"
-msgstr "Palaist kā ligzdotu kompozitoru"
-
-#: src/core/meta-context-main.c:652
+#: src/core/meta-context-main.c:351
 msgid "Run wayland compositor without starting Xwayland"
-msgstr "Palaist wayland kompozitoru nestartējot Xwayland"
+msgstr "Palaist wayland kompozitoru, nestartējot Xwayland"
 
-#: src/core/meta-context-main.c:659
+#: src/core/meta-context-main.c:358
 msgid "Specify Wayland display name to use"
-msgstr "Norādiet Wayland displeja nosaukumu, kuru izmantot"
+msgstr "Norādīt Wayland displeja nosaukumu, ko izmantot"
 
-#: src/core/meta-context-main.c:667
+#: src/core/meta-context-main.c:364
 msgid "Run as a full display server, rather than nested"
 msgstr "Palaist kā pilnu attēlošanas serveri, nevis iegultu"
 
-#: src/core/meta-context-main.c:672
+#: src/core/meta-context-main.c:369
 msgid "Run as a headless display server"
 msgstr "Palaist kā bezdispleja attēlošanas serveri"
 
-#: src/core/meta-context-main.c:677
+#: src/core/meta-context-main.c:374
 msgid "Add persistent virtual monitor (WxH or WxH@R)"
 msgstr "Pievienot pastāvīgu virtuālo monitoru (WxH vai WxH@R)"
 
-#: src/core/meta-context-main.c:689
-msgid "Run with X11 backend"
-msgstr "Palaist ar X11 aizmuguri"
+#: src/core/meta-context-main.c:380
+msgid "Run development kit"
+msgstr "Palaist izstrādes rīkkopu"
 
-#: src/core/meta-context-main.c:695
+#: src/core/meta-context-main.c:385
+msgid "Development kit arguments"
+msgstr "Izstrādes rīkkopas argumenti"
+
+#: src/core/meta-context-main.c:396
 msgid "Profile performance using trace instrumentation"
-msgstr "Profila veiktspēja izmanto trasēšnas instrumentāciju"
+msgstr "Profilēt veiktspēju, izmantojot izsekošanas instrumentāciju"
 
-#: src/core/meta-context-main.c:701
+#: src/core/meta-context-main.c:402
 msgid "Enable debug control D-Bus interface"
-msgstr "Ieslēgt atkļūdošanas vadību D-Bus saskarnē"
+msgstr "Iespējot atkļūdošanas vadības D-Bus saskarni"
 
 #. TRANSLATORS: This string refers to a button that switches between
-#. * different modes.
-#.
-#: src/core/meta-pad-action-mapper.c:549
+#. * different modes in that button group.
+#: src/core/meta-pad-action-mapper.c:617
 #, c-format
 msgid "Mode Switch (Group %d)"
 msgstr "Režīma slēdzis (grupa %d)"
 
+#. TRANSLATORS: This string refers to a button that switches between
+#. * different modes.
+#: src/core/meta-pad-action-mapper.c:624
+#, c-format
+msgid "Mode Switch"
+msgstr "Režīma slēdzis"
+
 #. TRANSLATORS: This string refers to an action, cycles drawing tablets'
 #. * mapping through the available outputs.
-#.
-#: src/core/meta-pad-action-mapper.c:571
+#: src/core/meta-pad-action-mapper.c:647
 msgid "Switch monitor"
 msgstr "Pārslēgt monitoru"
 
-#: src/core/meta-pad-action-mapper.c:573
+#: src/core/meta-pad-action-mapper.c:649
 msgid "Show on-screen help"
 msgstr "Rādīt palīdzību uz ekrāna"
 
 #. Translators: this string will appear in Sysprof
-#: src/core/meta-profiler.c:109 src/core/meta-profiler.c:299
+#: src/core/meta-profiler.c:109 src/core/meta-profiler.c:303
 msgid "Compositor"
 msgstr "Kompozitors"
 
-#: src/core/mutter.c:74
+#: src/core/mutter.c:75
 msgid "Print version"
 msgstr "Parādīt versiju"
 
-#: src/core/mutter.c:80
+#: src/core/mutter.c:81
 msgid "Mutter plugin to use"
 msgstr "Izmantojamais mutter spraudnis"
 
-#: src/core/prefs.c:1842
+#: src/core/prefs.c:1866
 #, c-format
 msgid "Workspace %d"
-msgstr "Darbvieta %d"
+msgstr "Darba vieta %d"
 
-#: src/core/util.c:140
+#: src/core/util.c:154
 msgid "Mutter was compiled without support for verbose mode"
 msgstr "Mutter tika kompilēts bez detalizētas izvades režīma atbalsta"
 
-#: src/core/workspace.c:508
+#: src/core/workspace.c:510
 msgid "Workspace switched"
-msgstr "Darbvieta pārslēgta"
+msgstr "Darba vieta pārslēgta"
 
-#: src/wayland/meta-wayland-tablet-pad.c:532
+#: src/wayland/meta-wayland-tablet-pad.c:558
 #, c-format
 msgid "Mode Switch: Mode %d"
 msgstr "Režīma slēdzis: režīms %d"
 
-#: src/x11/meta-x11-display.c:850
+#: src/x11/meta-x11-display.c:729
 #, c-format
-msgid ""
-"Display “%s” already has a window manager; try using the --replace option to "
-"replace the current window manager."
-msgstr ""
-"Displejam “%s” jau ir logu pārvaldnieks; mēģiniet lietot --replace iespēju, "
-"lai aizvietotu pašreizējo logu pārvaldnieku."
+msgid "Display “%s” already has a window manager"
+msgstr "Displejam „%s” jau ir logu pārvaldnieks"
 
-#: src/x11/meta-x11-display.c:1230
+#: src/x11/meta-x11-display.c:1092
 #, c-format
 msgid "Failed to open X Window System display “%s”"
-msgstr "Neizdevās atvērt X logu sistēmas displeju “%s”"
+msgstr "Neizdevās atvērt X logu sistēmas displeju „%s”"
 
-#: src/x11/meta-x11-display.c:1465
+#: src/x11/meta-x11-display.c:1236
 #, c-format
 msgid "Screen %d on display “%s” is invalid"
-msgstr "Ekrāna %d displejs “%s“ nav derīgs"
+msgstr "Ekrāns %d displejā „%s” nav derīgs"
 
 #. This probably means that a non-WM compositor like xcompmgr is running;
 #. * we have no way to get it to exit
-#: src/x11/meta-x11-display.c:2785
+#: src/x11/meta-x11-display.c:2410
 #, c-format
 msgid ""
 "Another compositing manager is already running on screen %i on display “%s”."
-msgstr "Cits kompozīcijas pārvaldnieks jau darbojas ekrānā %d displejā “%s”."
+msgstr "Cits kompozīcijas pārvaldnieks jau darbojas ekrānā %i displejā „%s”."
 
 #: src/x11/meta-x11-selection-input-stream.c:475
 #, c-format
 msgid "Format %s not supported"
 msgstr "%s formāts nav atbalstīts"
 
-#: src/x11/window-props.c:548
+#: src/x11/window-props.c:565
 #, c-format
 msgid "%s (on %s)"
-msgstr "%s (uz %s)"
-
-#~ msgid "Move to workspace above"
-#~ msgstr "Pāriet uz darbvietu augšup"
-
-#~ msgid "Move to workspace below"
-#~ msgstr "Pāriet uz darbvietu lejup"
-
-#~ msgid "Mutter"
-#~ msgstr "Mutter"
-
-#~ msgid "No tab popup"
-#~ msgstr "Nerādīt logus pārslēgšanās laikā"
-
-#~ msgid ""
-#~ "Determines whether the use of popup and highlight frame should be "
-#~ "disabled for window cycling."
-#~ msgstr ""
-#~ "Nosaka, vai atslēgt uzlecošo izvēlni ar logu attēliem un izvēles rāmi, "
-#~ "kad notiek pārslēgšanās starp logiem ar tabulatora vai tildes taustiņiem."
-
-#~ msgid "Select window from tab popup"
-#~ msgstr "Izvēlēties logu no tabulatora izvēlnes"
-
-#~ msgid "Cancel tab popup"
-#~ msgstr "Atcelt logu rādīšanu"
-
-#~ msgid "Failed to initialize GDK"
-#~ msgstr "Neizdevās inicializēt GDK"
-
-#~| msgid "X Display to use"
-#~ msgid "X display to use"
-#~ msgstr "Izmantojamais X displejs"
-
-#~| msgid "X Display to use"
-#~ msgid "X screen to use"
-#~ msgstr "Izmantojamais X ekrāns"
-
-#~ msgid "Disable XInput support"
-#~ msgstr "Deaktivēt XInput atbalstu"
-
-#, c-format
-#~ msgid "“%s” is not responding."
-#~ msgstr "“%s” nereaģē."
-
-#~ msgid "Application is not responding."
-#~ msgstr "Lietotne nereaģē."
-
-#~ msgid ""
-#~ "You may choose to wait a short while for it to continue or force the "
-#~ "application to quit entirely."
-#~ msgstr ""
-#~ "Var uzgaidīt neilgu brīdi, līdz tā atgūstas, vai arī aizvērt to piespiedu "
-#~ "kārtā."
-
-#~ msgid "_Force Quit"
-#~ msgstr "Aizvērt _piespiedu kārtā"
-
-#~ msgid "_Wait"
-#~ msgstr "_Gaidīt"
-
-#~ msgid ""
-#~ "These windows do not support “save current setup” and will have to be "
-#~ "restarted manually next time you log in."
-#~ msgstr ""
-#~ "Šie logi neatbalsta “saglabāt pašreizējos iestatījumus” un būs "
-#~ "jāpārstartē pašrocīgi nākamreiz, kad ierakstīsities."
-
-#~ msgid "Show the activities overview"
-#~ msgstr "Rādīt aktivitāšu pārskatu"
-
-#~ msgid ""
-#~ "mutter %s\n"
-#~ "Copyright © 2001-%d Havoc Pennington, Red Hat, Inc., and others\n"
-#~ "This is free software; see the source for copying conditions.\n"
-#~ "There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A "
-#~ "PARTICULAR PURPOSE.\n"
-#~ msgstr ""
-#~ "mutter %s\n"
-#~ "Autortiesības © 2001-%d Havoc Pennington, Red Hat, Inc., un citi\n"
-#~ "Šī ir brīvā programmatūra; par kopēšanas nosacījumiem skatīt avotu.\n"
-#~ "Netiek dota NEKĀDA garantija; pat ne KOMERCIĀLAS VĒRTĪBAS vai DERĪGUMA "
-#~ "NOTEIKTAM NOLŪKAM.\n"
-
+msgstr "%s (datorā %s)"
